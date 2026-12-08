@@ -1,0 +1,48 @@
+{
+  "stage": 34,
+  "audited_projects": 1371,
+  "map_eligible_projects": 1320,
+  "without_lsoa_assignment": 52,
+  "undated_projects": 9,
+  "totals": {
+    "Number of Trees": 2058529.0,
+    "Gross Area (Ha)": 2031.6,
+    "Hedgerow Planted (m)": 81404.26999999999
+  },
+  "missing_measurements": {
+    "Number of Trees": 0,
+    "Gross Area (Ha)": 0,
+    "Hedgerow Planted (m)": 0
+  },
+  "latest_year": 2026,
+  "latest_year_treatment": "Labelled partial/year-to-date by default; never automatically annualised.",
+  "type_links": {
+    "rows": 1433,
+    "projects_with_multiple_labels": 46,
+    "projects_without_label_in_link_source": 0
+  },
+  "funding_links": {
+    "rows": 1377,
+    "projects_with_multiple_labels": 5,
+    "projects_without_label_in_link_source": 0
+  },
+  "area_denominator": {
+    "ready": true,
+    "source": "data/raw/boundaries/lsoa_2021/Lower_layer_Super_Output_Areas_December_2021_Boundaries_EW_BFC_V10_-672099234420024429.gpkg",
+    "layer": "LSOA_2021_EW_BFC_V10",
+    "calculation_crs": "EPSG:27700",
+    "basis": "Original LSOA boundary area; includes the mapped extent of each boundary, not a separate usable-planting-land measure."
+  },
+  "checks": {
+    "all_audited_projects_retained": true,
+    "unique_project_ids": true,
+    "context_join_one_to_one": true,
+    "recorded_zeros_retained": true,
+    "numeric_missingness_not_imputed": true
+  },
+  "input_sha256": {
+    "data/processed/planting_all_audited.csv": "4d084cf18ceebdd3b7f635f76058976635561754da7b181491bf0493d3bc96f9",
+    "outputs/waterbody_classification/planting_with_waterbody_classification.csv": "50c732d994ed3c3f2f6a09d7759de0dfbdff64e8cf2aef4260148eb0e66718d9",
+    "outputs/landscape_communities/landscape_context_by_lsoa.csv": "261c5e3e8b2bd42c5fcd08cbfdf9fd23242461449c12ba2d4587ba2beaddcc22"
+  }
+}

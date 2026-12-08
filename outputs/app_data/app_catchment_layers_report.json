@@ -1,0 +1,25 @@
+{
+  "stage": 21,
+  "project_area_bbox_buffer_m": 5000,
+  "layers": {
+    "management_catchments": {
+      "file": "data/processed/app/layers/management_catchments.geojson",
+      "features": 5,
+      "simplification_metres": 50,
+      "display_only": true
+    },
+    "operational_catchments": {
+      "file": "data/processed/app/layers/operational_catchments.geojson",
+      "features": 33,
+      "simplification_metres": 40,
+      "display_only": true
+    },
+    "river_waterbody_catchments": {
+      "file": "data/processed/app/layers/river_waterbody_catchments.geojson",
+      "features": 186,
+      "simplification_metres": 35,
+      "display_only": true
+    }
+  },
+  "interpretation": "These GeoJSON polygons are simplified geographic map layers. Use the original GeoPackages for spatial analysis."
+}

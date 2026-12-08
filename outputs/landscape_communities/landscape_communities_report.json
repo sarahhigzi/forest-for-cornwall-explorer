@@ -1,0 +1,17 @@
+{
+  "stage": 18,
+  "all_mappable_projects": 1320,
+  "projects_assigned_to_cornwall_lsoa": 1319,
+  "projects_without_cornwall_lsoa_match": 1,
+  "cornwall_lsoas": 336,
+  "lsoas_with_at_least_one_project": 237,
+  "lsoas_with_zero_projects": 99,
+  "checks": {
+    "all_lsoas_retained": true,
+    "assigned_plus_unmatched_equals_all_projects": true,
+    "lsoa_project_counts_equal_assigned_projects": true,
+    "imd_groups_equal_lsoa_counts": true,
+    "rural_groups_equal_lsoa_counts": true
+  },
+  "interpretation": "LSOA-level population and deprivation describe areas, not individual participants or access. Proximity to woodland and habitat does not establish ecological benefit."
+}

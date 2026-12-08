@@ -1,0 +1,1321 @@
+Planting Number,Planting Year,management_id,management_name,nearest_nfi_woodland_m,nearest_priority_habitat_m,woodland_distance_band,habitat_distance_band,within_500m_of_both,within_1km_of_both,landscape_proximity_500m
+Planting-0001,2020.0,3113,Cornwall West and the Fal,84.5,86.02269584240199,>0–100 m,>0–100 m,True,True,Both within 500 m
+Planting-0002,2020.0,3113,Cornwall West and the Fal,67.7,67.46726803036157,>0–100 m,>0–100 m,True,True,Both within 500 m
+Planting-0006,2021.0,3113,Cornwall West and the Fal,23.0,23.00471365080932,>0–100 m,>0–100 m,True,True,Both within 500 m
+Planting-0010,2020.0,3061,North Cornwall Seaton Looe and Fowey,155.3,156.7309238791754,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-0011,2020.0,3113,Cornwall West and the Fal,89.7,92.66937412154266,>0–100 m,>0–100 m,True,True,Both within 500 m
+Planting-0012,2022.0,3061,North Cornwall Seaton Looe and Fowey,73.2,72.01117968759992,>0–100 m,>0–100 m,True,True,Both within 500 m
+Planting-0014,2020.0,3061,North Cornwall Seaton Looe and Fowey,55.3,53.34126076440642,>0–100 m,>0–100 m,True,True,Both within 500 m
+Planting-0015,2022.0,3113,Cornwall West and the Fal,106.6,105.06016038446866,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-0018,2020.0,3061,North Cornwall Seaton Looe and Fowey,18.2,17.36045218281366,>0–100 m,>0–100 m,True,True,Both within 500 m
+Planting-0020,2020.0,3113,Cornwall West and the Fal,127.0,127.91000351819667,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-0021,2020.0,3113,Cornwall West and the Fal,188.8,188.2933135343808,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-0024,2022.0,3061,North Cornwall Seaton Looe and Fowey,12.9,12.900835964475888,>0–100 m,>0–100 m,True,True,Both within 500 m
+Planting-0027,2021.0,3113,Cornwall West and the Fal,1872.3,72.4468494565484,>1 km,>0–100 m,False,False,Priority habitat only within 500 m
+Planting-0028,2020.0,3113,Cornwall West and the Fal,106.0,131.96109275057313,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-0029,2021.0,3113,Cornwall West and the Fal,43.7,27.86356940577381,>0–100 m,>0–100 m,True,True,Both within 500 m
+Planting-0031,2020.0,3113,Cornwall West and the Fal,145.6,103.90049566781585,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-0034,2021.0,3113,Cornwall West and the Fal,171.2,175.72839616229828,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-0035,2021.0,3113,Cornwall West and the Fal,198.9,200.11204682230155,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-0039,2021.0,3089,Tamar,403.7,541.2618933829203,>100–500 m,>500 m–1 km,False,True,Woodland only within 500 m
+Planting-0040,2021.0,3113,Cornwall West and the Fal,347.5,396.8981000203565,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-0044,2022.0,3113,Cornwall West and the Fal,198.8,19.06757557448242,>100–500 m,>0–100 m,True,True,Both within 500 m
+Planting-0046,2026.0,3113,Cornwall West and the Fal,116.6,101.04756305820132,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-0050,2022.0,3089,Tamar,280.0,99.67171113228878,>100–500 m,>0–100 m,True,True,Both within 500 m
+Planting-0051,2021.0,3113,Cornwall West and the Fal,137.0,133.01071723800914,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-0052,2021.0,3113,Cornwall West and the Fal,678.6,531.5679646341125,>500 m–1 km,>500 m–1 km,False,True,Neither within 500 m
+Planting-0053,2021.0,3113,Cornwall West and the Fal,226.9,211.94526645146945,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-0056,2022.0,3113,Cornwall West and the Fal,172.3,168.21246148843264,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-0057,2022.0,3061,North Cornwall Seaton Looe and Fowey,486.2,580.9599098337177,>100–500 m,>500 m–1 km,False,True,Woodland only within 500 m
+Planting-0061,2023.0,3113,Cornwall West and the Fal,265.2,266.21609107165915,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-0062,2020.0,3061,North Cornwall Seaton Looe and Fowey,143.8,140.15374486659064,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-0063,2022.0,3113,Cornwall West and the Fal,547.1,190.53095942645103,>500 m–1 km,>100–500 m,False,True,Priority habitat only within 500 m
+Planting-0068,2021.0,3113,Cornwall West and the Fal,283.8,277.3098829975932,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-0069,2022.0,3089,Tamar,98.3,97.6398338844672,>0–100 m,>0–100 m,True,True,Both within 500 m
+Planting-0073,2021.0,3113,Cornwall West and the Fal,0.0,160.075378494445,Inside mapped feature,>100–500 m,True,True,Both within 500 m
+Planting-0074,2026.0,3089,Tamar,17.1,16.54841382156237,>0–100 m,>0–100 m,True,True,Both within 500 m
+Planting-0075,2021.0,3061,North Cornwall Seaton Looe and Fowey,0.4,9.880901364080298,>0–100 m,>0–100 m,True,True,Both within 500 m
+Planting-0078,2023.0,3113,Cornwall West and the Fal,328.4,325.2499116065188,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-0079,2022.0,3113,Cornwall West and the Fal,364.8,127.38949327707066,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-0082,2021.0,3061,North Cornwall Seaton Looe and Fowey,368.3,365.1863661201434,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-0089,2022.0,3113,Cornwall West and the Fal,24.5,26.126356424805167,>0–100 m,>0–100 m,True,True,Both within 500 m
+Planting-0092,2022.0,3113,Cornwall West and the Fal,31.4,43.211725168364815,>0–100 m,>0–100 m,True,True,Both within 500 m
+Planting-0094,2022.0,3113,Cornwall West and the Fal,107.4,109.24533060309184,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-0095,2022.0,3113,Cornwall West and the Fal,236.1,55.59657889015357,>100–500 m,>0–100 m,True,True,Both within 500 m
+Planting-0097,2022.0,3113,Cornwall West and the Fal,16.6,169.41754631664548,>0–100 m,>100–500 m,True,True,Both within 500 m
+Planting-0100,2019.0,3113,Cornwall West and the Fal,444.2,0.0,>100–500 m,Inside mapped feature,True,True,Both within 500 m
+Planting-0101,2020.0,3061,North Cornwall Seaton Looe and Fowey,304.0,224.7606095388995,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-0102,2021.0,3061,North Cornwall Seaton Looe and Fowey,304.0,224.7606095388995,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-0104,2020.0,3061,North Cornwall Seaton Looe and Fowey,247.6,242.72831342047672,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-0105,2020.0,3061,North Cornwall Seaton Looe and Fowey,124.2,168.796315718966,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-0106,2020.0,3113,Cornwall West and the Fal,624.9,621.1433654159694,>500 m–1 km,>500 m–1 km,False,True,Neither within 500 m
+Planting-0107,2020.0,3113,Cornwall West and the Fal,98.8,106.40906916170653,>0–100 m,>100–500 m,True,True,Both within 500 m
+Planting-0108,2020.0,3113,Cornwall West and the Fal,115.5,117.96899296040348,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-0109,2020.0,3113,Cornwall West and the Fal,110.4,106.36009088494524,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-0110,2020.0,3113,Cornwall West and the Fal,107.7,105.01209454152422,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-0111,2020.0,3113,Cornwall West and the Fal,463.2,795.4389510194479,>100–500 m,>500 m–1 km,False,True,Woodland only within 500 m
+Planting-0112,2021.0,3113,Cornwall West and the Fal,318.2,311.1634388873746,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-0113,2021.0,3113,Cornwall West and the Fal,142.7,143.16153463870526,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-0114,2021.0,3113,Cornwall West and the Fal,2.0,2.9529956699800217,>0–100 m,>0–100 m,True,True,Both within 500 m
+Planting-0115,2021.0,3061,North Cornwall Seaton Looe and Fowey,122.2,123.58496065467092,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-0116,2021.0,3061,North Cornwall Seaton Looe and Fowey,53.3,52.78169853301704,>0–100 m,>0–100 m,True,True,Both within 500 m
+Planting-0117,2021.0,3061,North Cornwall Seaton Looe and Fowey,39.0,38.532126855028274,>0–100 m,>0–100 m,True,True,Both within 500 m
+Planting-0118,2021.0,3089,Tamar,108.0,399.6295881188809,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-0123,2019.0,3089,Tamar,0.0,0.0,Inside mapped feature,Inside mapped feature,True,True,Both within 500 m
+Planting-0124,2021.0,3089,Tamar,103.9,252.85005062289977,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-0125,2021.0,3113,Cornwall West and the Fal,16.6,169.41754631664548,>0–100 m,>100–500 m,True,True,Both within 500 m
+Planting-0126,2019.0,3113,Cornwall West and the Fal,278.0,275.30178441122223,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-0127,2021.0,3113,Cornwall West and the Fal,486.5,488.2038643851756,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-0128,2020.0,3061,North Cornwall Seaton Looe and Fowey,60.9,59.19062425688181,>0–100 m,>0–100 m,True,True,Both within 500 m
+Planting-0129,2019.0,3113,Cornwall West and the Fal,78.6,82.83755941600513,>0–100 m,>0–100 m,True,True,Both within 500 m
+Planting-0130,2019.0,3113,Cornwall West and the Fal,114.1,551.7214697645232,>100–500 m,>500 m–1 km,False,True,Woodland only within 500 m
+Planting-0131,2019.0,3061,North Cornwall Seaton Looe and Fowey,136.0,133.10584733153587,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-0132,2020.0,3113,Cornwall West and the Fal,254.4,254.39231926242297,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-0133,2021.0,3113,Cornwall West and the Fal,178.7,182.98668831394968,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-0134,2020.0,3113,Cornwall West and the Fal,53.2,22.066906353164903,>0–100 m,>0–100 m,True,True,Both within 500 m
+Planting-0135,2020.0,3089,Tamar,484.4,451.5595430290528,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-0136,2020.0,3089,Tamar,116.9,0.0,>100–500 m,Inside mapped feature,True,True,Both within 500 m
+Planting-0138,2020.0,3089,Tamar,310.2,306.213731893048,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-0139,2021.0,3061,North Cornwall Seaton Looe and Fowey,329.0,21.90014611807877,>100–500 m,>0–100 m,True,True,Both within 500 m
+Planting-0140,2020.0,3061,North Cornwall Seaton Looe and Fowey,771.0,520.0402543693417,>500 m–1 km,>500 m–1 km,False,True,Neither within 500 m
+Planting-0141,2020.0,3113,Cornwall West and the Fal,208.5,216.19961181822248,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-0142,2020.0,3113,Cornwall West and the Fal,34.3,33.47519977580585,>0–100 m,>0–100 m,True,True,Both within 500 m
+Planting-0143,2021.0,3113,Cornwall West and the Fal,210.1,212.57314341183724,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-0144,2020.0,3113,Cornwall West and the Fal,701.2,527.7578124383766,>500 m–1 km,>500 m–1 km,False,True,Neither within 500 m
+Planting-0145,2020.0,3089,Tamar,480.2,485.4573598058554,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-0146,2019.0,3089,Tamar,163.0,162.1367092922678,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-0147,2020.0,3113,Cornwall West and the Fal,209.2,206.66371621559907,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-0148,2020.0,3113,Cornwall West and the Fal,340.2,80.73666987261787,>100–500 m,>0–100 m,True,True,Both within 500 m
+Planting-0149,2020.0,3113,Cornwall West and the Fal,21.8,37.96277782245349,>0–100 m,>0–100 m,True,True,Both within 500 m
+Planting-0150,2020.0,3113,Cornwall West and the Fal,40.9,14.703577795160433,>0–100 m,>0–100 m,True,True,Both within 500 m
+Planting-0151,2020.0,3113,Cornwall West and the Fal,40.9,14.703577795160433,>0–100 m,>0–100 m,True,True,Both within 500 m
+Planting-0152,2020.0,3113,Cornwall West and the Fal,40.9,14.703577795160433,>0–100 m,>0–100 m,True,True,Both within 500 m
+Planting-0153,2020.0,3061,North Cornwall Seaton Looe and Fowey,134.7,5.687649116514635,>100–500 m,>0–100 m,True,True,Both within 500 m
+Planting-0154,2020.0,3061,North Cornwall Seaton Looe and Fowey,134.7,5.687649116514635,>100–500 m,>0–100 m,True,True,Both within 500 m
+Planting-0155,2020.0,3113,Cornwall West and the Fal,115.8,100.8907141416683,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-0156,2020.0,3113,Cornwall West and the Fal,10.6,8.020000000400206,>0–100 m,>0–100 m,True,True,Both within 500 m
+Planting-0157,2020.0,3113,Cornwall West and the Fal,10.6,8.020000000400206,>0–100 m,>0–100 m,True,True,Both within 500 m
+Planting-0158,2020.0,3061,North Cornwall Seaton Looe and Fowey,69.7,67.56248708179723,>0–100 m,>0–100 m,True,True,Both within 500 m
+Planting-0159,2020.0,3061,North Cornwall Seaton Looe and Fowey,16.1,21.137675265215897,>0–100 m,>0–100 m,True,True,Both within 500 m
+Planting-0160,2020.0,3061,North Cornwall Seaton Looe and Fowey,1065.2,10.480042939246708,>1 km,>0–100 m,False,False,Priority habitat only within 500 m
+Planting-0161,2020.0,3061,North Cornwall Seaton Looe and Fowey,1065.2,10.480042939246708,>1 km,>0–100 m,False,False,Priority habitat only within 500 m
+Planting-0162,2020.0,3113,Cornwall West and the Fal,1251.0,34.796962994018855,>1 km,>0–100 m,False,False,Priority habitat only within 500 m
+Planting-0163,2020.0,3113,Cornwall West and the Fal,1251.0,34.796962994018855,>1 km,>0–100 m,False,False,Priority habitat only within 500 m
+Planting-0164,2020.0,3113,Cornwall West and the Fal,1251.0,34.796962994018855,>1 km,>0–100 m,False,False,Priority habitat only within 500 m
+Planting-0165,2020.0,3113,Cornwall West and the Fal,1251.0,34.796962994018855,>1 km,>0–100 m,False,False,Priority habitat only within 500 m
+Planting-0166,2020.0,3061,North Cornwall Seaton Looe and Fowey,196.8,196.75414226957105,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-0167,2020.0,3113,Cornwall West and the Fal,113.4,113.43599516889262,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-0168,2020.0,3113,Cornwall West and the Fal,28.6,943.506655885487,>0–100 m,>500 m–1 km,False,True,Woodland only within 500 m
+Planting-0169,2020.0,3113,Cornwall West and the Fal,67.0,57.6639855636562,>0–100 m,>0–100 m,True,True,Both within 500 m
+Planting-0170,2020.0,3061,North Cornwall Seaton Looe and Fowey,105.6,66.5599353971606,>100–500 m,>0–100 m,True,True,Both within 500 m
+Planting-0171,2020.0,3113,Cornwall West and the Fal,437.2,439.2019999997694,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-0172,2020.0,3061,North Cornwall Seaton Looe and Fowey,366.5,379.9103183644264,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-0173,2020.0,3061,North Cornwall Seaton Looe and Fowey,376.7,386.10111758455474,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-0174,2020.0,3113,Cornwall West and the Fal,229.8,255.71958470140584,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-0175,2020.0,3113,Cornwall West and the Fal,1210.6,505.74022907034606,>1 km,>500 m–1 km,False,False,Neither within 500 m
+Planting-0176,2020.0,3089,Tamar,431.1,519.8675528437059,>100–500 m,>500 m–1 km,False,True,Woodland only within 500 m
+Planting-0177,2020.0,3113,Cornwall West and the Fal,62.9,2.164977858814526,>0–100 m,>0–100 m,True,True,Both within 500 m
+Planting-0178,2021.0,3113,Cornwall West and the Fal,427.9,496.6954366607391,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-0179,2021.0,3061,North Cornwall Seaton Looe and Fowey,50.9,91.08481596835952,>0–100 m,>0–100 m,True,True,Both within 500 m
+Planting-0180,2020.0,3113,Cornwall West and the Fal,0.0,11.707638598467272,Inside mapped feature,>0–100 m,True,True,Both within 500 m
+Planting-0181,2021.0,3113,Cornwall West and the Fal,711.4,221.38145317785572,>500 m–1 km,>100–500 m,False,True,Priority habitat only within 500 m
+Planting-0183,2021.0,3113,Cornwall West and the Fal,0.0,11.707638598467272,Inside mapped feature,>0–100 m,True,True,Both within 500 m
+Planting-0184,2020.0,3113,Cornwall West and the Fal,154.3,158.0230995779315,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-0185,2021.0,3113,Cornwall West and the Fal,481.6,473.1732930970022,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-0186,2021.0,3113,Cornwall West and the Fal,10.7,9.24553973912714,>0–100 m,>0–100 m,True,True,Both within 500 m
+Planting-0187,2021.0,3089,Tamar,380.5,123.5524401954806,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-0188,2021.0,3089,Tamar,162.5,0.0,>100–500 m,Inside mapped feature,True,True,Both within 500 m
+Planting-0189,2021.0,3061,North Cornwall Seaton Looe and Fowey,430.6,486.3448262293719,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-0190,2020.0,3061,North Cornwall Seaton Looe and Fowey,264.5,269.46472904643275,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-0191,2021.0,3061,North Cornwall Seaton Looe and Fowey,176.4,175.1838086836091,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-0192,2021.0,3113,Cornwall West and the Fal,94.9,98.36046408384976,>0–100 m,>0–100 m,True,True,Both within 500 m
+Planting-0193,2021.0,3113,Cornwall West and the Fal,192.9,192.31060575858652,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-0194,2020.0,3113,Cornwall West and the Fal,710.6,707.6021004067638,>500 m–1 km,>500 m–1 km,False,True,Neither within 500 m
+Planting-0195,2021.0,3113,Cornwall West and the Fal,90.0,86.56673726134575,>0–100 m,>0–100 m,True,True,Both within 500 m
+Planting-0196,2021.0,3113,Cornwall West and the Fal,291.5,258.2109651040963,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-0197,2020.0,3113,Cornwall West and the Fal,208.5,216.19961181822248,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-0198,2021.0,3089,Tamar,427.3,422.68164142796223,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-0199,2021.0,3089,Tamar,119.4,119.852472648848,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-0200,2021.0,3089,Tamar,119.4,119.852472648848,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-0201,2021.0,3113,Cornwall West and the Fal,12.6,15.205304077523206,>0–100 m,>0–100 m,True,True,Both within 500 m
+Planting-0204,2022.0,3113,Cornwall West and the Fal,513.2,391.4341109457138,>500 m–1 km,>100–500 m,False,True,Priority habitat only within 500 m
+Planting-0205,2022.0,3061,North Cornwall Seaton Looe and Fowey,140.5,5.687649116514635,>100–500 m,>0–100 m,True,True,Both within 500 m
+Planting-0206,2022.0,3061,North Cornwall Seaton Looe and Fowey,174.0,156.51329049017912,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-0207,2022.0,3113,Cornwall West and the Fal,0.0,11.24424547775894,Inside mapped feature,>0–100 m,True,True,Both within 500 m
+Planting-0208,2022.0,3113,Cornwall West and the Fal,0.0,11.24424547775894,Inside mapped feature,>0–100 m,True,True,Both within 500 m
+Planting-0209,2022.0,3061,North Cornwall Seaton Looe and Fowey,126.7,128.33670246678722,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-0210,2022.0,3089,Tamar,27.2,79.41308960085013,>0–100 m,>0–100 m,True,True,Both within 500 m
+Planting-0212,2022.0,3061,North Cornwall Seaton Looe and Fowey,164.6,164.98861172812423,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-0213,2021.0,3113,Cornwall West and the Fal,91.2,123.09349292315471,>0–100 m,>100–500 m,True,True,Both within 500 m
+Planting-0214,2025.0,3113,Cornwall West and the Fal,174.5,173.90735623144658,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-0216,2024.0,3061,North Cornwall Seaton Looe and Fowey,68.2,147.04710225567354,>0–100 m,>100–500 m,True,True,Both within 500 m
+Planting-0227,2021.0,3113,Cornwall West and the Fal,21.8,34.682716151004875,>0–100 m,>0–100 m,True,True,Both within 500 m
+Planting-0228,2020.0,3113,Cornwall West and the Fal,350.3,368.1293522661689,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-0229,2021.0,3089,Tamar,123.9,91.5574835826433,>100–500 m,>0–100 m,True,True,Both within 500 m
+Planting-0230,2021.0,3089,Tamar,296.4,56.20594719451986,>100–500 m,>0–100 m,True,True,Both within 500 m
+Planting-0231,2021.0,3113,Cornwall West and the Fal,180.5,177.47098974277117,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-0232,2021.0,3113,Cornwall West and the Fal,96.5,96.50156110696764,>0–100 m,>0–100 m,True,True,Both within 500 m
+Planting-0233,2020.0,3089,Tamar,61.4,61.41895798580774,>0–100 m,>0–100 m,True,True,Both within 500 m
+Planting-0234,2021.0,3089,Tamar,296.4,56.20594719451986,>100–500 m,>0–100 m,True,True,Both within 500 m
+Planting-0236,2022.0,3061,North Cornwall Seaton Looe and Fowey,247.6,242.72831342047672,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-0237,2021.0,3113,Cornwall West and the Fal,450.6,74.79254641938245,>100–500 m,>0–100 m,True,True,Both within 500 m
+Planting-0238,2022.0,3061,North Cornwall Seaton Looe and Fowey,305.5,273.4855236259857,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-0239,2020.0,3061,North Cornwall Seaton Looe and Fowey,368.3,365.1863661201434,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-0240,2024.0,3113,Cornwall West and the Fal,40.8,15.108275878205582,>0–100 m,>0–100 m,True,True,Both within 500 m
+Planting-0245,2021.0,3089,Tamar,186.0,179.5857594573563,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-0246,2021.0,3089,Tamar,136.1,46.592785716118776,>100–500 m,>0–100 m,True,True,Both within 500 m
+Planting-0247,2021.0,3089,Tamar,92.0,17.31064832812478,>0–100 m,>0–100 m,True,True,Both within 500 m
+Planting-0248,2021.0,3089,Tamar,297.7,294.3682742756067,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-0249,2021.0,3113,Cornwall West and the Fal,466.4,670.4057257344607,>100–500 m,>500 m–1 km,False,True,Woodland only within 500 m
+Planting-0250,2019.0,3113,Cornwall West and the Fal,158.6,162.01037064979283,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-0251,2022.0,3061,North Cornwall Seaton Looe and Fowey,536.4,142.2097110608332,>500 m–1 km,>100–500 m,False,True,Priority habitat only within 500 m
+Planting-0252,2023.0,3089,Tamar,202.1,205.50143868058245,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-0253,2022.0,3061,North Cornwall Seaton Looe and Fowey,107.1,106.14079046226097,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-0254,2022.0,3113,Cornwall West and the Fal,112.1,10.437411527860808,>100–500 m,>0–100 m,True,True,Both within 500 m
+Planting-0255,2022.0,3113,Cornwall West and the Fal,692.8,690.0946545223337,>500 m–1 km,>500 m–1 km,False,True,Neither within 500 m
+Planting-0257,2021.0,3113,Cornwall West and the Fal,198.6,170.91217774049372,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-0258,2021.0,3089,Tamar,186.0,179.5857594573563,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-0259,2021.0,3089,Tamar,4.0,6.04405493019726,>0–100 m,>0–100 m,True,True,Both within 500 m
+Planting-0260,2024.0,3061,North Cornwall Seaton Looe and Fowey,25.1,65.38636140664966,>0–100 m,>0–100 m,True,True,Both within 500 m
+Planting-0261,2022.0,3113,Cornwall West and the Fal,19.5,27.425223948621756,>0–100 m,>0–100 m,True,True,Both within 500 m
+Planting-0262,2022.0,3113,Cornwall West and the Fal,170.6,163.61457759083208,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-0263,2022.0,3113,Cornwall West and the Fal,513.2,391.4341109457138,>500 m–1 km,>100–500 m,False,True,Priority habitat only within 500 m
+Planting-0264,2022.0,3113,Cornwall West and the Fal,149.1,146.89939584613597,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-0265,2022.0,3113,Cornwall West and the Fal,655.8,457.2511344983396,>500 m–1 km,>100–500 m,False,True,Priority habitat only within 500 m
+Planting-0266,2022.0,3113,Cornwall West and the Fal,505.6,354.22415868991226,>500 m–1 km,>100–500 m,False,True,Priority habitat only within 500 m
+Planting-0267,2022.0,3061,North Cornwall Seaton Looe and Fowey,113.0,109.8120548936012,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-0268,2022.0,3113,Cornwall West and the Fal,85.2,83.92326887127246,>0–100 m,>0–100 m,True,True,Both within 500 m
+Planting-0270,2022.0,3061,North Cornwall Seaton Looe and Fowey,94.6,126.17627827791362,>0–100 m,>100–500 m,True,True,Both within 500 m
+Planting-0271,2021.0,3061,North Cornwall Seaton Looe and Fowey,7.1,11.598730318013542,>0–100 m,>0–100 m,True,True,Both within 500 m
+Planting-0272,2022.0,3113,Cornwall West and the Fal,605.0,704.6720442879306,>500 m–1 km,>500 m–1 km,False,True,Neither within 500 m
+Planting-0274,2021.0,3113,Cornwall West and the Fal,552.6,233.983385948733,>500 m–1 km,>100–500 m,False,True,Priority habitat only within 500 m
+Planting-0275,2022.0,3061,North Cornwall Seaton Looe and Fowey,486.2,580.9599098337177,>100–500 m,>500 m–1 km,False,True,Woodland only within 500 m
+Planting-0276,2022.0,3113,Cornwall West and the Fal,23.4,17.170046592770152,>0–100 m,>0–100 m,True,True,Both within 500 m
+Planting-0281,2021.0,3113,Cornwall West and the Fal,415.6,419.7802671114076,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-0282,2022.0,3113,Cornwall West and the Fal,800.9,797.4896237574354,>500 m–1 km,>500 m–1 km,False,True,Neither within 500 m
+Planting-0283,2021.0,3061,North Cornwall Seaton Looe and Fowey,285.6,288.7692521723776,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-0284,2022.0,3113,Cornwall West and the Fal,88.9,87.63583741878035,>0–100 m,>0–100 m,True,True,Both within 500 m
+Planting-0285,2022.0,3113,Cornwall West and the Fal,272.4,275.8316321603211,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-0286,2022.0,3089,Tamar,177.8,173.18210328988027,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-0289,2022.0,3113,Cornwall West and the Fal,17.2,16.9045798277525,>0–100 m,>0–100 m,True,True,Both within 500 m
+Planting-0290,2022.0,3061,North Cornwall Seaton Looe and Fowey,240.6,245.0530238539646,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-0291,2022.0,3113,Cornwall West and the Fal,24.6,24.63525319477931,>0–100 m,>0–100 m,True,True,Both within 500 m
+Planting-0292,2024.0,3113,Cornwall West and the Fal,523.4,504.3692776123073,>500 m–1 km,>500 m–1 km,False,True,Neither within 500 m
+Planting-0293,2022.0,3061,North Cornwall Seaton Looe and Fowey,444.8,444.9956027874583,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-0294,2022.0,3061,North Cornwall Seaton Looe and Fowey,444.8,444.9956027874583,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-0295,2022.0,3061,North Cornwall Seaton Looe and Fowey,389.3,348.23849945048426,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-0300,2024.0,3113,Cornwall West and the Fal,130.5,329.9182301724316,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-0301,2025.0,3113,Cornwall West and the Fal,364.1,213.01953055998447,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-0302,2025.0,3113,Cornwall West and the Fal,13.7,14.394924318892322,>0–100 m,>0–100 m,True,True,Both within 500 m
+Planting-0306,2022.0,3061,North Cornwall Seaton Looe and Fowey,0.0,84.35800915921703,Inside mapped feature,>0–100 m,True,True,Both within 500 m
+Planting-0307,2022.0,3061,North Cornwall Seaton Looe and Fowey,209.3,428.9664905325442,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-0308,2024.0,3113,Cornwall West and the Fal,0.0,93.13020589414614,Inside mapped feature,>0–100 m,True,True,Both within 500 m
+Planting-0309,2023.0,3113,Cornwall West and the Fal,229.2,228.51854038607976,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-0312,2022.0,3113,Cornwall West and the Fal,89.8,99.0470958694034,>0–100 m,>0–100 m,True,True,Both within 500 m
+Planting-0313,2022.0,3113,Cornwall West and the Fal,89.8,99.0470958694034,>0–100 m,>0–100 m,True,True,Both within 500 m
+Planting-0314,2022.0,3113,Cornwall West and the Fal,284.8,281.1193696638824,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-0315,2022.0,3061,North Cornwall Seaton Looe and Fowey,341.3,341.4146875876914,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-0316,2021.0,3113,Cornwall West and the Fal,411.4,189.0095566367516,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-0317,2022.0,3113,Cornwall West and the Fal,66.5,70.17700834344129,>0–100 m,>0–100 m,True,True,Both within 500 m
+Planting-0318,2023.0,3089,Tamar,64.1,240.2924878138636,>0–100 m,>100–500 m,True,True,Both within 500 m
+Planting-0322,2022.0,3113,Cornwall West and the Fal,125.7,123.50942069412748,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-0323,2022.0,3113,Cornwall West and the Fal,282.9,275.28615579586983,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-0325,2021.0,3113,Cornwall West and the Fal,74.4,48.55863259955054,>0–100 m,>0–100 m,True,True,Both within 500 m
+Planting-0327,2021.0,3061,North Cornwall Seaton Looe and Fowey,475.8,474.53450222273057,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-0328,2021.0,3061,North Cornwall Seaton Looe and Fowey,547.9,92.23667715756238,>500 m–1 km,>0–100 m,False,True,Priority habitat only within 500 m
+Planting-0329,2021.0,3089,Tamar,0.0,15.320003263718014,Inside mapped feature,>0–100 m,True,True,Both within 500 m
+Planting-0330,2021.0,3089,Tamar,0.0,15.320003263718014,Inside mapped feature,>0–100 m,True,True,Both within 500 m
+Planting-0332,2022.0,3061,North Cornwall Seaton Looe and Fowey,477.7,485.229223754127,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-0333,2020.0,3113,Cornwall West and the Fal,542.0,9.008290625205706,>500 m–1 km,>0–100 m,False,True,Priority habitat only within 500 m
+Planting-0334,2022.0,3061,North Cornwall Seaton Looe and Fowey,336.8,341.7814041173105,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-0335,2022.0,3061,North Cornwall Seaton Looe and Fowey,53.8,55.41576778850471,>0–100 m,>0–100 m,True,True,Both within 500 m
+Planting-0336,2022.0,3061,North Cornwall Seaton Looe and Fowey,443.1,448.3810185541359,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-0337,2022.0,3061,North Cornwall Seaton Looe and Fowey,0.0,0.0,Inside mapped feature,Inside mapped feature,True,True,Both within 500 m
+Planting-0338,2022.0,3061,North Cornwall Seaton Looe and Fowey,45.6,47.696993179850686,>0–100 m,>0–100 m,True,True,Both within 500 m
+Planting-0339,2022.0,3113,Cornwall West and the Fal,199.4,183.87795653681695,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-0340,2022.0,3113,Cornwall West and the Fal,18.7,17.76385374826549,>0–100 m,>0–100 m,True,True,Both within 500 m
+Planting-0341,2022.0,3061,North Cornwall Seaton Looe and Fowey,261.8,152.68280018457892,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-0342,2022.0,3113,Cornwall West and the Fal,168.4,164.46056913372183,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-0343,2022.0,3113,Cornwall West and the Fal,66.3,66.80756203395087,>0–100 m,>0–100 m,True,True,Both within 500 m
+Planting-0345,2021.0,3089,Tamar,252.6,256.6385078276653,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-0346,2020.0,3061,North Cornwall Seaton Looe and Fowey,85.4,87.70824454020276,>0–100 m,>0–100 m,True,True,Both within 500 m
+Planting-0347,2022.0,3061,North Cornwall Seaton Looe and Fowey,231.0,240.23455079200468,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-0348,2022.0,3113,Cornwall West and the Fal,434.1,436.1914474217443,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-0349,2022.0,3113,Cornwall West and the Fal,536.9,533.5117735345679,>500 m–1 km,>500 m–1 km,False,True,Neither within 500 m
+Planting-0350,2022.0,3113,Cornwall West and the Fal,656.5,650.0429851171184,>500 m–1 km,>500 m–1 km,False,True,Neither within 500 m
+Planting-0351,2019.0,3113,Cornwall West and the Fal,570.0,569.9918103442327,>500 m–1 km,>500 m–1 km,False,True,Neither within 500 m
+Planting-0356,2021.0,3113,Cornwall West and the Fal,418.1,418.8888312981135,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-0357,2022.0,3113,Cornwall West and the Fal,230.6,266.1923732946751,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-0359,2022.0,3089,Tamar,369.2,369.8215612428764,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-0360,2019.0,3061,North Cornwall Seaton Looe and Fowey,86.4,84.86604562543506,>0–100 m,>0–100 m,True,True,Both within 500 m
+Planting-0361,2022.0,3089,Tamar,17.0,16.402039506849796,>0–100 m,>0–100 m,True,True,Both within 500 m
+Planting-0362,2022.0,3061,North Cornwall Seaton Looe and Fowey,281.7,724.5183777064676,>100–500 m,>500 m–1 km,False,True,Woodland only within 500 m
+Planting-0363,2022.0,3113,Cornwall West and the Fal,143.5,213.07919889123255,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-0364,2021.0,3061,North Cornwall Seaton Looe and Fowey,208.8,204.22547955659425,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-0365,2022.0,3113,Cornwall West and the Fal,542.0,9.008290625205706,>500 m–1 km,>0–100 m,False,True,Priority habitat only within 500 m
+Planting-0366,2022.0,3113,Cornwall West and the Fal,542.0,9.008290625205706,>500 m–1 km,>0–100 m,False,True,Priority habitat only within 500 m
+Planting-0367,2023.0,3113,Cornwall West and the Fal,58.9,88.66456789470874,>0–100 m,>0–100 m,True,True,Both within 500 m
+Planting-0368,2022.0,3113,Cornwall West and the Fal,0.0,0.0,Inside mapped feature,Inside mapped feature,True,True,Both within 500 m
+Planting-0369,2022.0,3113,Cornwall West and the Fal,161.2,153.76246954956738,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-0372,2023.0,3113,Cornwall West and the Fal,32.0,31.58476931894589,>0–100 m,>0–100 m,True,True,Both within 500 m
+Planting-0376,2025.0,3113,Cornwall West and the Fal,369.7,312.61572785050635,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-0379,2025.0,3113,Cornwall West and the Fal,442.1,428.35001240081016,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-0381,2022.0,3061,North Cornwall Seaton Looe and Fowey,216.9,215.5126204367868,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-0382,2024.0,3061,North Cornwall Seaton Looe and Fowey,348.6,344.4738161312077,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-0383,2022.0,3061,North Cornwall Seaton Looe and Fowey,58.4,59.938077436483496,>0–100 m,>0–100 m,True,True,Both within 500 m
+Planting-0384,2022.0,3113,Cornwall West and the Fal,43.2,40.24477828057393,>0–100 m,>0–100 m,True,True,Both within 500 m
+Planting-0388,2025.0,3113,Cornwall West and the Fal,18.6,39.98774437241768,>0–100 m,>0–100 m,True,True,Both within 500 m
+Planting-0396,2023.0,3061,North Cornwall Seaton Looe and Fowey,68.2,147.04710225567354,>0–100 m,>100–500 m,True,True,Both within 500 m
+Planting-0397,2023.0,3089,Tamar,29.8,32.51709128233489,>0–100 m,>0–100 m,True,True,Both within 500 m
+Planting-0398,2022.0,3113,Cornwall West and the Fal,88.9,87.63583741878035,>0–100 m,>0–100 m,True,True,Both within 500 m
+Planting-0399,2020.0,3113,Cornwall West and the Fal,229.2,228.51854038607976,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-0404,2025.0,3061,North Cornwall Seaton Looe and Fowey,31.4,28.94920551578805,>0–100 m,>0–100 m,True,True,Both within 500 m
+Planting-0410,2023.0,3061,North Cornwall Seaton Looe and Fowey,294.7,304.4409466548158,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-0413,2023.0,3061,North Cornwall Seaton Looe and Fowey,31.9,174.88535215937233,>0–100 m,>100–500 m,True,True,Both within 500 m
+Planting-0415,2023.0,3089,Tamar,74.2,110.60412514969208,>0–100 m,>100–500 m,True,True,Both within 500 m
+Planting-0416,2022.0,3089,Tamar,91.2,18.016561825783764,>0–100 m,>0–100 m,True,True,Both within 500 m
+Planting-0417,2022.0,3089,Tamar,433.4,106.03714586791484,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-0418,2023.0,3089,Tamar,305.7,10.417708874350968,>100–500 m,>0–100 m,True,True,Both within 500 m
+Planting-0420,2022.0,3089,Tamar,51.6,30.54461818343184,>0–100 m,>0–100 m,True,True,Both within 500 m
+Planting-0421,2022.0,3089,Tamar,88.1,105.8256386709979,>0–100 m,>100–500 m,True,True,Both within 500 m
+Planting-0422,2023.0,3089,Tamar,156.6,33.28631099996926,>100–500 m,>0–100 m,True,True,Both within 500 m
+Planting-0423,2023.0,3089,Tamar,100.5,19.801746690475188,>100–500 m,>0–100 m,True,True,Both within 500 m
+Planting-0424,2023.0,3089,Tamar,0.0,44.03952088694365,Inside mapped feature,>0–100 m,True,True,Both within 500 m
+Planting-0425,2023.0,3089,Tamar,230.9,16.366435164723868,>100–500 m,>0–100 m,True,True,Both within 500 m
+Planting-0426,2024.0,3089,Tamar,234.6,233.17657789865055,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-0427,2023.0,3089,Tamar,446.0,463.2123665230994,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-0428,2024.0,3089,Tamar,461.2,436.7729405541752,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-0429,2024.0,3113,Cornwall West and the Fal,174.8,0.0,>100–500 m,Inside mapped feature,True,True,Both within 500 m
+Planting-0430,2023.0,3113,Cornwall West and the Fal,424.6,425.2625189224489,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-0431,2022.0,3089,Tamar,123.6,124.27318174055831,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-0433,2021.0,3113,Cornwall West and the Fal,325.4,328.1359779117678,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-0434,2021.0,3113,Cornwall West and the Fal,32.5,29.09075798322165,>0–100 m,>0–100 m,True,True,Both within 500 m
+Planting-0435,2021.0,3113,Cornwall West and the Fal,439.4,395.3309410940024,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-0436,2021.0,3113,Cornwall West and the Fal,0.0,6.781803961666219,Inside mapped feature,>0–100 m,True,True,Both within 500 m
+Planting-0437,2021.0,3113,Cornwall West and the Fal,535.5,467.66996565062135,>500 m–1 km,>100–500 m,False,True,Priority habitat only within 500 m
+Planting-0438,2021.0,3113,Cornwall West and the Fal,278.6,320.96395841216247,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-0439,2022.0,3061,North Cornwall Seaton Looe and Fowey,375.8,378.2049856585483,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-0440,2021.0,3061,North Cornwall Seaton Looe and Fowey,375.8,378.2049856585483,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-0441,2023.0,3113,Cornwall West and the Fal,41.5,26.778039510123644,>0–100 m,>0–100 m,True,True,Both within 500 m
+Planting-0442,2022.0,3113,Cornwall West and the Fal,334.8,336.44275887656795,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-0443,2022.0,3113,Cornwall West and the Fal,125.5,122.2588836856715,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-0444,2023.0,3061,North Cornwall Seaton Looe and Fowey,29.1,82.20594747370126,>0–100 m,>0–100 m,True,True,Both within 500 m
+Planting-0445,2023.0,3113,Cornwall West and the Fal,6.3,17.44017972949365,>0–100 m,>0–100 m,True,True,Both within 500 m
+Planting-0446,2023.0,3113,Cornwall West and the Fal,31.4,43.211725168364815,>0–100 m,>0–100 m,True,True,Both within 500 m
+Planting-0447,2023.0,3061,North Cornwall Seaton Looe and Fowey,25.1,65.38636140664966,>0–100 m,>0–100 m,True,True,Both within 500 m
+Planting-0449,2023.0,3089,Tamar,202.1,205.50143868058245,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-0450,2022.0,3061,North Cornwall Seaton Looe and Fowey,92.3,119.86164440671016,>0–100 m,>100–500 m,True,True,Both within 500 m
+Planting-0451,2026.0,3113,Cornwall West and the Fal,47.7,48.86185549504632,>0–100 m,>0–100 m,True,True,Both within 500 m
+Planting-0452,2025.0,3061,North Cornwall Seaton Looe and Fowey,155.3,156.7309238791754,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-0453,2023.0,3113,Cornwall West and the Fal,358.4,356.01113746691743,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-0454,2023.0,3113,Cornwall West and the Fal,526.1,529.2579348788804,>500 m–1 km,>500 m–1 km,False,True,Neither within 500 m
+Planting-0455,2023.0,3113,Cornwall West and the Fal,229.2,696.2482588301235,>100–500 m,>500 m–1 km,False,True,Woodland only within 500 m
+Planting-0458,2022.0,3113,Cornwall West and the Fal,466.4,670.4057257344607,>100–500 m,>500 m–1 km,False,True,Woodland only within 500 m
+Planting-0460,2022.0,3089,Tamar,83.3,31.05822274412344,>0–100 m,>0–100 m,True,True,Both within 500 m
+Planting-0461,2024.0,3089,Tamar,83.3,31.05822274412344,>0–100 m,>0–100 m,True,True,Both within 500 m
+Planting-0462,2024.0,3089,Tamar,83.3,31.05822274412344,>0–100 m,>0–100 m,True,True,Both within 500 m
+Planting-0463,2022.0,3113,Cornwall West and the Fal,432.9,238.06927563143515,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-0464,2022.0,3113,Cornwall West and the Fal,379.6,382.7833627527527,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-0465,2022.0,3061,North Cornwall Seaton Looe and Fowey,375.8,378.2049856585483,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-0466,2026.0,3061,North Cornwall Seaton Looe and Fowey,294.1,296.1522885278593,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-0467,2022.0,3061,North Cornwall Seaton Looe and Fowey,11.1,16.043213451348706,>0–100 m,>0–100 m,True,True,Both within 500 m
+Planting-0468,2021.0,3061,North Cornwall Seaton Looe and Fowey,11.1,16.043213451348706,>0–100 m,>0–100 m,True,True,Both within 500 m
+Planting-0469,2025.0,3113,Cornwall West and the Fal,294.2,297.92533041017055,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-0474,2025.0,3061,North Cornwall Seaton Looe and Fowey,96.5,430.50661562881527,>0–100 m,>100–500 m,True,True,Both within 500 m
+Planting-0475,2023.0,3113,Cornwall West and the Fal,132.2,136.12669429615062,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-0477,2024.0,3113,Cornwall West and the Fal,31.0,27.58635977432032,>0–100 m,>0–100 m,True,True,Both within 500 m
+Planting-0478,2024.0,3061,North Cornwall Seaton Looe and Fowey,30.9,38.68600263682261,>0–100 m,>0–100 m,True,True,Both within 500 m
+Planting-0480,2025.0,3061,North Cornwall Seaton Looe and Fowey,25.3,22.566658518401187,>0–100 m,>0–100 m,True,True,Both within 500 m
+Planting-0481,2025.0,3113,Cornwall West and the Fal,242.4,243.61257459310653,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-0484,2024.0,3113,Cornwall West and the Fal,203.0,197.86129510334936,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-0488,2022.0,3113,Cornwall West and the Fal,41.5,26.778039510123644,>0–100 m,>0–100 m,True,True,Both within 500 m
+Planting-0489,2022.0,3113,Cornwall West and the Fal,365.0,368.2454552332426,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-0490,2024.0,3061,North Cornwall Seaton Looe and Fowey,21.4,18.639906115641168,>0–100 m,>0–100 m,True,True,Both within 500 m
+Planting-0491,2024.0,3113,Cornwall West and the Fal,172.7,195.2951324687461,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-0492,2024.0,3113,Cornwall West and the Fal,89.7,92.66937412154266,>0–100 m,>0–100 m,True,True,Both within 500 m
+Planting-0494,2026.0,3113,Cornwall West and the Fal,31.4,43.211725168364815,>0–100 m,>0–100 m,True,True,Both within 500 m
+Planting-0497,2024.0,3113,Cornwall West and the Fal,111.5,109.57831217824678,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-0500,2022.0,3061,North Cornwall Seaton Looe and Fowey,110.0,113.21467749319385,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-0501,2024.0,3113,Cornwall West and the Fal,22.6,21.06727963981854,>0–100 m,>0–100 m,True,True,Both within 500 m
+Planting-0502,2020.0,3061,North Cornwall Seaton Looe and Fowey,55.3,53.34126076440642,>0–100 m,>0–100 m,True,True,Both within 500 m
+Planting-0505,2022.0,3061,North Cornwall Seaton Looe and Fowey,58.4,59.938077436483496,>0–100 m,>0–100 m,True,True,Both within 500 m
+Planting-0506,2022.0,3113,Cornwall West and the Fal,0.0,0.0,Inside mapped feature,Inside mapped feature,True,True,Both within 500 m
+Planting-0507,2023.0,3061,North Cornwall Seaton Looe and Fowey,129.1,131.09706709077105,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-0508,2022.0,3061,North Cornwall Seaton Looe and Fowey,547.9,92.23667715756238,>500 m–1 km,>0–100 m,False,True,Priority habitat only within 500 m
+Planting-0509,2022.0,3061,North Cornwall Seaton Looe and Fowey,98.0,101.97787259919848,>0–100 m,>100–500 m,True,True,Both within 500 m
+Planting-0510,2022.0,3061,North Cornwall Seaton Looe and Fowey,551.7,552.0217063566631,>500 m–1 km,>500 m–1 km,False,True,Neither within 500 m
+Planting-0511,2022.0,3113,Cornwall West and the Fal,65.3,68.71716561411101,>0–100 m,>0–100 m,True,True,Both within 500 m
+Planting-0512,2022.0,3089,Tamar,377.5,381.19718742417786,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-0513,2022.0,3113,Cornwall West and the Fal,253.0,256.6811300031232,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-0514,2022.0,3113,Cornwall West and the Fal,461.1,462.7485548333004,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-0515,2022.0,3113,Cornwall West and the Fal,343.7,344.344569435727,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-0516,2022.0,3113,Cornwall West and the Fal,695.3,502.36590160890654,>500 m–1 km,>500 m–1 km,False,True,Neither within 500 m
+Planting-0517,2022.0,3061,North Cornwall Seaton Looe and Fowey,437.4,156.7590992796287,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-0518,2022.0,3089,Tamar,186.0,179.5857594573563,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-0519,2022.0,3061,North Cornwall Seaton Looe and Fowey,124.3,35.66852113610697,>100–500 m,>0–100 m,True,True,Both within 500 m
+Planting-0520,2022.0,3113,Cornwall West and the Fal,485.7,96.54802824799556,>100–500 m,>0–100 m,True,True,Both within 500 m
+Planting-0521,2022.0,3113,Cornwall West and the Fal,236.3,234.3033983960312,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-0522,2022.0,3113,Cornwall West and the Fal,338.7,335.3706978856579,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-0523,2022.0,3113,Cornwall West and the Fal,536.1,526.1716903263485,>500 m–1 km,>500 m–1 km,False,True,Neither within 500 m
+Planting-0524,2024.0,3113,Cornwall West and the Fal,77.6,75.17311553973175,>0–100 m,>0–100 m,True,True,Both within 500 m
+Planting-0525,2023.0,3113,Cornwall West and the Fal,90.7,78.42820219820194,>0–100 m,>0–100 m,True,True,Both within 500 m
+Planting-0526,2022.0,3061,North Cornwall Seaton Looe and Fowey,126.6,71.9007656428377,>100–500 m,>0–100 m,True,True,Both within 500 m
+Planting-0527,2022.0,3113,Cornwall West and the Fal,740.4,684.3882533330653,>500 m–1 km,>500 m–1 km,False,True,Neither within 500 m
+Planting-0528,2021.0,3113,Cornwall West and the Fal,698.9,179.63299975171432,>500 m–1 km,>100–500 m,False,True,Priority habitat only within 500 m
+Planting-0529,2021.0,3113,Cornwall West and the Fal,337.3,343.02901528138113,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-0532,2023.0,3113,Cornwall West and the Fal,0.0,0.0,Inside mapped feature,Inside mapped feature,True,True,Both within 500 m
+Planting-0534,2023.0,3113,Cornwall West and the Fal,43.2,40.24477828057393,>0–100 m,>0–100 m,True,True,Both within 500 m
+Planting-0535,2023.0,3089,Tamar,315.9,226.57128314334625,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-0536,2023.0,3061,North Cornwall Seaton Looe and Fowey,124.3,35.66852113610697,>100–500 m,>0–100 m,True,True,Both within 500 m
+Planting-0537,2023.0,3089,Tamar,279.6,278.4027868371054,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-0539,2024.0,3113,Cornwall West and the Fal,412.6,125.68811916799464,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-0540,2023.0,3113,Cornwall West and the Fal,229.2,696.2482588301235,>100–500 m,>500 m–1 km,False,True,Woodland only within 500 m
+Planting-0543,2023.0,3113,Cornwall West and the Fal,179.9,169.21314960773736,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-0545,2021.0,3061,North Cornwall Seaton Looe and Fowey,25.3,21.97801208287121,>0–100 m,>0–100 m,True,True,Both within 500 m
+Planting-0546,2023.0,3089,Tamar,337.2,341.6407008838342,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-0547,2023.0,3113,Cornwall West and the Fal,40.8,15.108275878205582,>0–100 m,>0–100 m,True,True,Both within 500 m
+Planting-0549,2023.0,3113,Cornwall West and the Fal,16.6,169.41754631664548,>0–100 m,>100–500 m,True,True,Both within 500 m
+Planting-0550,2023.0,3061,North Cornwall Seaton Looe and Fowey,599.9,598.6772196267036,>500 m–1 km,>500 m–1 km,False,True,Neither within 500 m
+Planting-0551,2023.0,3113,Cornwall West and the Fal,31.4,43.211725168364815,>0–100 m,>0–100 m,True,True,Both within 500 m
+Planting-0552,2023.0,3061,North Cornwall Seaton Looe and Fowey,58.4,59.938077436483496,>0–100 m,>0–100 m,True,True,Both within 500 m
+Planting-0554,2023.0,3113,Cornwall West and the Fal,557.7,581.6760529987907,>500 m–1 km,>500 m–1 km,False,True,Neither within 500 m
+Planting-0555,2023.0,3113,Cornwall West and the Fal,255.9,259.9654877092771,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-0556,2023.0,3089,Tamar,433.4,106.03714586791484,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-0557,2023.0,3089,Tamar,186.0,179.5857594573563,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-0558,2023.0,3061,North Cornwall Seaton Looe and Fowey,375.8,378.2049856585483,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-0559,2023.0,3113,Cornwall West and the Fal,193.8,190.3300725057621,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-0560,2023.0,3113,Cornwall West and the Fal,255.9,259.9654877092771,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-0561,2023.0,3113,Cornwall West and the Fal,127.2,131.96869146671364,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-0563,2026.0,3113,Cornwall West and the Fal,295.7,333.549582671759,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-0564,2023.0,3113,Cornwall West and the Fal,256.2,258.8961639349385,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-0567,2023.0,3089,Tamar,64.1,240.2924878138636,>0–100 m,>100–500 m,True,True,Both within 500 m
+Planting-0568,2023.0,3061,North Cornwall Seaton Looe and Fowey,202.5,197.30437448320708,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-0569,2023.0,3113,Cornwall West and the Fal,38.2,133.90523701413957,>0–100 m,>100–500 m,True,True,Both within 500 m
+Planting-0570,2023.0,3089,Tamar,274.5,129.73804993166326,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-0571,2024.0,3113,Cornwall West and the Fal,82.9,79.36649670990376,>0–100 m,>0–100 m,True,True,Both within 500 m
+Planting-0572,2024.0,3061,North Cornwall Seaton Looe and Fowey,288.4,619.2505942672223,>100–500 m,>500 m–1 km,False,True,Woodland only within 500 m
+Planting-0574,2023.0,3061,North Cornwall Seaton Looe and Fowey,85.4,87.70824454020276,>0–100 m,>0–100 m,True,True,Both within 500 m
+Planting-0575,2024.0,3061,North Cornwall Seaton Looe and Fowey,85.4,87.70824454020276,>0–100 m,>0–100 m,True,True,Both within 500 m
+Planting-0576,2023.0,3061,North Cornwall Seaton Looe and Fowey,183.5,180.24046758110737,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-0577,2022.0,3089,Tamar,545.2,281.64211066560495,>500 m–1 km,>100–500 m,False,True,Priority habitat only within 500 m
+Planting-0578,2022.0,3089,Tamar,545.2,281.64211066560495,>500 m–1 km,>100–500 m,False,True,Priority habitat only within 500 m
+Planting-0579,2022.0,3089,Tamar,545.2,281.64211066560495,>500 m–1 km,>100–500 m,False,True,Priority habitat only within 500 m
+Planting-0580,2023.0,3113,Cornwall West and the Fal,1069.8,494.4246103295311,>1 km,>100–500 m,False,False,Priority habitat only within 500 m
+Planting-0581,2023.0,3113,Cornwall West and the Fal,1069.8,494.4246103295311,>1 km,>100–500 m,False,False,Priority habitat only within 500 m
+Planting-0582,2023.0,3061,North Cornwall Seaton Looe and Fowey,29.0,29.42115735250432,>0–100 m,>0–100 m,True,True,Both within 500 m
+Planting-0583,2023.0,3061,North Cornwall Seaton Looe and Fowey,29.0,29.42115735250432,>0–100 m,>0–100 m,True,True,Both within 500 m
+Planting-0584,2023.0,3113,Cornwall West and the Fal,236.1,55.59657889015357,>100–500 m,>0–100 m,True,True,Both within 500 m
+Planting-0585,2023.0,3061,North Cornwall Seaton Looe and Fowey,0.0,0.0,Inside mapped feature,Inside mapped feature,True,True,Both within 500 m
+Planting-0586,2023.0,3113,Cornwall West and the Fal,80.5,87.96817606355754,>0–100 m,>0–100 m,True,True,Both within 500 m
+Planting-0587,2023.0,3113,Cornwall West and the Fal,384.0,207.42051007601015,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-0588,2023.0,3113,Cornwall West and the Fal,0.7,13.594144314674772,>0–100 m,>0–100 m,True,True,Both within 500 m
+Planting-0590,2023.0,3061,North Cornwall Seaton Looe and Fowey,1376.6,374.3061605447182,>1 km,>100–500 m,False,False,Priority habitat only within 500 m
+Planting-0592,2023.0,3113,Cornwall West and the Fal,179.7,97.6009610608379,>100–500 m,>0–100 m,True,True,Both within 500 m
+Planting-0593,2023.0,3113,Cornwall West and the Fal,341.0,341.2025571419631,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-0594,2023.0,3113,Cornwall West and the Fal,103.8,110.71944454382808,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-0595,2023.0,3061,North Cornwall Seaton Looe and Fowey,12.9,15.97893278684558,>0–100 m,>0–100 m,True,True,Both within 500 m
+Planting-0597,2023.0,3086,South West TraC,63.9,0.0,>0–100 m,Inside mapped feature,True,True,Both within 500 m
+Planting-0598,2023.0,3113,Cornwall West and the Fal,513.8,503.9318207848521,>500 m–1 km,>500 m–1 km,False,True,Neither within 500 m
+Planting-0599,2023.0,3113,Cornwall West and the Fal,449.0,443.9398915987834,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-0600,2023.0,3113,Cornwall West and the Fal,369.9,375.746801051309,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-0601,2023.0,3113,Cornwall West and the Fal,149.3,243.5013554377151,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-0602,2023.0,3113,Cornwall West and the Fal,125.6,111.35794762863934,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-0603,2023.0,3113,Cornwall West and the Fal,143.0,161.86071172405846,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-0604,2022.0,3113,Cornwall West and the Fal,239.7,220.6134402063734,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-0605,2022.0,3061,North Cornwall Seaton Looe and Fowey,119.7,93.7698784256651,>100–500 m,>0–100 m,True,True,Both within 500 m
+Planting-0610,2023.0,3089,Tamar,78.2,95.85878363512956,>0–100 m,>0–100 m,True,True,Both within 500 m
+Planting-0611,2023.0,3089,Tamar,157.2,159.67547870537848,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-0612,2023.0,3113,Cornwall West and the Fal,16.2,14.104740337169286,>0–100 m,>0–100 m,True,True,Both within 500 m
+Planting-0613,2023.0,3113,Cornwall West and the Fal,207.7,204.94798218106015,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-0614,2023.0,3113,Cornwall West and the Fal,308.1,304.01445047850314,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-0615,2023.0,3113,Cornwall West and the Fal,33.9,36.284974151427946,>0–100 m,>0–100 m,True,True,Both within 500 m
+Planting-0616,2023.0,3089,Tamar,377.5,381.19718742417786,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-0617,2023.0,3113,Cornwall West and the Fal,325.4,328.1359779117678,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-0618,2023.0,3113,Cornwall West and the Fal,415.6,419.7802671114076,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-0619,2022.0,3113,Cornwall West and the Fal,384.0,207.42051007601015,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-0620,2024.0,3061,North Cornwall Seaton Looe and Fowey,30.9,38.68600263682261,>0–100 m,>0–100 m,True,True,Both within 500 m
+Planting-0621,2024.0,3113,Cornwall West and the Fal,5.1,17.711844865203172,>0–100 m,>0–100 m,True,True,Both within 500 m
+Planting-0623,2023.0,3089,Tamar,73.9,100.89085191472483,>0–100 m,>100–500 m,True,True,Both within 500 m
+Planting-0627,2023.0,3089,Tamar,9.5,0.0,>0–100 m,Inside mapped feature,True,True,Both within 500 m
+Planting-0628,2023.0,3113,Cornwall West and the Fal,682.2,677.5064816348379,>500 m–1 km,>500 m–1 km,False,True,Neither within 500 m
+Planting-0629,2024.0,3089,Tamar,218.8,214.3620162247897,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-0630,2023.0,3061,North Cornwall Seaton Looe and Fowey,317.9,324.289370932815,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-0631,2023.0,3113,Cornwall West and the Fal,44.1,45.71441239900575,>0–100 m,>0–100 m,True,True,Both within 500 m
+Planting-0632,2023.0,3089,Tamar,218.8,214.3620162247897,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-0634,2022.0,3113,Cornwall West and the Fal,336.3,338.30274799361166,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-0642,2024.0,3113,Cornwall West and the Fal,13.9,39.0034430095721,>0–100 m,>0–100 m,True,True,Both within 500 m
+Planting-0643,2024.0,3113,Cornwall West and the Fal,13.9,39.0034430095721,>0–100 m,>0–100 m,True,True,Both within 500 m
+Planting-0644,2023.0,3113,Cornwall West and the Fal,80.1,55.68375307059072,>0–100 m,>0–100 m,True,True,Both within 500 m
+Planting-0645,2024.0,3061,North Cornwall Seaton Looe and Fowey,122.9,154.24199071534966,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-0646,2024.0,3113,Cornwall West and the Fal,19.4,22.255630292908545,>0–100 m,>0–100 m,True,True,Both within 500 m
+Planting-0649,2024.0,3061,North Cornwall Seaton Looe and Fowey,155.3,156.7309238791754,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-0650,2023.0,3061,North Cornwall Seaton Looe and Fowey,95.8,95.78993788546327,>0–100 m,>0–100 m,True,True,Both within 500 m
+Planting-0651,2024.0,3113,Cornwall West and the Fal,118.8,113.52857349641172,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-0656,2024.0,3061,North Cornwall Seaton Looe and Fowey,202.5,197.30437448320708,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-0657,2025.0,3061,North Cornwall Seaton Looe and Fowey,490.0,493.3305686856494,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-0658,2024.0,3113,Cornwall West and the Fal,424.4,427.0428345029836,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-0659,2020.0,3061,North Cornwall Seaton Looe and Fowey,293.2,286.6464533185874,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-0660,2024.0,3113,Cornwall West and the Fal,104.1,104.67772494662036,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-0663,2023.0,3061,North Cornwall Seaton Looe and Fowey,205.3,209.66549607699804,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-0664,2023.0,3113,Cornwall West and the Fal,0.0,183.00054699414872,Inside mapped feature,>100–500 m,True,True,Both within 500 m
+Planting-0665,2023.0,3061,North Cornwall Seaton Looe and Fowey,11.1,16.043213451348706,>0–100 m,>0–100 m,True,True,Both within 500 m
+Planting-0666,2023.0,3061,North Cornwall Seaton Looe and Fowey,11.1,16.043213451348706,>0–100 m,>0–100 m,True,True,Both within 500 m
+Planting-0667,2023.0,3089,Tamar,76.0,113.3653289150762,>0–100 m,>100–500 m,True,True,Both within 500 m
+Planting-0668,2023.0,3061,North Cornwall Seaton Looe and Fowey,289.3,289.2911187716529,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-0669,2023.0,3089,Tamar,79.8,9.418989589864584,>0–100 m,>0–100 m,True,True,Both within 500 m
+Planting-0670,2023.0,3089,Tamar,188.1,300.4823084644846,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-0671,2023.0,3061,North Cornwall Seaton Looe and Fowey,0.0,0.0,Inside mapped feature,Inside mapped feature,True,True,Both within 500 m
+Planting-0672,2023.0,3061,North Cornwall Seaton Looe and Fowey,305.5,307.6195419669956,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-0674,2023.0,3113,Cornwall West and the Fal,381.5,380.36449847485744,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-0675,2023.0,3113,Cornwall West and the Fal,44.3,47.14656403107295,>0–100 m,>0–100 m,True,True,Both within 500 m
+Planting-0676,2024.0,3061,North Cornwall Seaton Looe and Fowey,92.3,39.3765061377439,>0–100 m,>0–100 m,True,True,Both within 500 m
+Planting-0677,2023.0,3061,North Cornwall Seaton Looe and Fowey,376.7,386.10111758455474,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-0678,2023.0,3113,Cornwall West and the Fal,204.2,310.31484041686485,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-0680,2023.0,3113,Cornwall West and the Fal,381.9,388.88605246299016,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-0681,2024.0,3113,Cornwall West and the Fal,381.9,388.88605246299016,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-0682,2023.0,3113,Cornwall West and the Fal,453.0,450.4421899650485,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-0683,2024.0,3113,Cornwall West and the Fal,418.7,449.256588711266,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-0684,2023.0,3113,Cornwall West and the Fal,37.1,245.3753736625374,>0–100 m,>100–500 m,True,True,Both within 500 m
+Planting-0685,2024.0,3113,Cornwall West and the Fal,37.1,245.3753736625374,>0–100 m,>100–500 m,True,True,Both within 500 m
+Planting-0687,2023.0,3061,North Cornwall Seaton Looe and Fowey,113.8,29.6501338721991,>100–500 m,>0–100 m,True,True,Both within 500 m
+Planting-0688,2022.0,3113,Cornwall West and the Fal,381.5,380.36449847485744,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-0689,2022.0,3061,North Cornwall Seaton Looe and Fowey,456.3,457.0142643284642,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-0690,2020.0,3113,Cornwall West and the Fal,7.1,9.825819817345456,>0–100 m,>0–100 m,True,True,Both within 500 m
+Planting-0693,2023.0,3113,Cornwall West and the Fal,450.0,446.68428626963794,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-0694,2023.0,3113,Cornwall West and the Fal,119.1,126.77346922811384,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-0695,2023.0,3113,Cornwall West and the Fal,98.2,94.04268924264692,>0–100 m,>0–100 m,True,True,Both within 500 m
+Planting-0696,2023.0,3113,Cornwall West and the Fal,119.1,126.77346922811384,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-0697,2023.0,3113,Cornwall West and the Fal,208.1,207.0092799848062,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-0698,2023.0,3113,Cornwall West and the Fal,230.9,152.13463642380358,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-0699,2023.0,3113,Cornwall West and the Fal,51.1,47.9615741793891,>0–100 m,>0–100 m,True,True,Both within 500 m
+Planting-0700,2023.0,3113,Cornwall West and the Fal,115.3,119.14827946749368,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-0701,2023.0,3113,Cornwall West and the Fal,78.6,82.83755941600513,>0–100 m,>0–100 m,True,True,Both within 500 m
+Planting-0702,2023.0,3113,Cornwall West and the Fal,16.7,20.566872594362795,>0–100 m,>0–100 m,True,True,Both within 500 m
+Planting-0703,2023.0,3113,Cornwall West and the Fal,0.0,3.419770048728235,Inside mapped feature,>0–100 m,True,True,Both within 500 m
+Planting-0704,2023.0,3113,Cornwall West and the Fal,38.4,39.58085986002008,>0–100 m,>0–100 m,True,True,Both within 500 m
+Planting-0705,2023.0,3113,Cornwall West and the Fal,0.0,3.419770048728235,Inside mapped feature,>0–100 m,True,True,Both within 500 m
+Planting-0706,2024.0,3061,North Cornwall Seaton Looe and Fowey,208.0,209.65350891411416,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-0707,2023.0,3113,Cornwall West and the Fal,328.0,325.2883120340725,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-0708,2023.0,3113,Cornwall West and the Fal,220.4,224.4603359171104,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-0709,2023.0,3061,North Cornwall Seaton Looe and Fowey,216.2,211.7490410840076,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-0710,2022.0,3113,Cornwall West and the Fal,64.0,264.8644002123804,>0–100 m,>100–500 m,True,True,Both within 500 m
+Planting-0711,2023.0,3113,Cornwall West and the Fal,193.8,190.3300725057621,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-0713,2025.0,3113,Cornwall West and the Fal,31.4,43.211725168364815,>0–100 m,>0–100 m,True,True,Both within 500 m
+Planting-0714,2024.0,3061,North Cornwall Seaton Looe and Fowey,27.8,94.831306409648,>0–100 m,>0–100 m,True,True,Both within 500 m
+Planting-0715,2024.0,3113,Cornwall West and the Fal,24.3,23.14447719384615,>0–100 m,>0–100 m,True,True,Both within 500 m
+Planting-0716,2022.0,3061,North Cornwall Seaton Looe and Fowey,471.8,474.9420593083824,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-0718,2023.0,3113,Cornwall West and the Fal,171.2,158.15391586996282,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-0719,2024.0,3061,North Cornwall Seaton Looe and Fowey,159.2,264.92865397999816,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-0720,2023.0,3113,Cornwall West and the Fal,198.4,18.74681839681334,>100–500 m,>0–100 m,True,True,Both within 500 m
+Planting-0721,2024.0,3113,Cornwall West and the Fal,40.8,15.108275878205582,>0–100 m,>0–100 m,True,True,Both within 500 m
+Planting-0722,2024.0,3089,Tamar,279.4,550.8919302702544,>100–500 m,>500 m–1 km,False,True,Woodland only within 500 m
+Planting-0723,2026.0,3061,North Cornwall Seaton Looe and Fowey,43.1,199.71101111678925,>0–100 m,>100–500 m,True,True,Both within 500 m
+Planting-0724,2024.0,3089,Tamar,545.2,281.64211066560495,>500 m–1 km,>100–500 m,False,True,Priority habitat only within 500 m
+Planting-0725,2021.0,3061,North Cornwall Seaton Looe and Fowey,228.7,229.534057167752,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-0727,2023.0,3113,Cornwall West and the Fal,649.4,427.9440564756504,>500 m–1 km,>100–500 m,False,True,Priority habitat only within 500 m
+Planting-0728,2023.0,3089,Tamar,717.1,207.7097978555777,>500 m–1 km,>100–500 m,False,True,Priority habitat only within 500 m
+Planting-0729,2025.0,3061,North Cornwall Seaton Looe and Fowey,89.9,207.8856959966143,>0–100 m,>100–500 m,True,True,Both within 500 m
+Planting-0730,2025.0,3061,North Cornwall Seaton Looe and Fowey,281.3,247.2486377722329,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-0731,2025.0,3061,North Cornwall Seaton Looe and Fowey,378.8,379.49153679558174,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-0732,2024.0,3061,North Cornwall Seaton Looe and Fowey,615.2,324.3601008267003,>500 m–1 km,>100–500 m,False,True,Priority habitat only within 500 m
+Planting-0733,2024.0,3061,North Cornwall Seaton Looe and Fowey,451.0,357.32500226146146,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-0734,2024.0,3061,North Cornwall Seaton Looe and Fowey,294.9,298.98841348858105,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-0736,2025.0,3061,North Cornwall Seaton Looe and Fowey,347.5,348.2935994250297,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-0737,2024.0,3061,North Cornwall Seaton Looe and Fowey,43.8,330.0096537986122,>0–100 m,>100–500 m,True,True,Both within 500 m
+Planting-0738,2024.0,3061,North Cornwall Seaton Looe and Fowey,73.6,278.9471388864553,>0–100 m,>100–500 m,True,True,Both within 500 m
+Planting-0740,2024.0,3061,North Cornwall Seaton Looe and Fowey,375.8,378.2049856585483,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-0741,2023.0,3113,Cornwall West and the Fal,407.0,134.38672739574096,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-0746,2023.0,3113,Cornwall West and the Fal,288.2,290.9114065835116,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-0749,2024.0,3089,Tamar,922.8,78.30794121724048,>500 m–1 km,>0–100 m,False,True,Priority habitat only within 500 m
+Planting-0750,2024.0,3089,Tamar,44.9,42.89346920000954,>0–100 m,>0–100 m,True,True,Both within 500 m
+Planting-0751,2024.0,3089,Tamar,134.7,56.22440687683965,>100–500 m,>0–100 m,True,True,Both within 500 m
+Planting-0752,2023.0,3061,North Cornwall Seaton Looe and Fowey,271.0,265.45975099851825,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-0754,2024.0,3061,North Cornwall Seaton Looe and Fowey,471.8,474.9420593083824,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-0755,2023.0,3089,Tamar,690.6,689.0648300414191,>500 m–1 km,>500 m–1 km,False,True,Neither within 500 m
+Planting-0756,2023.0,3113,Cornwall West and the Fal,407.1,406.94142985566174,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-0758,2023.0,3061,North Cornwall Seaton Looe and Fowey,156.4,85.99624701075062,>100–500 m,>0–100 m,True,True,Both within 500 m
+Planting-0759,2023.0,3113,Cornwall West and the Fal,31.9,35.952504780658074,>0–100 m,>0–100 m,True,True,Both within 500 m
+Planting-0760,2023.0,3113,Cornwall West and the Fal,69.8,7.561023318592167,>0–100 m,>0–100 m,True,True,Both within 500 m
+Planting-0761,2024.0,3113,Cornwall West and the Fal,137.7,153.7532388120135,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-0762,2024.0,3061,North Cornwall Seaton Looe and Fowey,471.5,545.260498843455,>100–500 m,>500 m–1 km,False,True,Woodland only within 500 m
+Planting-0764,2024.0,3113,Cornwall West and the Fal,32.9,34.91803078142031,>0–100 m,>0–100 m,True,True,Both within 500 m
+Planting-0765,2024.0,3113,Cornwall West and the Fal,127.3,123.51571114640744,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-0766,2024.0,3113,Cornwall West and the Fal,174.8,0.0,>100–500 m,Inside mapped feature,True,True,Both within 500 m
+Planting-0768,2024.0,3113,Cornwall West and the Fal,6.1,15.785578243180344,>0–100 m,>0–100 m,True,True,Both within 500 m
+Planting-0771,2024.0,3061,North Cornwall Seaton Looe and Fowey,159.2,264.92865397999816,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-0772,2024.0,3061,North Cornwall Seaton Looe and Fowey,155.3,156.7309238791754,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-0773,2024.0,3113,Cornwall West and the Fal,203.0,197.86129510334936,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-0774,2024.0,3113,Cornwall West and the Fal,203.0,197.86129510334936,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-0775,2025.0,3113,Cornwall West and the Fal,203.0,197.86129510334936,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-0776,2024.0,3113,Cornwall West and the Fal,175.3,256.2335848403213,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-0779,2025.0,3113,Cornwall West and the Fal,295.7,333.549582671759,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-0780,2025.0,3113,Cornwall West and the Fal,295.7,333.549582671759,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-0782,2024.0,3113,Cornwall West and the Fal,127.3,123.51571114640744,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-0783,2024.0,3061,North Cornwall Seaton Looe and Fowey,147.4,158.6038334976583,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-0784,2024.0,3061,North Cornwall Seaton Looe and Fowey,477.3,472.978469911236,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-0785,2025.0,3061,North Cornwall Seaton Looe and Fowey,477.3,472.978469911236,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-0787,2024.0,3113,Cornwall West and the Fal,424.4,427.0428345029836,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-0788,2026.0,3089,Tamar,140.3,152.40142150783228,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-0789,2024.0,3089,Tamar,140.3,152.40142150783228,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-0791,2024.0,3089,Tamar,55.6,60.40400648967512,>0–100 m,>0–100 m,True,True,Both within 500 m
+Planting-0793,2024.0,3061,North Cornwall Seaton Looe and Fowey,27.8,94.831306409648,>0–100 m,>0–100 m,True,True,Both within 500 m
+Planting-0794,2024.0,3113,Cornwall West and the Fal,165.1,210.5052246384465,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-0796,2024.0,3113,Cornwall West and the Fal,169.6,172.82433277823574,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-0797,2024.0,3113,Cornwall West and the Fal,169.6,172.82433277823574,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-0798,2024.0,3113,Cornwall West and the Fal,169.6,172.82433277823574,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-0802,2025.0,3061,North Cornwall Seaton Looe and Fowey,85.4,87.70824454020276,>0–100 m,>0–100 m,True,True,Both within 500 m
+Planting-0804,2024.0,3061,North Cornwall Seaton Looe and Fowey,85.4,87.70824454020276,>0–100 m,>0–100 m,True,True,Both within 500 m
+Planting-0805,2024.0,3089,Tamar,58.5,57.68637360769981,>0–100 m,>0–100 m,True,True,Both within 500 m
+Planting-0806,2024.0,3089,Tamar,26.8,31.304791627835336,>0–100 m,>0–100 m,True,True,Both within 500 m
+Planting-0807,2024.0,3089,Tamar,253.8,58.35398872375082,>100–500 m,>0–100 m,True,True,Both within 500 m
+Planting-0809,2026.0,3089,Tamar,51.5,52.05205951702568,>0–100 m,>0–100 m,True,True,Both within 500 m
+Planting-0810,2025.0,3113,Cornwall West and the Fal,863.3,284.07907666711606,>500 m–1 km,>100–500 m,False,True,Priority habitat only within 500 m
+Planting-0811,2024.0,3113,Cornwall West and the Fal,17.2,25.29985778365221,>0–100 m,>0–100 m,True,True,Both within 500 m
+Planting-0812,2023.0,3089,Tamar,377.6,376.22800852606366,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-0813,2026.0,3061,North Cornwall Seaton Looe and Fowey,397.3,398.14799886417467,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-0814,2024.0,3113,Cornwall West and the Fal,67.6,71.32671280252221,>0–100 m,>0–100 m,True,True,Both within 500 m
+Planting-0815,2024.0,3061,North Cornwall Seaton Looe and Fowey,51.8,50.790624960690565,>0–100 m,>0–100 m,True,True,Both within 500 m
+Planting-0816,2024.0,3113,Cornwall West and the Fal,163.8,51.59063480939264,>100–500 m,>0–100 m,True,True,Both within 500 m
+Planting-0817,2024.0,3061,North Cornwall Seaton Looe and Fowey,122.9,154.24199071534966,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-0819,2026.0,3113,Cornwall West and the Fal,78.9,34.876483438845774,>0–100 m,>0–100 m,True,True,Both within 500 m
+Planting-0820,2025.0,3113,Cornwall West and the Fal,0.0,11.796952995749283,Inside mapped feature,>0–100 m,True,True,Both within 500 m
+Planting-0821,2026.0,3113,Cornwall West and the Fal,739.5,243.20099234131197,>500 m–1 km,>100–500 m,False,True,Priority habitat only within 500 m
+Planting-0823,2023.0,3061,North Cornwall Seaton Looe and Fowey,159.5,88.0167540869232,>100–500 m,>0–100 m,True,True,Both within 500 m
+Planting-0824,2026.0,3113,Cornwall West and the Fal,119.9,287.8278878080341,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-0829,2024.0,3061,North Cornwall Seaton Looe and Fowey,43.1,199.71101111678925,>0–100 m,>100–500 m,True,True,Both within 500 m
+Planting-0830,2024.0,3113,Cornwall West and the Fal,16.0,157.40611130516672,>0–100 m,>100–500 m,True,True,Both within 500 m
+Planting-0831,2022.0,3061,North Cornwall Seaton Looe and Fowey,142.3,113.450246804574,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-0832,2023.0,3061,North Cornwall Seaton Looe and Fowey,317.9,324.289370932815,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-0833,2023.0,3061,North Cornwall Seaton Looe and Fowey,317.9,324.289370932815,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-0834,2024.0,3113,Cornwall West and the Fal,14.9,3.97333612986678,>0–100 m,>0–100 m,True,True,Both within 500 m
+Planting-0835,2024.0,3113,Cornwall West and the Fal,812.9,39.92568593015707,>500 m–1 km,>0–100 m,False,True,Priority habitat only within 500 m
+Planting-0836,2023.0,3113,Cornwall West and the Fal,179.7,97.6009610608379,>100–500 m,>0–100 m,True,True,Both within 500 m
+Planting-0837,2023.0,3113,Cornwall West and the Fal,179.7,97.6009610608379,>100–500 m,>0–100 m,True,True,Both within 500 m
+Planting-0838,2025.0,3113,Cornwall West and the Fal,179.7,97.6009610608379,>100–500 m,>0–100 m,True,True,Both within 500 m
+Planting-0839,2024.0,3089,Tamar,141.7,138.75486477952447,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-0840,2024.0,3061,North Cornwall Seaton Looe and Fowey,173.6,164.3838392303469,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-0842,2024.0,3089,Tamar,186.0,179.5857594573563,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-0843,2024.0,3089,Tamar,107.4,109.37672741508054,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-0844,2024.0,3089,Tamar,107.4,109.37672741508054,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-0845,2024.0,3089,Tamar,93.4,93.64254994918156,>0–100 m,>0–100 m,True,True,Both within 500 m
+Planting-0846,2024.0,3113,Cornwall West and the Fal,39.6,40.163327800719735,>0–100 m,>0–100 m,True,True,Both within 500 m
+Planting-0847,2023.0,3089,Tamar,374.3,374.7157781565887,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-0849,2024.0,3089,Tamar,140.3,152.40142150783228,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-0850,2024.0,3113,Cornwall West and the Fal,321.1,319.38822536244953,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-0851,2023.0,3113,Cornwall West and the Fal,347.7,210.2530106970984,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-0852,2024.0,3113,Cornwall West and the Fal,172.7,195.2951324687461,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-0853,2024.0,3061,North Cornwall Seaton Looe and Fowey,29.0,29.42115735250432,>0–100 m,>0–100 m,True,True,Both within 500 m
+Planting-0854,2024.0,3113,Cornwall West and the Fal,127.1,316.4946477936365,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-0855,2024.0,3113,Cornwall West and the Fal,127.1,316.4946477936365,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-0856,2024.0,3113,Cornwall West and the Fal,127.1,316.4946477936365,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-0857,2024.0,3113,Cornwall West and the Fal,127.1,316.4946477936365,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-0858,2026.0,3089,Tamar,101.2,98.7092417157605,>100–500 m,>0–100 m,True,True,Both within 500 m
+Planting-0859,2026.0,3089,Tamar,51.5,52.05205951702568,>0–100 m,>0–100 m,True,True,Both within 500 m
+Planting-0860,2026.0,3089,Tamar,51.5,52.05205951702568,>0–100 m,>0–100 m,True,True,Both within 500 m
+Planting-0861,2025.0,3113,Cornwall West and the Fal,863.3,284.07907666711606,>500 m–1 km,>100–500 m,False,True,Priority habitat only within 500 m
+Planting-0862,2025.0,3113,Cornwall West and the Fal,863.3,284.07907666711606,>500 m–1 km,>100–500 m,False,True,Priority habitat only within 500 m
+Planting-0863,2024.0,3113,Cornwall West and the Fal,111.5,109.57831217824678,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-0864,2020.0,3089,Tamar,262.4,86.50446000015658,>100–500 m,>0–100 m,True,True,Both within 500 m
+Planting-0865,2024.0,3089,Tamar,93.4,93.64254994918156,>0–100 m,>0–100 m,True,True,Both within 500 m
+Planting-0866,2024.0,3089,Tamar,93.4,93.64254994918156,>0–100 m,>0–100 m,True,True,Both within 500 m
+Planting-0867,2024.0,3061,North Cornwall Seaton Looe and Fowey,122.9,154.24199071534966,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-0870,2025.0,3113,Cornwall West and the Fal,232.0,226.73397473634824,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-0872,2024.0,3113,Cornwall West and the Fal,425.0,428.5532206679033,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-0874,2023.0,3113,Cornwall West and the Fal,111.8,106.96056890315216,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-0875,2024.0,3089,Tamar,55.5,142.47132245845853,>0–100 m,>100–500 m,True,True,Both within 500 m
+Planting-0876,2024.0,3061,North Cornwall Seaton Looe and Fowey,229.8,241.3224900273492,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-0877,2025.0,3061,North Cornwall Seaton Looe and Fowey,229.8,241.3224900273492,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-0879,2024.0,3061,North Cornwall Seaton Looe and Fowey,427.4,432.7376162299392,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-0880,2023.0,3061,North Cornwall Seaton Looe and Fowey,199.3,156.99663308497358,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-0881,2024.0,3061,North Cornwall Seaton Looe and Fowey,199.3,156.99663308497358,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-0882,2025.0,3113,Cornwall West and the Fal,384.9,256.1059893877545,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-0883,2023.0,3113,Cornwall West and the Fal,103.0,110.04981826406583,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-0884,2024.0,3113,Cornwall West and the Fal,81.8,79.44723846635594,>0–100 m,>0–100 m,True,True,Both within 500 m
+Planting-0885,2024.0,3061,North Cornwall Seaton Looe and Fowey,0.0,11.774625124947876,Inside mapped feature,>0–100 m,True,True,Both within 500 m
+Planting-0886,2024.0,3061,North Cornwall Seaton Looe and Fowey,68.9,68.20394196769173,>0–100 m,>0–100 m,True,True,Both within 500 m
+Planting-0887,2025.0,3113,Cornwall West and the Fal,210.6,526.4265654393346,>100–500 m,>500 m–1 km,False,True,Woodland only within 500 m
+Planting-0888,2024.0,3113,Cornwall West and the Fal,242.0,242.69636379679756,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-0889,2024.0,3061,North Cornwall Seaton Looe and Fowey,109.4,116.44569724157196,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-0890,2024.0,3113,Cornwall West and the Fal,86.2,46.48685596000625,>0–100 m,>0–100 m,True,True,Both within 500 m
+Planting-0891,2024.0,3061,North Cornwall Seaton Looe and Fowey,262.8,367.3545730677342,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-0892,2024.0,3061,North Cornwall Seaton Looe and Fowey,262.8,367.3545730677342,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-0893,2024.0,3061,North Cornwall Seaton Looe and Fowey,229.8,241.3224900273492,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-0894,2024.0,3113,Cornwall West and the Fal,0.0,0.0,Inside mapped feature,Inside mapped feature,True,True,Both within 500 m
+Planting-0895,2024.0,3061,North Cornwall Seaton Looe and Fowey,228.7,229.534057167752,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-0896,2024.0,3113,Cornwall West and the Fal,236.1,55.59657889015357,>100–500 m,>0–100 m,True,True,Both within 500 m
+Planting-0897,2024.0,3089,Tamar,256.1,128.5158558319867,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-0898,2024.0,3113,Cornwall West and the Fal,39.6,40.163327800719735,>0–100 m,>0–100 m,True,True,Both within 500 m
+Planting-0899,2024.0,3113,Cornwall West and the Fal,39.6,40.163327800719735,>0–100 m,>0–100 m,True,True,Both within 500 m
+Planting-0900,2024.0,3113,Cornwall West and the Fal,319.8,441.34170004666623,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-0901,2025.0,3113,Cornwall West and the Fal,300.8,268.25993756004704,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-0902,2024.0,3113,Cornwall West and the Fal,340.3,339.03914375808745,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-0903,2024.0,3113,Cornwall West and the Fal,340.3,339.03914375808745,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-0904,2024.0,3113,Cornwall West and the Fal,340.3,339.03914375808745,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-0905,2024.0,3113,Cornwall West and the Fal,44.9,48.82086843385368,>0–100 m,>0–100 m,True,True,Both within 500 m
+Planting-0907,2024.0,3113,Cornwall West and the Fal,175.6,179.22870863768887,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-0908,2024.0,3061,North Cornwall Seaton Looe and Fowey,535.0,311.4836925206158,>500 m–1 km,>100–500 m,False,True,Priority habitat only within 500 m
+Planting-0909,2024.0,3089,Tamar,61.9,84.56771261049683,>0–100 m,>0–100 m,True,True,Both within 500 m
+Planting-0914,2025.0,3113,Cornwall West and the Fal,87.3,123.00328954463072,>0–100 m,>100–500 m,True,True,Both within 500 m
+Planting-0917,2025.0,3113,Cornwall West and the Fal,87.3,123.00328954463072,>0–100 m,>100–500 m,True,True,Both within 500 m
+Planting-0918,2025.0,3113,Cornwall West and the Fal,13.9,39.0034430095721,>0–100 m,>0–100 m,True,True,Both within 500 m
+Planting-0919,2025.0,3061,North Cornwall Seaton Looe and Fowey,21.4,18.639906115641168,>0–100 m,>0–100 m,True,True,Both within 500 m
+Planting-0920,2025.0,3113,Cornwall West and the Fal,24.3,23.14447719384615,>0–100 m,>0–100 m,True,True,Both within 500 m
+Planting-0921,2024.0,3061,North Cornwall Seaton Looe and Fowey,155.3,156.7309238791754,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-0922,2024.0,3061,North Cornwall Seaton Looe and Fowey,571.3,584.7193523389828,>500 m–1 km,>500 m–1 km,False,True,Neither within 500 m
+Planting-0923,2024.0,3113,Cornwall West and the Fal,255.9,259.9654877092771,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-0924,2023.0,3113,Cornwall West and the Fal,1103.7,121.6523153643539,>1 km,>100–500 m,False,False,Priority habitat only within 500 m
+Planting-0925,2024.0,3113,Cornwall West and the Fal,183.1,196.83104023534543,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-0926,2024.0,3113,Cornwall West and the Fal,96.8,96.2988234618212,>0–100 m,>0–100 m,True,True,Both within 500 m
+Planting-0927,2024.0,3113,Cornwall West and the Fal,73.7,607.0021539499086,>0–100 m,>500 m–1 km,False,True,Woodland only within 500 m
+Planting-0928,2024.0,3113,Cornwall West and the Fal,30.3,31.01562993102036,>0–100 m,>0–100 m,True,True,Both within 500 m
+Planting-0929,2024.0,3113,Cornwall West and the Fal,102.7,100.22889004695024,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-0930,2024.0,3061,North Cornwall Seaton Looe and Fowey,102.8,0.0,>100–500 m,Inside mapped feature,True,True,Both within 500 m
+Planting-0932,2025.0,3061,North Cornwall Seaton Looe and Fowey,48.0,51.6052342269545,>0–100 m,>0–100 m,True,True,Both within 500 m
+Planting-0933,2024.0,3061,North Cornwall Seaton Looe and Fowey,31.4,28.94920551578805,>0–100 m,>0–100 m,True,True,Both within 500 m
+Planting-0935,2024.0,3113,Cornwall West and the Fal,139.9,140.3187834892452,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-0936,2024.0,3061,North Cornwall Seaton Looe and Fowey,505.0,325.9698623159346,>500 m–1 km,>100–500 m,False,True,Priority habitat only within 500 m
+Planting-0937,2024.0,3089,Tamar,786.4,434.0646092456665,>500 m–1 km,>100–500 m,False,True,Priority habitat only within 500 m
+Planting-0938,2024.0,3113,Cornwall West and the Fal,125.3,126.22279994190964,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-0939,2024.0,3113,Cornwall West and the Fal,191.6,171.63582289313078,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-0940,2024.0,3061,North Cornwall Seaton Looe and Fowey,86.5,117.12465673003882,>0–100 m,>100–500 m,True,True,Both within 500 m
+Planting-0943,2024.0,3113,Cornwall West and the Fal,467.4,464.9704614267448,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-0945,2026.0,3061,North Cornwall Seaton Looe and Fowey,38.0,44.34307452230987,>0–100 m,>0–100 m,True,True,Both within 500 m
+Planting-0947,2025.0,3061,North Cornwall Seaton Looe and Fowey,38.0,44.34307452230987,>0–100 m,>0–100 m,True,True,Both within 500 m
+Planting-0948,2024.0,3061,North Cornwall Seaton Looe and Fowey,98.6,102.00245536245596,>0–100 m,>100–500 m,True,True,Both within 500 m
+Planting-0949,2024.0,3089,Tamar,124.2,122.4865681443551,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-0950,2024.0,3061,North Cornwall Seaton Looe and Fowey,60.3,60.9709073836802,>0–100 m,>0–100 m,True,True,Both within 500 m
+Planting-0951,2024.0,3061,North Cornwall Seaton Looe and Fowey,506.4,503.68007504761306,>500 m–1 km,>500 m–1 km,False,True,Neither within 500 m
+Planting-0952,2024.0,3113,Cornwall West and the Fal,44.0,44.09115123198504,>0–100 m,>0–100 m,True,True,Both within 500 m
+Planting-0954,2025.0,3061,North Cornwall Seaton Looe and Fowey,352.4,415.1701509407988,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-0955,2025.0,3061,North Cornwall Seaton Looe and Fowey,352.4,415.1701509407988,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-0956,2024.0,3113,Cornwall West and the Fal,196.6,178.55674112168472,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-0957,2024.0,3113,Cornwall West and the Fal,0.0,0.0,Inside mapped feature,Inside mapped feature,True,True,Both within 500 m
+Planting-0958,2024.0,3113,Cornwall West and the Fal,46.7,45.228808901089735,>0–100 m,>0–100 m,True,True,Both within 500 m
+Planting-0959,2024.0,3061,North Cornwall Seaton Looe and Fowey,528.6,530.7885852790428,>500 m–1 km,>500 m–1 km,False,True,Neither within 500 m
+Planting-0960,2025.0,3061,North Cornwall Seaton Looe and Fowey,160.1,162.62515057640528,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-0961,2025.0,3061,North Cornwall Seaton Looe and Fowey,160.1,162.62515057640528,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-0962,2025.0,3061,North Cornwall Seaton Looe and Fowey,160.1,162.62515057640528,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-0963,2024.0,3113,Cornwall West and the Fal,170.9,235.69550738189707,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-0964,2024.0,3113,Cornwall West and the Fal,35.2,48.42847612757344,>0–100 m,>0–100 m,True,True,Both within 500 m
+Planting-0965,2025.0,3113,Cornwall West and the Fal,14.9,3.97333612986678,>0–100 m,>0–100 m,True,True,Both within 500 m
+Planting-0967,2023.0,3113,Cornwall West and the Fal,111.8,106.96056890315216,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-0968,2024.0,3113,Cornwall West and the Fal,97.2,93.2173428069924,>0–100 m,>0–100 m,True,True,Both within 500 m
+Planting-0969,2024.0,3089,Tamar,331.2,329.4604000483341,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-0970,2021.0,3113,Cornwall West and the Fal,53.3,23.163991452401657,>0–100 m,>0–100 m,True,True,Both within 500 m
+Planting-0973,2026.0,3113,Cornwall West and the Fal,70.3,63.86614909366448,>0–100 m,>0–100 m,True,True,Both within 500 m
+Planting-0974,2025.0,3061,North Cornwall Seaton Looe and Fowey,145.2,149.79812448763622,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-0976,2025.0,3113,Cornwall West and the Fal,781.6,306.7700847541647,>500 m–1 km,>100–500 m,False,True,Priority habitat only within 500 m
+Planting-0977,2022.0,3061,North Cornwall Seaton Looe and Fowey,471.8,474.9420593083824,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-0978,2025.0,3113,Cornwall West and the Fal,853.2,326.635547973122,>500 m–1 km,>100–500 m,False,True,Priority habitat only within 500 m
+Planting-0983,2024.0,3061,North Cornwall Seaton Looe and Fowey,73.2,72.01117968759992,>0–100 m,>0–100 m,True,True,Both within 500 m
+Planting-0984,2024.0,3113,Cornwall West and the Fal,364.8,127.38949327707066,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-0985,2024.0,3089,Tamar,202.1,205.50143868058245,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-0986,2024.0,3061,North Cornwall Seaton Looe and Fowey,198.5,196.0829684092803,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-0987,2024.0,3061,North Cornwall Seaton Looe and Fowey,444.8,444.9956027874583,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-0989,2024.0,3061,North Cornwall Seaton Looe and Fowey,209.3,428.9664905325442,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-0990,2024.0,3061,North Cornwall Seaton Looe and Fowey,58.4,59.938077436483496,>0–100 m,>0–100 m,True,True,Both within 500 m
+Planting-0991,2024.0,3061,North Cornwall Seaton Looe and Fowey,58.4,59.938077436483496,>0–100 m,>0–100 m,True,True,Both within 500 m
+Planting-0992,2024.0,3061,North Cornwall Seaton Looe and Fowey,95.0,395.5120692211735,>0–100 m,>100–500 m,True,True,Both within 500 m
+Planting-0994,2024.0,3089,Tamar,183.5,152.071155298964,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-0995,2024.0,3113,Cornwall West and the Fal,31.4,43.211725168364815,>0–100 m,>0–100 m,True,True,Both within 500 m
+Planting-0996,2024.0,3089,Tamar,41.1,43.40132025582384,>0–100 m,>0–100 m,True,True,Both within 500 m
+Planting-0997,2024.0,3113,Cornwall West and the Fal,0.0,0.0,Inside mapped feature,Inside mapped feature,True,True,Both within 500 m
+Planting-0999,2025.0,3061,North Cornwall Seaton Looe and Fowey,38.0,44.34307452230987,>0–100 m,>0–100 m,True,True,Both within 500 m
+Planting-1000,2023.0,3061,North Cornwall Seaton Looe and Fowey,94.6,126.17627827791362,>0–100 m,>100–500 m,True,True,Both within 500 m
+Planting-1001,2025.0,3061,North Cornwall Seaton Looe and Fowey,99.2,97.70614167137924,>0–100 m,>0–100 m,True,True,Both within 500 m
+Planting-1004,2024.0,3113,Cornwall West and the Fal,879.1,296.267299674176,>500 m–1 km,>100–500 m,False,True,Priority habitat only within 500 m
+Planting-1005,2024.0,3089,Tamar,134.8,332.8703050739042,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-1006,2024.0,3113,Cornwall West and the Fal,156.7,311.6767795329542,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-1007,2025.0,3061,North Cornwall Seaton Looe and Fowey,296.0,275.6714393984706,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-1009,,3061,North Cornwall Seaton Looe and Fowey,38.0,44.34307452230987,>0–100 m,>0–100 m,True,True,Both within 500 m
+Planting-1010,2025.0,3061,North Cornwall Seaton Looe and Fowey,273.2,240.4516791376805,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-1011,2023.0,3061,North Cornwall Seaton Looe and Fowey,437.4,156.7590992796287,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-1012,2024.0,3089,Tamar,8.3,10.753716669132862,>0–100 m,>0–100 m,True,True,Both within 500 m
+Planting-1013,2024.0,3089,Tamar,774.2,260.61013103853804,>500 m–1 km,>100–500 m,False,True,Priority habitat only within 500 m
+Planting-1014,2024.0,3089,Tamar,488.7,265.39224516181,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-1015,2023.0,3113,Cornwall West and the Fal,236.3,234.3033983960312,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-1016,2023.0,3113,Cornwall West and the Fal,343.7,344.344569435727,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-1017,2023.0,3113,Cornwall West and the Fal,145.9,141.82638285285452,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-1018,2023.0,3061,North Cornwall Seaton Looe and Fowey,342.7,111.48304777445784,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-1019,2023.0,3089,Tamar,24.7,30.474574015455453,>0–100 m,>0–100 m,True,True,Both within 500 m
+Planting-1020,2023.0,3089,Tamar,24.7,30.474574015455453,>0–100 m,>0–100 m,True,True,Both within 500 m
+Planting-1021,2023.0,3089,Tamar,483.7,487.3206847647464,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-1022,2026.0,3113,Cornwall West and the Fal,172.7,195.2951324687461,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-1028,2026.0,3061,North Cornwall Seaton Looe and Fowey,77.0,74.70483585418015,>0–100 m,>0–100 m,True,True,Both within 500 m
+Planting-1029,2026.0,3061,North Cornwall Seaton Looe and Fowey,77.0,74.70483585418015,>0–100 m,>0–100 m,True,True,Both within 500 m
+Planting-1030,2026.0,3061,North Cornwall Seaton Looe and Fowey,77.0,74.70483585418015,>0–100 m,>0–100 m,True,True,Both within 500 m
+Planting-1031,2025.0,3113,Cornwall West and the Fal,157.9,59.59769669000048,>100–500 m,>0–100 m,True,True,Both within 500 m
+Planting-1032,2025.0,3113,Cornwall West and the Fal,157.9,59.59769669000048,>100–500 m,>0–100 m,True,True,Both within 500 m
+Planting-1033,2025.0,3113,Cornwall West and the Fal,157.9,59.59769669000048,>100–500 m,>0–100 m,True,True,Both within 500 m
+Planting-1034,2024.0,3061,North Cornwall Seaton Looe and Fowey,51.8,50.790624960690565,>0–100 m,>0–100 m,True,True,Both within 500 m
+Planting-1035,2024.0,3061,North Cornwall Seaton Looe and Fowey,51.8,50.790624960690565,>0–100 m,>0–100 m,True,True,Both within 500 m
+Planting-1038,2025.0,3113,Cornwall West and the Fal,27.4,31.15240279668877,>0–100 m,>0–100 m,True,True,Both within 500 m
+Planting-1039,2025.0,3113,Cornwall West and the Fal,126.4,534.8412100797611,>100–500 m,>500 m–1 km,False,True,Woodland only within 500 m
+Planting-1040,2025.0,3113,Cornwall West and the Fal,171.2,112.56657790572704,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-1041,2025.0,3113,Cornwall West and the Fal,171.2,112.56657790572704,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-1042,2025.0,3113,Cornwall West and the Fal,171.2,112.56657790572704,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-1043,2025.0,3113,Cornwall West and the Fal,444.7,447.1430944337865,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-1044,2025.0,3113,Cornwall West and the Fal,444.7,447.1430944337865,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-1045,2026.0,3113,Cornwall West and the Fal,444.7,447.1430944337865,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-1046,2026.0,3061,North Cornwall Seaton Looe and Fowey,23.6,21.741790875745767,>0–100 m,>0–100 m,True,True,Both within 500 m
+Planting-1047,2026.0,3061,North Cornwall Seaton Looe and Fowey,23.6,21.741790875745767,>0–100 m,>0–100 m,True,True,Both within 500 m
+Planting-1048,2026.0,3061,North Cornwall Seaton Looe and Fowey,23.6,21.741790875745767,>0–100 m,>0–100 m,True,True,Both within 500 m
+Planting-1049,2024.0,3113,Cornwall West and the Fal,57.2,180.4724521914029,>0–100 m,>100–500 m,True,True,Both within 500 m
+Planting-1050,2025.0,3061,North Cornwall Seaton Looe and Fowey,575.4,29.90173907948237,>500 m–1 km,>0–100 m,False,True,Priority habitat only within 500 m
+Planting-1051,2025.0,3061,North Cornwall Seaton Looe and Fowey,575.4,29.90173907948237,>500 m–1 km,>0–100 m,False,True,Priority habitat only within 500 m
+Planting-1052,2024.0,3113,Cornwall West and the Fal,256.3,261.9184777749655,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-1056,2026.0,3113,Cornwall West and the Fal,14.9,3.97333612986678,>0–100 m,>0–100 m,True,True,Both within 500 m
+Planting-1057,2023.0,3113,Cornwall West and the Fal,83.5,83.64906766756458,>0–100 m,>0–100 m,True,True,Both within 500 m
+Planting-1058,2023.0,3113,Cornwall West and the Fal,22.2,25.921621371766307,>0–100 m,>0–100 m,True,True,Both within 500 m
+Planting-1059,2025.0,3113,Cornwall West and the Fal,812.9,39.92568593015707,>500 m–1 km,>0–100 m,False,True,Priority habitat only within 500 m
+Planting-1060,2025.0,3113,Cornwall West and the Fal,812.9,39.92568593015707,>500 m–1 km,>0–100 m,False,True,Priority habitat only within 500 m
+Planting-1061,2025.0,3113,Cornwall West and the Fal,812.9,39.92568593015707,>500 m–1 km,>0–100 m,False,True,Priority habitat only within 500 m
+Planting-1065,2025.0,3113,Cornwall West and the Fal,53.3,23.163991452401657,>0–100 m,>0–100 m,True,True,Both within 500 m
+Planting-1066,2025.0,3113,Cornwall West and the Fal,53.3,23.163991452401657,>0–100 m,>0–100 m,True,True,Both within 500 m
+Planting-1067,2026.0,3089,Tamar,180.4,185.75618697838524,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-1068,2025.0,3089,Tamar,61.9,84.56771261049683,>0–100 m,>0–100 m,True,True,Both within 500 m
+Planting-1069,2025.0,3089,Tamar,61.9,84.56771261049683,>0–100 m,>0–100 m,True,True,Both within 500 m
+Planting-1076,2025.0,3113,Cornwall West and the Fal,101.8,140.82276662488883,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-1077,2025.0,3113,Cornwall West and the Fal,101.8,140.82276662488883,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-1080,2025.0,3113,Cornwall West and the Fal,380.9,384.62599321958834,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-1081,2024.0,3113,Cornwall West and the Fal,380.9,384.62599321958834,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-1082,2025.0,3113,Cornwall West and the Fal,419.2,553.8162086831935,>100–500 m,>500 m–1 km,False,True,Woodland only within 500 m
+Planting-1083,2025.0,3113,Cornwall West and the Fal,419.2,553.8162086831935,>100–500 m,>500 m–1 km,False,True,Woodland only within 500 m
+Planting-1084,2026.0,3113,Cornwall West and the Fal,419.2,553.8162086831935,>100–500 m,>500 m–1 km,False,True,Woodland only within 500 m
+Planting-1085,2025.0,3113,Cornwall West and the Fal,419.2,553.8162086831935,>100–500 m,>500 m–1 km,False,True,Woodland only within 500 m
+Planting-1086,2025.0,3113,Cornwall West and the Fal,53.3,23.163991452401657,>0–100 m,>0–100 m,True,True,Both within 500 m
+Planting-1090,2022.0,3113,Cornwall West and the Fal,347.9,737.5814585844034,>100–500 m,>500 m–1 km,False,True,Woodland only within 500 m
+Planting-1091,2022.0,3113,Cornwall West and the Fal,216.5,268.3767053972828,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-1092,2023.0,3113,Cornwall West and the Fal,23.8,51.046302510172616,>0–100 m,>0–100 m,True,True,Both within 500 m
+Planting-1093,2022.0,3061,North Cornwall Seaton Looe and Fowey,522.8,285.5253803117326,>500 m–1 km,>100–500 m,False,True,Priority habitat only within 500 m
+Planting-1094,2024.0,3089,Tamar,33.8,36.333548624186825,>0–100 m,>0–100 m,True,True,Both within 500 m
+Planting-1096,2025.0,3089,Tamar,74.0,557.1224730710018,>0–100 m,>500 m–1 km,False,True,Woodland only within 500 m
+Planting-1098,2025.0,3089,Tamar,74.0,557.1224730710018,>0–100 m,>500 m–1 km,False,True,Woodland only within 500 m
+Planting-1099,2025.0,3089,Tamar,74.0,557.1224730710018,>0–100 m,>500 m–1 km,False,True,Woodland only within 500 m
+Planting-1103,2016.0,3061,North Cornwall Seaton Looe and Fowey,20.9,31.6801925493552,>0–100 m,>0–100 m,True,True,Both within 500 m
+Planting-1104,2024.0,3113,Cornwall West and the Fal,661.5,462.14368425853695,>500 m–1 km,>100–500 m,False,True,Priority habitat only within 500 m
+Planting-1105,2024.0,3061,North Cornwall Seaton Looe and Fowey,284.3,269.29495093669817,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-1106,2024.0,3113,Cornwall West and the Fal,65.7,62.89460642654303,>0–100 m,>0–100 m,True,True,Both within 500 m
+Planting-1107,2026.0,3061,North Cornwall Seaton Looe and Fowey,215.9,149.1250901093185,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-1108,2025.0,3061,North Cornwall Seaton Looe and Fowey,22.5,22.332588296023392,>0–100 m,>0–100 m,True,True,Both within 500 m
+Planting-1109,2025.0,3061,North Cornwall Seaton Looe and Fowey,22.5,22.332588296023392,>0–100 m,>0–100 m,True,True,Both within 500 m
+Planting-1110,2025.0,3061,North Cornwall Seaton Looe and Fowey,22.5,22.332588296023392,>0–100 m,>0–100 m,True,True,Both within 500 m
+Planting-1111,2025.0,3061,North Cornwall Seaton Looe and Fowey,22.5,22.332588296023392,>0–100 m,>0–100 m,True,True,Both within 500 m
+Planting-1112,2025.0,3061,North Cornwall Seaton Looe and Fowey,22.5,22.332588296023392,>0–100 m,>0–100 m,True,True,Both within 500 m
+Planting-1113,2026.0,3113,Cornwall West and the Fal,195.1,192.4332871413588,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-1114,2025.0,3113,Cornwall West and the Fal,92.3,97.99003265599433,>0–100 m,>0–100 m,True,True,Both within 500 m
+Planting-1115,2025.0,3113,Cornwall West and the Fal,92.3,97.99003265599433,>0–100 m,>0–100 m,True,True,Both within 500 m
+Planting-1116,2026.0,3113,Cornwall West and the Fal,92.3,97.99003265599433,>0–100 m,>0–100 m,True,True,Both within 500 m
+Planting-1117,2026.0,3113,Cornwall West and the Fal,92.3,97.99003265599433,>0–100 m,>0–100 m,True,True,Both within 500 m
+Planting-1118,2025.0,3113,Cornwall West and the Fal,92.3,97.99003265599433,>0–100 m,>0–100 m,True,True,Both within 500 m
+Planting-1119,2024.0,3061,North Cornwall Seaton Looe and Fowey,14.9,13.116935269474263,>0–100 m,>0–100 m,True,True,Both within 500 m
+Planting-1121,2025.0,3113,Cornwall West and the Fal,600.0,57.99600638766215,>500 m–1 km,>0–100 m,False,True,Priority habitat only within 500 m
+Planting-1122,2025.0,3113,Cornwall West and the Fal,222.2,218.9246285827417,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-1123,2025.0,3113,Cornwall West and the Fal,236.1,55.59657889015357,>100–500 m,>0–100 m,True,True,Both within 500 m
+Planting-1124,2025.0,3113,Cornwall West and the Fal,236.1,55.59657889015357,>100–500 m,>0–100 m,True,True,Both within 500 m
+Planting-1125,2025.0,3113,Cornwall West and the Fal,144.2,142.55431245637172,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-1126,2025.0,3113,Cornwall West and the Fal,144.2,142.55431245637172,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-1127,2022.0,3061,North Cornwall Seaton Looe and Fowey,1023.6,25.285347535967805,>1 km,>0–100 m,False,False,Priority habitat only within 500 m
+Planting-1128,2023.0,3061,North Cornwall Seaton Looe and Fowey,1023.6,25.285347535967805,>1 km,>0–100 m,False,False,Priority habitat only within 500 m
+Planting-1129,2025.0,3113,Cornwall West and the Fal,21.7,5.610516731908999,>0–100 m,>0–100 m,True,True,Both within 500 m
+Planting-1130,2021.0,3089,Tamar,274.7,275.73465959112866,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-1132,2026.0,3113,Cornwall West and the Fal,297.4,76.95179270134524,>100–500 m,>0–100 m,True,True,Both within 500 m
+Planting-1133,2025.0,3113,Cornwall West and the Fal,297.4,76.95179270134524,>100–500 m,>0–100 m,True,True,Both within 500 m
+Planting-1134,2025.0,3089,Tamar,0.0,13.298018649358784,Inside mapped feature,>0–100 m,True,True,Both within 500 m
+Planting-1135,2025.0,3113,Cornwall West and the Fal,89.6,94.71789468596543,>0–100 m,>0–100 m,True,True,Both within 500 m
+Planting-1136,2025.0,3113,Cornwall West and the Fal,83.5,83.64906766756458,>0–100 m,>0–100 m,True,True,Both within 500 m
+Planting-1138,2025.0,3061,North Cornwall Seaton Looe and Fowey,18.8,17.92123042653139,>0–100 m,>0–100 m,True,True,Both within 500 m
+Planting-1139,2025.0,3061,North Cornwall Seaton Looe and Fowey,18.8,17.92123042653139,>0–100 m,>0–100 m,True,True,Both within 500 m
+Planting-1140,2025.0,3061,North Cornwall Seaton Looe and Fowey,18.8,17.92123042653139,>0–100 m,>0–100 m,True,True,Both within 500 m
+Planting-1141,2025.0,3061,North Cornwall Seaton Looe and Fowey,138.2,168.6913975282968,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-1142,2026.0,3061,North Cornwall Seaton Looe and Fowey,112.0,110.66381612761336,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-1144,2024.0,3113,Cornwall West and the Fal,96.8,96.2988234618212,>0–100 m,>0–100 m,True,True,Both within 500 m
+Planting-1145,2024.0,3113,Cornwall West and the Fal,0.4,19.83282492805425,>0–100 m,>0–100 m,True,True,Both within 500 m
+Planting-1146,2026.0,3061,North Cornwall Seaton Looe and Fowey,98.6,158.47271058451955,>0–100 m,>100–500 m,True,True,Both within 500 m
+Planting-1147,2026.0,3061,North Cornwall Seaton Looe and Fowey,98.6,158.47271058451955,>0–100 m,>100–500 m,True,True,Both within 500 m
+Planting-1148,2026.0,3061,North Cornwall Seaton Looe and Fowey,98.6,158.47271058451955,>0–100 m,>100–500 m,True,True,Both within 500 m
+Planting-1149,2026.0,3061,North Cornwall Seaton Looe and Fowey,98.6,158.47271058451955,>0–100 m,>100–500 m,True,True,Both within 500 m
+Planting-1150,2025.0,3113,Cornwall West and the Fal,195.1,192.4332871413588,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-1151,2025.0,3089,Tamar,269.5,272.67598812510977,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-1152,2025.0,3089,Tamar,269.5,272.67598812510977,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-1153,2026.0,3089,Tamar,269.5,272.67598812510977,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-1154,2026.0,3089,Tamar,269.5,272.67598812510977,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-1156,2025.0,3061,North Cornwall Seaton Looe and Fowey,12.2,10.104585440384742,>0–100 m,>0–100 m,True,True,Both within 500 m
+Planting-1157,2025.0,3061,North Cornwall Seaton Looe and Fowey,36.2,38.174984027112295,>0–100 m,>0–100 m,True,True,Both within 500 m
+Planting-1159,2025.0,3061,North Cornwall Seaton Looe and Fowey,105.3,101.74595667633444,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-1160,2025.0,3061,North Cornwall Seaton Looe and Fowey,105.3,101.74595667633444,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-1161,2025.0,3113,Cornwall West and the Fal,132.4,59.82561992993746,>100–500 m,>0–100 m,True,True,Both within 500 m
+Planting-1162,2025.0,3113,Cornwall West and the Fal,150.1,15.794248808282822,>100–500 m,>0–100 m,True,True,Both within 500 m
+Planting-1163,,3113,Cornwall West and the Fal,150.1,15.794248808282822,>100–500 m,>0–100 m,True,True,Both within 500 m
+Planting-1164,2025.0,3061,North Cornwall Seaton Looe and Fowey,111.5,484.9604441601354,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-1165,2025.0,3061,North Cornwall Seaton Looe and Fowey,111.5,484.9604441601354,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-1167,2025.0,3113,Cornwall West and the Fal,223.9,194.31297640684147,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-1168,2025.0,3113,Cornwall West and the Fal,223.9,194.31297640684147,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-1169,2025.0,3113,Cornwall West and the Fal,223.9,194.31297640684147,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-1170,2025.0,3061,North Cornwall Seaton Looe and Fowey,310.0,309.13978945896366,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-1171,2025.0,3061,North Cornwall Seaton Looe and Fowey,35.9,34.003014572734585,>0–100 m,>0–100 m,True,True,Both within 500 m
+Planting-1172,2026.0,3113,Cornwall West and the Fal,105.5,103.5081666343332,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-1173,2026.0,3113,Cornwall West and the Fal,105.5,103.5081666343332,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-1174,2025.0,3061,North Cornwall Seaton Looe and Fowey,229.8,241.3224900273492,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-1175,2025.0,3113,Cornwall West and the Fal,0.0,5.316093166378847,Inside mapped feature,>0–100 m,True,True,Both within 500 m
+Planting-1176,2025.0,3113,Cornwall West and the Fal,0.0,5.316093166378847,Inside mapped feature,>0–100 m,True,True,Both within 500 m
+Planting-1177,2024.0,3113,Cornwall West and the Fal,240.6,113.1794013944231,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-1178,2024.0,3113,Cornwall West and the Fal,240.6,113.1794013944231,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-1179,2025.0,3113,Cornwall West and the Fal,240.6,113.1794013944231,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-1180,2025.0,3089,Tamar,201.8,207.44680209723373,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-1181,2025.0,3061,North Cornwall Seaton Looe and Fowey,302.5,304.20854598967827,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-1182,2025.0,3061,North Cornwall Seaton Looe and Fowey,302.5,304.20854598967827,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-1183,2026.0,3089,Tamar,914.7,747.4340362207349,>500 m–1 km,>500 m–1 km,False,True,Neither within 500 m
+Planting-1184,2026.0,3089,Tamar,914.7,747.4340362207349,>500 m–1 km,>500 m–1 km,False,True,Neither within 500 m
+Planting-1186,2021.0,3113,Cornwall West and the Fal,412.6,125.68811916799464,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-1187,2026.0,3061,North Cornwall Seaton Looe and Fowey,159.6,151.67555067263694,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-1188,,3061,North Cornwall Seaton Looe and Fowey,159.6,151.67555067263694,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-1189,2026.0,3061,North Cornwall Seaton Looe and Fowey,159.6,151.67555067263694,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-1190,2025.0,3113,Cornwall West and the Fal,57.2,180.4724521914029,>0–100 m,>100–500 m,True,True,Both within 500 m
+Planting-1191,2025.0,3113,Cornwall West and the Fal,36.7,32.93916817791344,>0–100 m,>0–100 m,True,True,Both within 500 m
+Planting-1192,2024.0,3113,Cornwall West and the Fal,403.9,402.0046886544368,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-1193,2026.0,3089,Tamar,240.6,265.8887963041044,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-1194,2025.0,3089,Tamar,240.6,265.8887963041044,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-1195,2026.0,3089,Tamar,240.6,265.8887963041044,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-1197,2024.0,3113,Cornwall West and the Fal,117.8,98.52027418306965,>100–500 m,>0–100 m,True,True,Both within 500 m
+Planting-1198,2025.0,3113,Cornwall West and the Fal,80.6,119.1554488894924,>0–100 m,>100–500 m,True,True,Both within 500 m
+Planting-1199,2025.0,3113,Cornwall West and the Fal,80.6,119.1554488894924,>0–100 m,>100–500 m,True,True,Both within 500 m
+Planting-1200,2025.0,3089,Tamar,140.3,152.40142150783228,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-1201,2025.0,3089,Tamar,140.3,152.40142150783228,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-1202,2025.0,3113,Cornwall West and the Fal,44.4,43.1824837180589,>0–100 m,>0–100 m,True,True,Both within 500 m
+Planting-1203,2025.0,3113,Cornwall West and the Fal,44.4,43.1824837180589,>0–100 m,>0–100 m,True,True,Both within 500 m
+Planting-1204,2025.0,3113,Cornwall West and the Fal,44.4,43.1824837180589,>0–100 m,>0–100 m,True,True,Both within 500 m
+Planting-1205,2025.0,3061,North Cornwall Seaton Looe and Fowey,574.0,576.7952628966268,>500 m–1 km,>500 m–1 km,False,True,Neither within 500 m
+Planting-1206,2026.0,3061,North Cornwall Seaton Looe and Fowey,56.6,67.07557901343641,>0–100 m,>0–100 m,True,True,Both within 500 m
+Planting-1207,2025.0,3061,North Cornwall Seaton Looe and Fowey,56.6,67.07557901343641,>0–100 m,>0–100 m,True,True,Both within 500 m
+Planting-1208,2025.0,3061,North Cornwall Seaton Looe and Fowey,56.6,67.07557901343641,>0–100 m,>0–100 m,True,True,Both within 500 m
+Planting-1209,2025.0,3113,Cornwall West and the Fal,337.0,340.61509361738894,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-1210,2025.0,3113,Cornwall West and the Fal,337.0,340.61509361738894,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-1211,2025.0,3113,Cornwall West and the Fal,155.5,153.05666306120412,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-1212,2025.0,3113,Cornwall West and the Fal,221.9,220.2884082289322,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-1213,2025.0,3113,Cornwall West and the Fal,221.9,220.2884082289322,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-1214,2025.0,3113,Cornwall West and the Fal,189.0,186.17642068987152,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-1215,2025.0,3113,Cornwall West and the Fal,429.7,427.6536829022414,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-1216,2025.0,3113,Cornwall West and the Fal,132.4,129.06225784479687,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-1217,2025.0,3113,Cornwall West and the Fal,132.4,129.06225784479687,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-1219,2025.0,3113,Cornwall West and the Fal,334.3,337.64298852415953,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-1220,2025.0,3113,Cornwall West and the Fal,257.3,255.6231423399508,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-1221,2025.0,3113,Cornwall West and the Fal,91.4,87.46121400938314,>0–100 m,>0–100 m,True,True,Both within 500 m
+Planting-1222,2025.0,3113,Cornwall West and the Fal,101.9,75.51060218227934,>100–500 m,>0–100 m,True,True,Both within 500 m
+Planting-1223,2025.0,3113,Cornwall West and the Fal,6.1,10.145140649818655,>0–100 m,>0–100 m,True,True,Both within 500 m
+Planting-1224,2025.0,3113,Cornwall West and the Fal,15.9,12.182364302478415,>0–100 m,>0–100 m,True,True,Both within 500 m
+Planting-1225,2025.0,3113,Cornwall West and the Fal,46.7,44.308427270259145,>0–100 m,>0–100 m,True,True,Both within 500 m
+Planting-1226,2025.0,3113,Cornwall West and the Fal,0.0,323.7980427674045,Inside mapped feature,>100–500 m,True,True,Both within 500 m
+Planting-1227,2025.0,3113,Cornwall West and the Fal,259.6,257.23196632577003,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-1228,2025.0,3113,Cornwall West and the Fal,201.1,197.37267997384475,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-1229,2025.0,3113,Cornwall West and the Fal,255.2,256.92883314236167,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-1230,2025.0,3113,Cornwall West and the Fal,138.0,139.8279946927879,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-1231,2025.0,3113,Cornwall West and the Fal,56.9,19.702029325274165,>0–100 m,>0–100 m,True,True,Both within 500 m
+Planting-1232,2025.0,3113,Cornwall West and the Fal,305.6,483.2076623974672,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-1233,2024.0,3113,Cornwall West and the Fal,326.1,384.8510831478784,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-1234,2025.0,3113,Cornwall West and the Fal,567.2,502.8050506911142,>500 m–1 km,>500 m–1 km,False,True,Neither within 500 m
+Planting-1235,2025.0,3113,Cornwall West and the Fal,776.4,390.12597793079306,>500 m–1 km,>100–500 m,False,True,Priority habitat only within 500 m
+Planting-1236,2025.0,3113,Cornwall West and the Fal,1006.0,380.1259164536157,>1 km,>100–500 m,False,False,Priority habitat only within 500 m
+Planting-1237,2025.0,3113,Cornwall West and the Fal,310.2,575.856961579133,>100–500 m,>500 m–1 km,False,True,Woodland only within 500 m
+Planting-1239,,3113,Cornwall West and the Fal,264.5,315.47434412355875,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-1240,2025.0,3113,Cornwall West and the Fal,264.5,315.47434412355875,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-1242,2025.0,3113,Cornwall West and the Fal,82.6,80.8684883004509,>0–100 m,>0–100 m,True,True,Both within 500 m
+Planting-1243,2025.0,3113,Cornwall West and the Fal,223.9,194.31297640684147,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-1245,2025.0,3113,Cornwall West and the Fal,171.2,175.72839616229828,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-1246,2025.0,3113,Cornwall West and the Fal,171.2,175.72839616229828,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-1247,2025.0,3113,Cornwall West and the Fal,171.2,175.72839616229828,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-1248,2025.0,3113,Cornwall West and the Fal,171.2,175.72839616229828,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-1249,2025.0,3113,Cornwall West and the Fal,33.1,36.95048736999467,>0–100 m,>0–100 m,True,True,Both within 500 m
+Planting-1251,2026.0,3113,Cornwall West and the Fal,646.2,594.9918636414876,>500 m–1 km,>500 m–1 km,False,True,Neither within 500 m
+Planting-1252,2026.0,3113,Cornwall West and the Fal,646.2,594.9918636414876,>500 m–1 km,>500 m–1 km,False,True,Neither within 500 m
+Planting-1253,2025.0,3113,Cornwall West and the Fal,632.4,631.7840736863444,>500 m–1 km,>500 m–1 km,False,True,Neither within 500 m
+Planting-1254,2025.0,3113,Cornwall West and the Fal,632.4,631.7840736863444,>500 m–1 km,>500 m–1 km,False,True,Neither within 500 m
+Planting-1255,2025.0,3113,Cornwall West and the Fal,632.4,631.7840736863444,>500 m–1 km,>500 m–1 km,False,True,Neither within 500 m
+Planting-1256,2026.0,3113,Cornwall West and the Fal,632.4,631.7840736863444,>500 m–1 km,>500 m–1 km,False,True,Neither within 500 m
+Planting-1257,2026.0,3061,North Cornwall Seaton Looe and Fowey,314.9,284.19561309093694,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-1258,2025.0,3061,North Cornwall Seaton Looe and Fowey,711.3,186.43071000104567,>500 m–1 km,>100–500 m,False,True,Priority habitat only within 500 m
+Planting-1259,2025.0,3061,North Cornwall Seaton Looe and Fowey,711.3,186.43071000104567,>500 m–1 km,>100–500 m,False,True,Priority habitat only within 500 m
+Planting-1260,2025.0,3061,North Cornwall Seaton Looe and Fowey,711.3,186.43071000104567,>500 m–1 km,>100–500 m,False,True,Priority habitat only within 500 m
+Planting-1261,2024.0,3061,North Cornwall Seaton Looe and Fowey,43.1,199.71101111678925,>0–100 m,>100–500 m,True,True,Both within 500 m
+Planting-1262,2025.0,3113,Cornwall West and the Fal,73.9,169.0134106158487,>0–100 m,>100–500 m,True,True,Both within 500 m
+Planting-1263,2025.0,3113,Cornwall West and the Fal,73.9,169.0134106158487,>0–100 m,>100–500 m,True,True,Both within 500 m
+Planting-1264,2026.0,3113,Cornwall West and the Fal,65.5,62.37513767555942,>0–100 m,>0–100 m,True,True,Both within 500 m
+Planting-1265,2026.0,3113,Cornwall West and the Fal,65.5,62.37513767555942,>0–100 m,>0–100 m,True,True,Both within 500 m
+Planting-1266,2025.0,3113,Cornwall West and the Fal,65.5,62.37513767555942,>0–100 m,>0–100 m,True,True,Both within 500 m
+Planting-1267,2025.0,3113,Cornwall West and the Fal,65.5,62.37513767555942,>0–100 m,>0–100 m,True,True,Both within 500 m
+Planting-1268,2026.0,3113,Cornwall West and the Fal,65.5,62.37513767555942,>0–100 m,>0–100 m,True,True,Both within 500 m
+Planting-1269,2025.0,3089,Tamar,94.8,95.0302057243734,>0–100 m,>0–100 m,True,True,Both within 500 m
+Planting-1270,2025.0,3113,Cornwall West and the Fal,261.9,264.1707606171653,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-1271,2025.0,3113,Cornwall West and the Fal,261.9,264.1707606171653,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-1274,2025.0,3113,Cornwall West and the Fal,20.8,21.901051664852893,>0–100 m,>0–100 m,True,True,Both within 500 m
+Planting-1275,2025.0,3113,Cornwall West and the Fal,20.8,21.901051664852893,>0–100 m,>0–100 m,True,True,Both within 500 m
+Planting-1276,2025.0,3113,Cornwall West and the Fal,20.8,21.901051664852893,>0–100 m,>0–100 m,True,True,Both within 500 m
+Planting-1278,2025.0,3113,Cornwall West and the Fal,272.4,275.8316321603211,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-1279,2025.0,3113,Cornwall West and the Fal,108.8,108.1750621961318,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-1280,2025.0,3113,Cornwall West and the Fal,108.8,108.1750621961318,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-1281,2025.0,3061,North Cornwall Seaton Looe and Fowey,0.0,299.7078345660313,Inside mapped feature,>100–500 m,True,True,Both within 500 m
+Planting-1282,2025.0,3061,North Cornwall Seaton Looe and Fowey,0.0,299.7078345660313,Inside mapped feature,>100–500 m,True,True,Both within 500 m
+Planting-1283,2025.0,3061,North Cornwall Seaton Looe and Fowey,0.0,299.7078345660313,Inside mapped feature,>100–500 m,True,True,Both within 500 m
+Planting-1284,2025.0,3061,North Cornwall Seaton Looe and Fowey,0.0,299.7078345660313,Inside mapped feature,>100–500 m,True,True,Both within 500 m
+Planting-1285,2025.0,3113,Cornwall West and the Fal,20.8,21.901051664852893,>0–100 m,>0–100 m,True,True,Both within 500 m
+Planting-1286,2025.0,3061,North Cornwall Seaton Looe and Fowey,234.7,243.63319607088368,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-1287,2025.0,3061,North Cornwall Seaton Looe and Fowey,234.7,243.63319607088368,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-1288,2025.0,3061,North Cornwall Seaton Looe and Fowey,234.7,243.63319607088368,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-1290,2025.0,3061,North Cornwall Seaton Looe and Fowey,571.5,570.412221905937,>500 m–1 km,>500 m–1 km,False,True,Neither within 500 m
+Planting-1291,2025.0,3113,Cornwall West and the Fal,51.7,51.40857307914776,>0–100 m,>0–100 m,True,True,Both within 500 m
+Planting-1292,2025.0,3113,Cornwall West and the Fal,51.7,51.40857307914776,>0–100 m,>0–100 m,True,True,Both within 500 m
+Planting-1295,2025.0,3113,Cornwall West and the Fal,51.7,51.40857307914776,>0–100 m,>0–100 m,True,True,Both within 500 m
+Planting-1296,2026.0,3061,North Cornwall Seaton Looe and Fowey,13.2,15.394828087397189,>0–100 m,>0–100 m,True,True,Both within 500 m
+Planting-1297,2025.0,3061,North Cornwall Seaton Looe and Fowey,571.5,570.412221905937,>500 m–1 km,>500 m–1 km,False,True,Neither within 500 m
+Planting-1298,2025.0,3061,North Cornwall Seaton Looe and Fowey,571.5,570.412221905937,>500 m–1 km,>500 m–1 km,False,True,Neither within 500 m
+Planting-1299,2025.0,3061,North Cornwall Seaton Looe and Fowey,571.5,570.412221905937,>500 m–1 km,>500 m–1 km,False,True,Neither within 500 m
+Planting-1300,2025.0,3061,North Cornwall Seaton Looe and Fowey,571.5,570.412221905937,>500 m–1 km,>500 m–1 km,False,True,Neither within 500 m
+Planting-1301,2026.0,3089,Tamar,61.1,64.50393631415325,>0–100 m,>0–100 m,True,True,Both within 500 m
+Planting-1302,2025.0,3089,Tamar,61.1,64.50393631415325,>0–100 m,>0–100 m,True,True,Both within 500 m
+Planting-1303,2026.0,3089,Tamar,61.1,64.50393631415325,>0–100 m,>0–100 m,True,True,Both within 500 m
+Planting-1304,2025.0,3089,Tamar,61.1,64.50393631415325,>0–100 m,>0–100 m,True,True,Both within 500 m
+Planting-1305,2025.0,3089,Tamar,61.1,64.50393631415325,>0–100 m,>0–100 m,True,True,Both within 500 m
+Planting-1306,2025.0,3089,Tamar,61.1,64.50393631415325,>0–100 m,>0–100 m,True,True,Both within 500 m
+Planting-1307,2025.0,3061,North Cornwall Seaton Looe and Fowey,285.2,285.6624410891288,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-1308,2025.0,3061,North Cornwall Seaton Looe and Fowey,95.0,395.5120692211735,>0–100 m,>100–500 m,True,True,Both within 500 m
+Planting-1309,2026.0,3061,North Cornwall Seaton Looe and Fowey,21.5,7.460965085928693,>0–100 m,>0–100 m,True,True,Both within 500 m
+Planting-1310,2026.0,3061,North Cornwall Seaton Looe and Fowey,21.5,7.460965085928693,>0–100 m,>0–100 m,True,True,Both within 500 m
+Planting-1311,2026.0,3061,North Cornwall Seaton Looe and Fowey,21.5,7.460965085928693,>0–100 m,>0–100 m,True,True,Both within 500 m
+Planting-1312,2026.0,3061,North Cornwall Seaton Looe and Fowey,21.5,7.460965085928693,>0–100 m,>0–100 m,True,True,Both within 500 m
+Planting-1313,2026.0,3061,North Cornwall Seaton Looe and Fowey,21.5,7.460965085928693,>0–100 m,>0–100 m,True,True,Both within 500 m
+Planting-1315,2026.0,3089,Tamar,14.5,8.214508431573647,>0–100 m,>0–100 m,True,True,Both within 500 m
+Planting-1317,2026.0,3089,Tamar,192.1,190.45065082595207,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-1318,2026.0,3089,Tamar,14.5,8.214508431573647,>0–100 m,>0–100 m,True,True,Both within 500 m
+Planting-1319,2025.0,3061,North Cornwall Seaton Looe and Fowey,310.0,308.2920539031991,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-1322,2025.0,3061,North Cornwall Seaton Looe and Fowey,106.6,98.11540489348783,>100–500 m,>0–100 m,True,True,Both within 500 m
+Planting-1323,2025.0,3113,Cornwall West and the Fal,199.1,198.0818866875508,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-1324,2025.0,3113,Cornwall West and the Fal,199.1,198.0818866875508,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-1325,2026.0,3113,Cornwall West and the Fal,199.1,198.0818866875508,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-1326,2025.0,3113,Cornwall West and the Fal,141.4,141.38429550650346,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-1327,2026.0,3113,Cornwall West and the Fal,141.4,141.38429550650346,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-1328,2025.0,3113,Cornwall West and the Fal,141.4,141.38429550650346,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-1329,2026.0,3113,Cornwall West and the Fal,141.4,141.38429550650346,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-1330,2025.0,3113,Cornwall West and the Fal,111.5,109.57831217824678,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-1331,2026.0,3113,Cornwall West and the Fal,111.5,109.57831217824678,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-1332,2025.0,3061,North Cornwall Seaton Looe and Fowey,6.9,0.0,>0–100 m,Inside mapped feature,True,True,Both within 500 m
+Planting-1333,2025.0,3061,North Cornwall Seaton Looe and Fowey,6.9,0.0,>0–100 m,Inside mapped feature,True,True,Both within 500 m
+Planting-1334,2025.0,3113,Cornwall West and the Fal,108.4,40.09535135099328,>100–500 m,>0–100 m,True,True,Both within 500 m
+Planting-1337,2025.0,3061,North Cornwall Seaton Looe and Fowey,95.0,395.5120692211735,>0–100 m,>100–500 m,True,True,Both within 500 m
+Planting-1338,2021.0,3113,Cornwall West and the Fal,678.6,531.5679646341125,>500 m–1 km,>500 m–1 km,False,True,Neither within 500 m
+Planting-1339,2021.0,3113,Cornwall West and the Fal,678.6,531.5679646341125,>500 m–1 km,>500 m–1 km,False,True,Neither within 500 m
+Planting-1340,2025.0,3113,Cornwall West and the Fal,21.5,25.407237860277228,>0–100 m,>0–100 m,True,True,Both within 500 m
+Planting-1344,2025.0,3113,Cornwall West and the Fal,66.1,102.79529415345702,>0–100 m,>100–500 m,True,True,Both within 500 m
+Planting-1345,2025.0,3113,Cornwall West and the Fal,201.2,101.62617278392294,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-1346,2025.0,3113,Cornwall West and the Fal,201.2,101.62617278392294,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-1347,2025.0,3089,Tamar,141.7,161.08506851911957,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-1348,2026.0,3113,Cornwall West and the Fal,290.8,237.4071359500805,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-1349,2025.0,3113,Cornwall West and the Fal,81.8,151.27090837931036,>0–100 m,>100–500 m,True,True,Both within 500 m
+Planting-1350,2025.0,3113,Cornwall West and the Fal,66.1,102.79529415345702,>0–100 m,>100–500 m,True,True,Both within 500 m
+Planting-1351,2025.0,3113,Cornwall West and the Fal,66.1,102.79529415345702,>0–100 m,>100–500 m,True,True,Both within 500 m
+Planting-1352,2025.0,3113,Cornwall West and the Fal,88.9,87.63583741878035,>0–100 m,>0–100 m,True,True,Both within 500 m
+Planting-1353,2026.0,3061,North Cornwall Seaton Looe and Fowey,119.3,118.28727404068898,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-1354,2026.0,3061,North Cornwall Seaton Looe and Fowey,119.3,118.28727404068898,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-1355,2025.0,3113,Cornwall West and the Fal,38.2,158.0425224432128,>0–100 m,>100–500 m,True,True,Both within 500 m
+Planting-1356,2025.0,3113,Cornwall West and the Fal,38.2,158.0425224432128,>0–100 m,>100–500 m,True,True,Both within 500 m
+Planting-1357,2025.0,3113,Cornwall West and the Fal,38.2,158.0425224432128,>0–100 m,>100–500 m,True,True,Both within 500 m
+Planting-1358,2025.0,3113,Cornwall West and the Fal,429.7,427.6536829022414,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-1359,2025.0,3113,Cornwall West and the Fal,0.0,11.24424547775894,Inside mapped feature,>0–100 m,True,True,Both within 500 m
+Planting-1360,2026.0,3061,North Cornwall Seaton Looe and Fowey,0.0,296.5498374645149,Inside mapped feature,>100–500 m,True,True,Both within 500 m
+Planting-1361,2025.0,3061,North Cornwall Seaton Looe and Fowey,0.0,296.5498374645149,Inside mapped feature,>100–500 m,True,True,Both within 500 m
+Planting-1365,2026.0,3061,North Cornwall Seaton Looe and Fowey,113.8,29.6501338721991,>100–500 m,>0–100 m,True,True,Both within 500 m
+Planting-1367,2026.0,3089,Tamar,41.1,43.40132025582384,>0–100 m,>0–100 m,True,True,Both within 500 m
+Planting-1368,2026.0,3061,North Cornwall Seaton Looe and Fowey,229.8,241.3224900273492,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-1369,2026.0,3113,Cornwall West and the Fal,18.8,15.42865483460683,>0–100 m,>0–100 m,True,True,Both within 500 m
+Planting-1370,2026.0,3113,Cornwall West and the Fal,18.8,15.42865483460683,>0–100 m,>0–100 m,True,True,Both within 500 m
+Planting-1371,2026.0,3113,Cornwall West and the Fal,18.8,15.42865483460683,>0–100 m,>0–100 m,True,True,Both within 500 m
+Planting-1372,2026.0,3113,Cornwall West and the Fal,18.8,15.42865483460683,>0–100 m,>0–100 m,True,True,Both within 500 m
+Planting-1373,2025.0,3113,Cornwall West and the Fal,42.6,11.516486644142208,>0–100 m,>0–100 m,True,True,Both within 500 m
+Planting-1374,2025.0,3089,Tamar,201.8,207.44680209723373,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-1375,2025.0,3089,Tamar,74.0,557.1224730710018,>0–100 m,>500 m–1 km,False,True,Woodland only within 500 m
+Planting-1376,2025.0,3113,Cornwall West and the Fal,45.1,44.85287058838043,>0–100 m,>0–100 m,True,True,Both within 500 m
+Planting-1377,2025.0,3113,Cornwall West and the Fal,45.1,44.85287058838043,>0–100 m,>0–100 m,True,True,Both within 500 m
+Planting-1378,2025.0,3089,Tamar,61.1,64.50393631415325,>0–100 m,>0–100 m,True,True,Both within 500 m
+Planting-1379,2025.0,3061,North Cornwall Seaton Looe and Fowey,571.5,570.412221905937,>500 m–1 km,>500 m–1 km,False,True,Neither within 500 m
+Planting-1380,2025.0,3061,North Cornwall Seaton Looe and Fowey,15.6,85.41764044910184,>0–100 m,>0–100 m,True,True,Both within 500 m
+Planting-1381,2025.0,3089,Tamar,285.5,287.12771249105094,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-1382,2025.0,3061,North Cornwall Seaton Looe and Fowey,272.6,0.0,>100–500 m,Inside mapped feature,True,True,Both within 500 m
+Planting-1383,2024.0,3061,North Cornwall Seaton Looe and Fowey,272.8,272.55679063857264,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-1385,2026.0,3061,North Cornwall Seaton Looe and Fowey,229.8,241.3224900273492,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-1386,2025.0,3113,Cornwall West and the Fal,307.9,348.84719061505734,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-1387,2025.0,3113,Cornwall West and the Fal,14.0,19.31698395203073,>0–100 m,>0–100 m,True,True,Both within 500 m
+Planting-1388,2025.0,3089,Tamar,215.4,217.2019562530131,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-1389,2026.0,3113,Cornwall West and the Fal,47.7,48.86185549504632,>0–100 m,>0–100 m,True,True,Both within 500 m
+Planting-1390,2026.0,3113,Cornwall West and the Fal,47.7,48.86185549504632,>0–100 m,>0–100 m,True,True,Both within 500 m
+Planting-1391,2026.0,3113,Cornwall West and the Fal,146.3,67.91600974830082,>100–500 m,>0–100 m,True,True,Both within 500 m
+Planting-1392,2026.0,3113,Cornwall West and the Fal,146.3,67.91600974830082,>100–500 m,>0–100 m,True,True,Both within 500 m
+Planting-1393,2026.0,3113,Cornwall West and the Fal,146.3,67.91600974830082,>100–500 m,>0–100 m,True,True,Both within 500 m
+Planting-1394,2026.0,3113,Cornwall West and the Fal,16.6,169.41754631664548,>0–100 m,>100–500 m,True,True,Both within 500 m
+Planting-1395,2026.0,3061,North Cornwall Seaton Looe and Fowey,95.7,93.59823769696744,>0–100 m,>0–100 m,True,True,Both within 500 m
+Planting-1396,2026.0,3061,North Cornwall Seaton Looe and Fowey,95.7,93.59823769696744,>0–100 m,>0–100 m,True,True,Both within 500 m
+Planting-1397,2026.0,3113,Cornwall West and the Fal,210.9,35.8116517343587,>100–500 m,>0–100 m,True,True,Both within 500 m
+Planting-1398,2026.0,3113,Cornwall West and the Fal,210.9,35.8116517343587,>100–500 m,>0–100 m,True,True,Both within 500 m
+Planting-1399,2026.0,3113,Cornwall West and the Fal,210.9,35.8116517343587,>100–500 m,>0–100 m,True,True,Both within 500 m
+Planting-1400,2026.0,3113,Cornwall West and the Fal,210.9,35.8116517343587,>100–500 m,>0–100 m,True,True,Both within 500 m
+Planting-1401,2024.0,3113,Cornwall West and the Fal,716.2,713.2246300579135,>500 m–1 km,>500 m–1 km,False,True,Neither within 500 m
+Planting-1402,2026.0,3113,Cornwall West and the Fal,716.2,713.2246300579135,>500 m–1 km,>500 m–1 km,False,True,Neither within 500 m
+Planting-1403,2026.0,3089,Tamar,380.9,276.52663976623063,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-1405,2026.0,3089,Tamar,369.4,369.9950902374735,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-1406,2025.0,3061,North Cornwall Seaton Looe and Fowey,51.8,50.790624960690565,>0–100 m,>0–100 m,True,True,Both within 500 m
+Planting-1407,2026.0,3061,North Cornwall Seaton Looe and Fowey,228.2,225.65233087720395,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-1409,2025.0,3061,North Cornwall Seaton Looe and Fowey,56.6,67.07557901343641,>0–100 m,>0–100 m,True,True,Both within 500 m
+Planting-1410,2026.0,3113,Cornwall West and the Fal,827.6,733.4232942631314,>500 m–1 km,>500 m–1 km,False,True,Neither within 500 m
+Planting-1411,2026.0,3113,Cornwall West and the Fal,827.6,733.4232942631314,>500 m–1 km,>500 m–1 km,False,True,Neither within 500 m
+Planting-1412,2025.0,3061,North Cornwall Seaton Looe and Fowey,322.6,302.05877325452224,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-1413,2025.0,3113,Cornwall West and the Fal,248.9,255.0593068291992,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-1414,2025.0,3113,Cornwall West and the Fal,0.0,0.0,Inside mapped feature,Inside mapped feature,True,True,Both within 500 m
+Planting-1415,2025.0,3113,Cornwall West and the Fal,555.7,564.3578058296149,>500 m–1 km,>500 m–1 km,False,True,Neither within 500 m
+Planting-1418,2025.0,3061,North Cornwall Seaton Looe and Fowey,494.5,491.3916265061849,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-1419,2025.0,3113,Cornwall West and the Fal,99.9,93.1098888410864,>0–100 m,>0–100 m,True,True,Both within 500 m
+Planting-1421,2025.0,3113,Cornwall West and the Fal,22.9,23.46686600303689,>0–100 m,>0–100 m,True,True,Both within 500 m
+Planting-1422,2025.0,3089,Tamar,140.3,152.40142150783228,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-1423,2025.0,3113,Cornwall West and the Fal,75.4,7.627614862460345,>0–100 m,>0–100 m,True,True,Both within 500 m
+Planting-1426,2024.0,3089,Tamar,786.4,434.0646092456665,>500 m–1 km,>100–500 m,False,True,Priority habitat only within 500 m
+Planting-1427,2024.0,3061,North Cornwall Seaton Looe and Fowey,505.0,325.9698623159346,>500 m–1 km,>100–500 m,False,True,Priority habitat only within 500 m
+Planting-1428,2024.0,3113,Cornwall West and the Fal,139.9,140.3187834892452,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-1429,2024.0,3061,North Cornwall Seaton Looe and Fowey,102.8,0.0,>100–500 m,Inside mapped feature,True,True,Both within 500 m
+Planting-1430,2024.0,3113,Cornwall West and the Fal,80.6,119.1554488894924,>0–100 m,>100–500 m,True,True,Both within 500 m
+Planting-1432,2025.0,3113,Cornwall West and the Fal,145.9,141.82638285285452,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-1433,2024.0,3061,North Cornwall Seaton Looe and Fowey,582.4,176.1318142750175,>500 m–1 km,>100–500 m,False,True,Priority habitat only within 500 m
+Planting-1434,2024.0,3113,Cornwall West and the Fal,570.0,569.9918103442327,>500 m–1 km,>500 m–1 km,False,True,Neither within 500 m
+Planting-1435,2024.0,3113,Cornwall West and the Fal,407.0,134.38672739574096,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-1436,2024.0,3061,North Cornwall Seaton Looe and Fowey,437.4,156.7590992796287,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-1437,2025.0,3061,North Cornwall Seaton Looe and Fowey,208.8,204.22547955659425,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-1438,2025.0,3113,Cornwall West and the Fal,267.5,382.6765997546844,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-1439,2025.0,3089,Tamar,73.9,100.89085191472483,>0–100 m,>100–500 m,True,True,Both within 500 m
+Planting-1440,2024.0,3113,Cornwall West and the Fal,202.9,202.86177560157105,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-1441,2025.0,3113,Cornwall West and the Fal,328.4,325.2499116065188,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-1442,,3061,North Cornwall Seaton Looe and Fowey,48.0,51.6052342269545,>0–100 m,>0–100 m,True,True,Both within 500 m
+Planting-1443,2025.0,3061,North Cornwall Seaton Looe and Fowey,48.0,51.6052342269545,>0–100 m,>0–100 m,True,True,Both within 500 m
+Planting-1444,2026.0,3061,North Cornwall Seaton Looe and Fowey,72.7,68.32653283709622,>0–100 m,>0–100 m,True,True,Both within 500 m
+Planting-1446,2026.0,3113,Cornwall West and the Fal,95.1,92.99930806258809,>0–100 m,>0–100 m,True,True,Both within 500 m
+Planting-1449,2025.0,3061,North Cornwall Seaton Looe and Fowey,236.8,233.892554635813,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-1450,2026.0,3061,North Cornwall Seaton Looe and Fowey,0.0,296.5498374645149,Inside mapped feature,>100–500 m,True,True,Both within 500 m
+Planting-1456,2026.0,3113,Cornwall West and the Fal,558.7,575.4462466645159,>500 m–1 km,>500 m–1 km,False,True,Neither within 500 m
+Planting-1457,2026.0,3061,North Cornwall Seaton Looe and Fowey,88.3,23.717955180648897,>0–100 m,>0–100 m,True,True,Both within 500 m
+Planting-1458,2025.0,3061,North Cornwall Seaton Looe and Fowey,88.3,23.717955180648897,>0–100 m,>0–100 m,True,True,Both within 500 m
+Planting-1461,2026.0,3113,Cornwall West and the Fal,457.9,433.6135542157942,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-1464,2026.0,3061,North Cornwall Seaton Looe and Fowey,65.7,62.740521028746834,>0–100 m,>0–100 m,True,True,Both within 500 m
+Planting-1465,2026.0,3061,North Cornwall Seaton Looe and Fowey,65.7,62.740521028746834,>0–100 m,>0–100 m,True,True,Both within 500 m
+Planting-1466,2025.0,3061,North Cornwall Seaton Looe and Fowey,65.7,62.740521028746834,>0–100 m,>0–100 m,True,True,Both within 500 m
+Planting-1467,2024.0,3061,North Cornwall Seaton Looe and Fowey,606.3,166.06785510701746,>500 m–1 km,>100–500 m,False,True,Priority habitat only within 500 m
+Planting-1469,2025.0,3061,North Cornwall Seaton Looe and Fowey,172.3,96.68601191546784,>100–500 m,>0–100 m,True,True,Both within 500 m
+Planting-1470,2025.0,3061,North Cornwall Seaton Looe and Fowey,72.0,289.10231562549245,>0–100 m,>100–500 m,True,True,Both within 500 m
+Planting-1471,2025.0,3061,North Cornwall Seaton Looe and Fowey,72.0,289.10231562549245,>0–100 m,>100–500 m,True,True,Both within 500 m
+Planting-1472,2026.0,3113,Cornwall West and the Fal,141.4,141.38429550650346,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-1473,,3113,Cornwall West and the Fal,141.4,141.38429550650346,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-1474,2026.0,3113,Cornwall West and the Fal,264.5,315.47434412355875,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-1475,2025.0,3113,Cornwall West and the Fal,23.4,20.488289337706373,>0–100 m,>0–100 m,True,True,Both within 500 m
+Planting-1476,2025.0,3113,Cornwall West and the Fal,115.4,114.3230904060569,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-1477,2026.0,3113,Cornwall West and the Fal,457.9,433.6135542157942,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-1479,2026.0,3113,Cornwall West and the Fal,199.1,198.0818866875508,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-1481,2025.0,3061,North Cornwall Seaton Looe and Fowey,29.6,81.06420233369917,>0–100 m,>0–100 m,True,True,Both within 500 m
+Planting-1482,2024.0,3113,Cornwall West and the Fal,412.8,409.93168028321446,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-1483,2024.0,3113,Cornwall West and the Fal,311.0,309.7363072038998,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-1484,2024.0,3061,North Cornwall Seaton Looe and Fowey,285.2,145.5715016465943,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-1485,2024.0,3113,Cornwall West and the Fal,303.0,270.7271689359943,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-1486,2024.0,3061,North Cornwall Seaton Looe and Fowey,208.7,208.03308991629984,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-1487,2024.0,3113,Cornwall West and the Fal,150.6,317.4408318094393,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-1491,2026.0,3113,Cornwall West and the Fal,61.6,72.03012980737944,>0–100 m,>0–100 m,True,True,Both within 500 m
+Planting-1492,2025.0,3113,Cornwall West and the Fal,242.0,242.69636379679756,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-1493,2026.0,3113,Cornwall West and the Fal,196.5,199.55292480920704,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-1494,2026.0,3113,Cornwall West and the Fal,1045.3,157.5597546488502,>1 km,>100–500 m,False,False,Priority habitat only within 500 m
+Planting-1495,2026.0,3113,Cornwall West and the Fal,242.0,242.69636379679756,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-1497,2026.0,3113,Cornwall West and the Fal,401.1,329.7127423980977,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-1498,2026.0,3061,North Cornwall Seaton Looe and Fowey,180.8,194.98944460254248,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-1499,2026.0,3061,North Cornwall Seaton Looe and Fowey,180.8,194.98944460254248,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-1500,2026.0,3061,North Cornwall Seaton Looe and Fowey,180.8,194.98944460254248,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-1501,2025.0,3113,Cornwall West and the Fal,480.2,22.56600354305615,>100–500 m,>0–100 m,True,True,Both within 500 m
+Planting-1502,2025.0,3113,Cornwall West and the Fal,480.2,22.56600354305615,>100–500 m,>0–100 m,True,True,Both within 500 m
+Planting-1503,2026.0,3089,Tamar,44.3,44.30619765298262,>0–100 m,>0–100 m,True,True,Both within 500 m
+Planting-1507,2026.0,3061,North Cornwall Seaton Looe and Fowey,119.3,122.15508739071662,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-1508,2026.0,3113,Cornwall West and the Fal,97.0,95.33675052157596,>0–100 m,>0–100 m,True,True,Both within 500 m
+Planting-1509,2026.0,3113,Cornwall West and the Fal,97.0,95.33675052157596,>0–100 m,>0–100 m,True,True,Both within 500 m
+Planting-1510,2026.0,3061,North Cornwall Seaton Looe and Fowey,112.4,12.771843351209268,>100–500 m,>0–100 m,True,True,Both within 500 m
+Planting-1511,2026.0,3061,North Cornwall Seaton Looe and Fowey,112.4,12.771843351209268,>100–500 m,>0–100 m,True,True,Both within 500 m
+Planting-1512,2026.0,3061,North Cornwall Seaton Looe and Fowey,112.4,12.771843351209268,>100–500 m,>0–100 m,True,True,Both within 500 m
+Planting-1513,2026.0,3113,Cornwall West and the Fal,113.1,0.0,>100–500 m,Inside mapped feature,True,True,Both within 500 m
+Planting-1514,2026.0,3113,Cornwall West and the Fal,113.1,0.0,>100–500 m,Inside mapped feature,True,True,Both within 500 m
+Planting-1515,2025.0,3061,North Cornwall Seaton Looe and Fowey,323.4,48.23456126025744,>100–500 m,>0–100 m,True,True,Both within 500 m
+Planting-1516,2025.0,3113,Cornwall West and the Fal,85.2,83.92326887127246,>0–100 m,>0–100 m,True,True,Both within 500 m
+Planting-1517,2025.0,3061,North Cornwall Seaton Looe and Fowey,48.0,51.6052342269545,>0–100 m,>0–100 m,True,True,Both within 500 m
+Planting-1519,,3113,Cornwall West and the Fal,111.5,109.57831217824678,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-1520,2026.0,3113,Cornwall West and the Fal,223.9,194.31297640684147,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-1522,2026.0,3089,Tamar,100.5,19.801746690475188,>100–500 m,>0–100 m,True,True,Both within 500 m
+Planting-1523,2025.0,3061,North Cornwall Seaton Looe and Fowey,39.2,40.3884996009674,>0–100 m,>0–100 m,True,True,Both within 500 m
+Planting-1524,2025.0,3089,Tamar,764.5,119.9026480111084,>500 m–1 km,>100–500 m,False,True,Priority habitat only within 500 m
+Planting-1525,2025.0,3113,Cornwall West and the Fal,338.7,335.3706978856579,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-1526,2025.0,3089,Tamar,73.9,100.89085191472483,>0–100 m,>100–500 m,True,True,Both within 500 m
+Planting-1527,2025.0,3061,North Cornwall Seaton Looe and Fowey,38.8,67.74309411263164,>0–100 m,>0–100 m,True,True,Both within 500 m
+Planting-1528,2024.0,3113,Cornwall West and the Fal,66.7,66.91983263693784,>0–100 m,>0–100 m,True,True,Both within 500 m
+Planting-1529,2024.0,3113,Cornwall West and the Fal,486.4,503.3175240349835,>100–500 m,>500 m–1 km,False,True,Woodland only within 500 m
+Planting-1530,2024.0,3113,Cornwall West and the Fal,276.5,177.59784345565882,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-1531,2024.0,3113,Cornwall West and the Fal,236.3,234.3033983960312,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-1537,2026.0,3113,Cornwall West and the Fal,89.7,92.66937412154266,>0–100 m,>0–100 m,True,True,Both within 500 m
+Planting-1538,2026.0,3113,Cornwall West and the Fal,89.7,92.66937412154266,>0–100 m,>0–100 m,True,True,Both within 500 m
+Planting-1539,2026.0,3113,Cornwall West and the Fal,61.6,72.03012980737944,>0–100 m,>0–100 m,True,True,Both within 500 m
+Planting-1542,2025.0,3089,Tamar,12.9,15.228532431010311,>0–100 m,>0–100 m,True,True,Both within 500 m
+Planting-1543,2025.0,3089,Tamar,147.3,172.17599861776887,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-1544,2025.0,3061,North Cornwall Seaton Looe and Fowey,54.8,56.57220960904396,>0–100 m,>0–100 m,True,True,Both within 500 m
+Planting-1545,2025.0,3113,Cornwall West and the Fal,0.0,0.0,Inside mapped feature,Inside mapped feature,True,True,Both within 500 m
+Planting-1546,2025.0,3113,Cornwall West and the Fal,508.5,510.0492804620998,>500 m–1 km,>500 m–1 km,False,True,Neither within 500 m
+Planting-1547,2025.0,3113,Cornwall West and the Fal,286.5,287.13850490714145,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-1548,2025.0,3113,Cornwall West and the Fal,508.5,510.0492804620998,>500 m–1 km,>500 m–1 km,False,True,Neither within 500 m
+Planting-1550,2026.0,3089,Tamar,202.1,205.50143868058245,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-1551,2026.0,3089,Tamar,202.1,205.50143868058245,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-1552,2026.0,3061,North Cornwall Seaton Looe and Fowey,99.2,97.70614167137924,>0–100 m,>0–100 m,True,True,Both within 500 m
+Planting-1554,2026.0,3061,North Cornwall Seaton Looe and Fowey,131.7,134.3196560444702,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-1556,2025.0,3089,Tamar,83.3,31.05822274412344,>0–100 m,>0–100 m,True,True,Both within 500 m
+Planting-1557,2025.0,3113,Cornwall West and the Fal,861.8,578.5698965871103,>500 m–1 km,>500 m–1 km,False,True,Neither within 500 m
+Planting-1558,2025.0,3113,Cornwall West and the Fal,861.8,578.5698965871103,>500 m–1 km,>500 m–1 km,False,True,Neither within 500 m
+Planting-1559,2026.0,3113,Cornwall West and the Fal,413.6,416.5234223817935,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-1560,2026.0,3113,Cornwall West and the Fal,413.6,416.5234223817935,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-1561,2026.0,3113,Cornwall West and the Fal,413.6,416.5234223817935,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-1563,2026.0,3061,North Cornwall Seaton Looe and Fowey,197.8,120.72964852502233,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-1565,2026.0,3061,North Cornwall Seaton Looe and Fowey,197.8,120.72964852502233,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-1569,2026.0,3089,Tamar,140.3,152.40142150783228,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-1570,2026.0,3089,Tamar,140.3,152.40142150783228,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-1571,2026.0,3061,North Cornwall Seaton Looe and Fowey,223.0,177.63580326010657,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-1572,2026.0,3061,North Cornwall Seaton Looe and Fowey,223.0,177.63580326010657,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-1573,2026.0,3089,Tamar,61.1,64.50393631415325,>0–100 m,>0–100 m,True,True,Both within 500 m
+Planting-1574,2026.0,3089,Tamar,61.1,64.50393631415325,>0–100 m,>0–100 m,True,True,Both within 500 m
+Planting-1575,2026.0,3089,Tamar,61.1,64.50393631415325,>0–100 m,>0–100 m,True,True,Both within 500 m
+Planting-1576,2026.0,3061,North Cornwall Seaton Looe and Fowey,236.8,233.892554635813,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-1577,2026.0,3061,North Cornwall Seaton Looe and Fowey,236.8,233.892554635813,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-1581,2026.0,3089,Tamar,53.0,19.405506949875896,>0–100 m,>0–100 m,True,True,Both within 500 m
+Planting-1583,2026.0,3061,North Cornwall Seaton Looe and Fowey,401.1,401.4607668255825,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-1585,2026.0,3089,Tamar,369.4,369.9950902374735,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-1586,2026.0,3089,Tamar,369.4,369.9950902374735,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-1589,2026.0,3061,North Cornwall Seaton Looe and Fowey,80.8,82.43812512253221,>0–100 m,>0–100 m,True,True,Both within 500 m
+Planting-1590,2026.0,3061,North Cornwall Seaton Looe and Fowey,80.8,82.43812512253221,>0–100 m,>0–100 m,True,True,Both within 500 m
+Planting-1592,2025.0,3061,North Cornwall Seaton Looe and Fowey,115.0,73.79747917125628,>100–500 m,>0–100 m,True,True,Both within 500 m
+Planting-1599,2025.0,3061,North Cornwall Seaton Looe and Fowey,331.0,108.7162563733067,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-1600,2026.0,3113,Cornwall West and the Fal,17.5,7.8860509769141425,>0–100 m,>0–100 m,True,True,Both within 500 m
+Planting-1604,2026.0,3061,North Cornwall Seaton Looe and Fowey,51.9,51.96947857760009,>0–100 m,>0–100 m,True,True,Both within 500 m
+Planting-1606,2026.0,3113,Cornwall West and the Fal,100.0,303.9426258643821,>0–100 m,>100–500 m,True,True,Both within 500 m
+Planting-1607,2026.0,3113,Cornwall West and the Fal,295.7,333.549582671759,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-1608,2026.0,3113,Cornwall West and the Fal,295.7,333.549582671759,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-1610,2026.0,3113,Cornwall West and the Fal,288.7,241.2639772246181,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-1612,2025.0,3113,Cornwall West and the Fal,159.6,166.3132120431897,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-1614,2025.0,3113,Cornwall West and the Fal,379.4,63.11865176004402,>100–500 m,>0–100 m,True,True,Both within 500 m
+Planting-1615,2025.0,3113,Cornwall West and the Fal,379.4,63.11865176004402,>100–500 m,>0–100 m,True,True,Both within 500 m
+Planting-1616,2026.0,3113,Cornwall West and the Fal,238.2,247.24536146071165,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-1617,2026.0,3113,Cornwall West and the Fal,238.2,247.24536146071165,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-1618,2026.0,3113,Cornwall West and the Fal,238.2,247.24536146071165,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-1621,2026.0,3113,Cornwall West and the Fal,143.6,147.64520225657017,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-1622,2026.0,3089,Tamar,240.6,265.8887963041044,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-1623,2026.0,3089,Tamar,302.7,59.59484625358409,>100–500 m,>0–100 m,True,True,Both within 500 m
+Planting-1624,2026.0,3089,Tamar,302.7,59.59484625358409,>100–500 m,>0–100 m,True,True,Both within 500 m
+Planting-1625,2026.0,3061,North Cornwall Seaton Looe and Fowey,80.8,82.43812512253221,>0–100 m,>0–100 m,True,True,Both within 500 m
+Planting-1626,2026.0,3061,North Cornwall Seaton Looe and Fowey,89.4,93.5983936828996,>0–100 m,>0–100 m,True,True,Both within 500 m
+Planting-1627,2025.0,3113,Cornwall West and the Fal,0.0,11.24424547775894,Inside mapped feature,>0–100 m,True,True,Both within 500 m
+Planting-1629,2026.0,3113,Cornwall West and the Fal,683.6,403.64875925595936,>500 m–1 km,>100–500 m,False,True,Priority habitat only within 500 m
+Planting-1630,2025.0,3113,Cornwall West and the Fal,159.6,166.3132120431897,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-1631,2025.0,3113,Cornwall West and the Fal,159.6,166.3132120431897,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-1633,,3113,Cornwall West and the Fal,159.6,166.3132120431897,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-1637,2026.0,3113,Cornwall West and the Fal,84.8,82.93572444795572,>0–100 m,>0–100 m,True,True,Both within 500 m
+Planting-1638,2026.0,3113,Cornwall West and the Fal,84.8,82.93572444795572,>0–100 m,>0–100 m,True,True,Both within 500 m
+Planting-1643,2025.0,3061,North Cornwall Seaton Looe and Fowey,273.8,114.06252004907432,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-1644,2025.0,3061,North Cornwall Seaton Looe and Fowey,273.8,114.06252004907432,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-1649,2025.0,3113,Cornwall West and the Fal,827.6,733.4232942631314,>500 m–1 km,>500 m–1 km,False,True,Neither within 500 m
+Planting-1650,2026.0,3089,Tamar,255.9,593.2464439842907,>100–500 m,>500 m–1 km,False,True,Woodland only within 500 m
+Planting-1651,2026.0,3089,Tamar,255.9,593.2464439842907,>100–500 m,>500 m–1 km,False,True,Woodland only within 500 m
+Planting-1652,2024.0,3113,Cornwall West and the Fal,47.9,142.55612929717324,>0–100 m,>100–500 m,True,True,Both within 500 m
+Planting-1658,2026.0,3113,Cornwall West and the Fal,92.3,97.99003265599433,>0–100 m,>0–100 m,True,True,Both within 500 m
+Planting-1659,2026.0,3113,Cornwall West and the Fal,25.1,19.86221790231191,>0–100 m,>0–100 m,True,True,Both within 500 m
+Planting-1661,2020.0,3113,Cornwall West and the Fal,23.5,19.91965110094949,>0–100 m,>0–100 m,True,True,Both within 500 m
+Planting-1662,2026.0,3113,Cornwall West and the Fal,0.0,0.0,Inside mapped feature,Inside mapped feature,True,True,Both within 500 m
+Planting-1665,,3113,Cornwall West and the Fal,89.9,92.9163505521321,>0–100 m,>0–100 m,True,True,Both within 500 m
+Planting-1666,2026.0,3113,Cornwall West and the Fal,342.9,306.99793435825177,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-1667,2026.0,3113,Cornwall West and the Fal,99.1,101.07715122639333,>0–100 m,>100–500 m,True,True,Both within 500 m
+Planting-1669,2026.0,3089,Tamar,215.6,212.8352971194498,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-1671,2026.0,3113,Cornwall West and the Fal,99.1,101.07715122639333,>0–100 m,>100–500 m,True,True,Both within 500 m
+Planting-1672,2026.0,3113,Cornwall West and the Fal,240.6,113.1794013944231,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-1673,2026.0,3113,Cornwall West and the Fal,12.5,17.23343241892528,>0–100 m,>0–100 m,True,True,Both within 500 m
+Planting-1674,2026.0,3061,North Cornwall Seaton Looe and Fowey,575.4,29.90173907948237,>500 m–1 km,>0–100 m,False,True,Priority habitat only within 500 m
+Planting-1675,2026.0,3113,Cornwall West and the Fal,24.3,23.14447719384615,>0–100 m,>0–100 m,True,True,Both within 500 m
+Planting-1677,2026.0,3113,Cornwall West and the Fal,466.4,670.4057257344607,>100–500 m,>500 m–1 km,False,True,Woodland only within 500 m
+Planting-1678,2026.0,3113,Cornwall West and the Fal,466.4,670.4057257344607,>100–500 m,>500 m–1 km,False,True,Woodland only within 500 m
+Planting-1679,2026.0,3113,Cornwall West and the Fal,25.1,19.86221790231191,>0–100 m,>0–100 m,True,True,Both within 500 m
+Planting-1680,2026.0,3113,Cornwall West and the Fal,431.1,433.4009545447681,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-1681,2026.0,3113,Cornwall West and the Fal,431.1,433.4009545447681,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-1682,2026.0,3113,Cornwall West and the Fal,431.1,433.4009545447681,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-1683,2026.0,3113,Cornwall West and the Fal,431.1,433.4009545447681,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-1685,2025.0,3061,North Cornwall Seaton Looe and Fowey,506.4,503.68007504761306,>500 m–1 km,>500 m–1 km,False,True,Neither within 500 m
+Planting-1692,2025.0,3113,Cornwall West and the Fal,22.9,23.46686600303689,>0–100 m,>0–100 m,True,True,Both within 500 m
+Planting-1693,2025.0,3061,North Cornwall Seaton Looe and Fowey,300.0,776.8439271497477,>100–500 m,>500 m–1 km,False,True,Woodland only within 500 m
+Planting-1696,2025.0,3113,Cornwall West and the Fal,36.7,32.93916817791344,>0–100 m,>0–100 m,True,True,Both within 500 m
+Planting-1697,2026.0,3061,North Cornwall Seaton Looe and Fowey,229.8,241.3224900273492,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-1698,2026.0,3113,Cornwall West and the Fal,190.7,588.0600955383886,>100–500 m,>500 m–1 km,False,True,Woodland only within 500 m
+Planting-1699,2026.0,3113,Cornwall West and the Fal,526.1,529.2579348788804,>500 m–1 km,>500 m–1 km,False,True,Neither within 500 m
+Planting-1700,2026.0,3113,Cornwall West and the Fal,526.1,529.2579348788804,>500 m–1 km,>500 m–1 km,False,True,Neither within 500 m
+Planting-1701,2026.0,3113,Cornwall West and the Fal,645.6,711.3429981375212,>500 m–1 km,>500 m–1 km,False,True,Neither within 500 m
+Planting-1702,2026.0,3113,Cornwall West and the Fal,0.0,65.04581846697643,Inside mapped feature,>0–100 m,True,True,Both within 500 m
+Planting-1703,2026.0,3113,Cornwall West and the Fal,272.7,270.6097651600999,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-1705,2026.0,3113,Cornwall West and the Fal,142.3,366.2580763617616,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-1706,2026.0,3113,Cornwall West and the Fal,173.3,177.10826124150475,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-1707,2026.0,3113,Cornwall West and the Fal,43.2,40.24477828057393,>0–100 m,>0–100 m,True,True,Both within 500 m
+Planting-1708,2026.0,3113,Cornwall West and the Fal,193.8,190.3300725057621,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-1709,2026.0,3113,Cornwall West and the Fal,48.5,52.45836825504408,>0–100 m,>0–100 m,True,True,Both within 500 m
+Planting-1710,2026.0,3113,Cornwall West and the Fal,17.0,21.40730031333304,>0–100 m,>0–100 m,True,True,Both within 500 m
+Planting-1711,2026.0,3113,Cornwall West and the Fal,64.4,63.08677900112276,>0–100 m,>0–100 m,True,True,Both within 500 m
+Planting-1712,2026.0,3113,Cornwall West and the Fal,319.1,699.4512938722266,>100–500 m,>500 m–1 km,False,True,Woodland only within 500 m
+Planting-1713,2026.0,3113,Cornwall West and the Fal,449.8,453.69765802810656,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-1714,2026.0,3113,Cornwall West and the Fal,213.7,210.4161963493853,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-1715,2026.0,3113,Cornwall West and the Fal,200.4,206.83224776262645,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-1716,2026.0,3113,Cornwall West and the Fal,228.4,225.35988625651615,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-1717,2026.0,3113,Cornwall West and the Fal,210.8,529.3254387427223,>100–500 m,>500 m–1 km,False,True,Woodland only within 500 m
+Planting-1718,2026.0,3113,Cornwall West and the Fal,279.4,466.094639853251,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-1719,2026.0,3113,Cornwall West and the Fal,153.8,160.85289549445892,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-1720,2026.0,3113,Cornwall West and the Fal,217.8,222.86337204628293,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-1721,2026.0,3113,Cornwall West and the Fal,938.3,59.14856633973709,>500 m–1 km,>0–100 m,False,True,Priority habitat only within 500 m
+Planting-1722,2026.0,3113,Cornwall West and the Fal,938.3,59.14856633973709,>500 m–1 km,>0–100 m,False,True,Priority habitat only within 500 m
+Planting-1723,2026.0,3113,Cornwall West and the Fal,938.3,59.14856633973709,>500 m–1 km,>0–100 m,False,True,Priority habitat only within 500 m
+Planting-1724,2026.0,3113,Cornwall West and the Fal,209.3,204.95162185296616,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-1725,2026.0,3113,Cornwall West and the Fal,209.3,204.95162185296616,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-1726,2026.0,3113,Cornwall West and the Fal,217.8,222.86337204628293,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-1727,2026.0,3113,Cornwall West and the Fal,217.8,222.86337204628293,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-1728,2026.0,3113,Cornwall West and the Fal,191.7,187.6871079748442,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-1729,2026.0,3113,Cornwall West and the Fal,210.9,279.6508473386854,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-1730,2026.0,3113,Cornwall West and the Fal,210.9,279.6508473386854,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-1731,2026.0,3113,Cornwall West and the Fal,274.0,273.9588153352908,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-1732,2026.0,3113,Cornwall West and the Fal,178.5,106.41143735549691,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-1733,2026.0,3113,Cornwall West and the Fal,409.8,409.433702569087,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-1734,2026.0,3113,Cornwall West and the Fal,129.4,136.01483191165133,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-1735,2026.0,3113,Cornwall West and the Fal,410.8,244.76805479888228,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-1736,2026.0,3113,Cornwall West and the Fal,410.8,244.76805479888228,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-1737,2026.0,3113,Cornwall West and the Fal,469.9,469.42548077393104,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-1738,2026.0,3113,Cornwall West and the Fal,469.9,469.42548077393104,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-1739,2026.0,3113,Cornwall West and the Fal,43.9,55.94461546944384,>0–100 m,>0–100 m,True,True,Both within 500 m
+Planting-1740,2026.0,3113,Cornwall West and the Fal,133.7,136.23973384002016,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-1741,2026.0,3113,Cornwall West and the Fal,520.4,187.34691370358232,>500 m–1 km,>100–500 m,False,True,Priority habitat only within 500 m
+Planting-1742,2026.0,3113,Cornwall West and the Fal,673.8,363.8351534693501,>500 m–1 km,>100–500 m,False,True,Priority habitat only within 500 m
+Planting-1744,2024.0,3113,Cornwall West and the Fal,25.1,19.86221790231191,>0–100 m,>0–100 m,True,True,Both within 500 m
+Planting-1745,2026.0,3113,Cornwall West and the Fal,25.1,19.86221790231191,>0–100 m,>0–100 m,True,True,Both within 500 m
+Planting-1746,2025.0,3113,Cornwall West and the Fal,242.4,243.61257459310653,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-1748,2026.0,3061,North Cornwall Seaton Looe and Fowey,71.4,72.08238689096756,>0–100 m,>0–100 m,True,True,Both within 500 m
+Planting-1749,2026.0,3113,Cornwall West and the Fal,288.7,241.2639772246181,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-1755,2025.0,3061,North Cornwall Seaton Looe and Fowey,477.3,472.978469911236,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-1756,2025.0,3061,North Cornwall Seaton Looe and Fowey,55.3,53.34126076440642,>0–100 m,>0–100 m,True,True,Both within 500 m
+Planting-1757,2025.0,3061,North Cornwall Seaton Looe and Fowey,164.6,164.98861172812423,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-1761,2026.0,3113,Cornwall West and the Fal,116.0,111.92341131311608,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-1786,2026.0,3061,North Cornwall Seaton Looe and Fowey,145.2,149.79812448763622,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-1789,2024.0,3113,Cornwall West and the Fal,554.7,436.4764463290878,>500 m–1 km,>100–500 m,False,True,Priority habitat only within 500 m
+Planting-1790,2024.0,3113,Cornwall West and the Fal,145.2,147.94029910718393,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-1791,2024.0,3113,Cornwall West and the Fal,263.3,267.1836701161601,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-1794,2025.0,3113,Cornwall West and the Fal,409.2,526.3919558320547,>100–500 m,>500 m–1 km,False,True,Woodland only within 500 m
+Planting-1795,2025.0,3113,Cornwall West and the Fal,498.2,498.63230942227625,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-1796,2025.0,3113,Cornwall West and the Fal,283.4,288.5416304451037,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-1797,2025.0,3113,Cornwall West and the Fal,412.6,432.1136193172332,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-1798,2025.0,3089,Tamar,71.0,70.97408292618451,>0–100 m,>0–100 m,True,True,Both within 500 m
+Planting-1799,2025.0,3089,Tamar,39.0,44.66401138412644,>0–100 m,>0–100 m,True,True,Both within 500 m
+Planting-1801,2025.0,3089,Tamar,134.7,56.22440687683965,>100–500 m,>0–100 m,True,True,Both within 500 m
+Planting-1802,2025.0,3113,Cornwall West and the Fal,10.5,13.117248365945544,>0–100 m,>0–100 m,True,True,Both within 500 m
+Planting-1803,2025.0,3061,North Cornwall Seaton Looe and Fowey,301.6,304.3645601856362,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-1804,2026.0,3089,Tamar,60.2,60.76021528611231,>0–100 m,>0–100 m,True,True,Both within 500 m
+Planting-1814,2026.0,3061,North Cornwall Seaton Looe and Fowey,180.8,194.98944460254248,>100–500 m,>100–500 m,True,True,Both within 500 m
+Planting-1823,2026.0,3089,Tamar,8.7,16.592566104095425,>0–100 m,>0–100 m,True,True,Both within 500 m

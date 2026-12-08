@@ -1,0 +1,4 @@
+rural_urban_label,projects,distances_recorded,median_distance_m,minimum_distance_m,maximum_distance_m,points_at_0m,points_within_500m,points_within_1km
+Rural,1072,1072,146.8,0.0,1872.3,35,967,1057
+Urban,247,247,208.1,0.0,1006.0,8,217,246
+Not recorded,1,1,63.9,63.9,63.9,0,1,1

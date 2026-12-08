@@ -1,0 +1,14 @@
+{
+  "stage": 22,
+  "lsoas": 336,
+  "lsoas_with_projects": 237,
+  "lsoas_with_zero_projects": 99,
+  "mapped_projects_in_lsoas": 1319,
+  "display_simplification_metres": 25,
+  "checks": {
+    "one_feature_per_lsoa": true,
+    "feature_ids_unique": true,
+    "project_counts_preserved": true
+  },
+  "interpretation": "The LSOA boundaries are simplified for map display only. Area characteristics do not establish individual access or benefit."
+}

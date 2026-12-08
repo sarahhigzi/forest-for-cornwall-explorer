@@ -1,0 +1,24 @@
+{
+  "stage": 19,
+  "classification_year_used": 2022,
+  "input_projects": 1320,
+  "river_waterbody_assigned_projects": 1319,
+  "projects_without_river_waterbody_assignment": 1,
+  "assigned_projects_with_2022_classification_row": 866,
+  "assigned_projects_whose_source_has_no_2022_row": 453,
+  "assigned_project_ids_not_found_in_source": 0,
+  "source_waterbody_ids_with_conflicting_2022_class": 0,
+  "status_counts": {
+    "Matched to 2022 classification row": 866,
+    "Source waterbody has no 2022 classification row": 453,
+    "No river waterbody assignment": 1
+  },
+  "checks": {
+    "all_projects_retained": true,
+    "status_counts_sum_to_all_projects": true,
+    "assigned_categories_sum_to_assigned_projects": true,
+    "waterbody_groups_equal_assigned_projects": true,
+    "class_groups_equal_all_projects": true
+  },
+  "interpretation": "Waterbody classification is source context, not a planting effect. Missing 2022 source rows are kept distinct from waterbody IDs absent from the source."
+}

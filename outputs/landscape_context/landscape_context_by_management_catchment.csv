@@ -1,0 +1,5 @@
+management_id,management_name,project_points,woodland_within_500m,habitat_within_500m,both_within_500m,median_woodland_distance_m,median_habitat_distance_m,percent_near_both
+3113,Cornwall West and the Fal,741,654,675,631,171.2,147.9,85.2
+3061,North Cornwall Seaton Looe and Fowey,385,350,365,344,140.5,151.7,89.4
+3089,Tamar,193,180,181,171,140.3,124.3,88.6
+3086,South West TraC,1,1,1,1,63.9,0.0,100.0

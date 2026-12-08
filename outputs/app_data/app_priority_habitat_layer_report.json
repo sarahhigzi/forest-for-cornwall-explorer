@@ -1,0 +1,9 @@
+{
+  "stage": 26,
+  "source": "data/raw/habitats/priority_habitats_extracted/Priority_Habitat_Inventory_England.gpkg",
+  "display_features": 31968,
+  "bbox_buffer_metres": 5000,
+  "simplification_metres": 10,
+  "display_only": true,
+  "interpretation": "Priority habitat polygons, not Nature Recovery opportunity areas. Analysis and project attributes unchanged."
+}

@@ -1,0 +1,12 @@
+{
+  "source_projects": 1371,
+  "dated_projects": 1362,
+  "projects_without_usable_year": 9,
+  "type_incidence_rows": 1433,
+  "funding_incidence_rows": 1377,
+  "projects_listing_multiple_types": 46,
+  "projects_listing_multiple_funding_sources": 5,
+  "type_not_recorded_projects": 490,
+  "funding_not_recorded_projects": 20,
+  "interpretation": "Yearly totals count each dated project once. Type and funding tables count label incidence: a multi-label project appears once under each listed label, so adding categories can exceed the number of distinct projects. Missing numeric measurements are not imputed; observed zeros remain zeros."
+}

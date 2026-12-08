@@ -1,0 +1,15 @@
+{
+  "stage": 16,
+  "input_planting_points": 1320,
+  "local_habitat_polygons_loaded": 40868,
+  "search_buffer_m": 20000,
+  "inside_mapped_habitat": 27,
+  "within_100m_including_inside": 512,
+  "within_500m_including_inside": 1222,
+  "within_1km_including_inside": 1320,
+  "median_nearest_distance_m": 148.53,
+  "maximum_nearest_distance_m": 943.51,
+  "stage_15_inside_agrees_with_zero_distance": true,
+  "all_points_have_distance": true,
+  "interpretation": "Straight-line distance from project points to mapped habitat. This does not measure ecological connectivity or impact."
+}

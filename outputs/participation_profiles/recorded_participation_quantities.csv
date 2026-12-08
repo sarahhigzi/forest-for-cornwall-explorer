@@ -1,0 +1,4 @@
+measurement,source_column,projects_with_value,projects_with_positive_value,projects_with_recorded_zero,sum_of_recorded_values
+schoolchildren,Number Of Schoolchildren,1371,8,1363,120
+volunteers,Number Of Volunteers,1371,37,1334,381
+volunteer_hours,Volunteer Hours,1371,30,1341,2053

@@ -1,0 +1,21 @@
+{
+  "project_points_mapped": 1320,
+  "projects_by_year": {
+    "2016": 1,
+    "2019": 10,
+    "2020": 78,
+    "2021": 92,
+    "2022": 143,
+    "2023": 170,
+    "2024": 235,
+    "2025": 331,
+    "2026": 251,
+    "Year not recorded": 9
+  },
+  "catchment_polygons_displayed": {
+    "management": 4,
+    "operational": 14
+  },
+  "map_file": "outputs/maps/forest_for_cornwall_explore.html",
+  "method": "Planting locations are points. Catchments are geographic vector polygons transformed to WGS84 for Leaflet and simplified by 25 metres for display. They pan and zoom with the map. Polygon boundaries are for visual context, not precise site measurement."
+}

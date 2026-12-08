@@ -1,0 +1,15 @@
+planting_type,projects,distances_recorded,median_distance_m,minimum_distance_m,maximum_distance_m,points_at_0m,points_within_500m,points_within_1km
+Not recorded,442,442,192.25,0.0,1872.3,13,384,432
+Hedgerow,254,254,176.05,0.0,1045.3,5,233,252
+Woodland,186,186,106.45,0.0,938.3,9,175,186
+Orchard,167,167,157.9,0.0,1069.8,9,154,166
+Agroforestry,148,148,110.7,0.0,812.9,6,137,148
+Copse/Field Corner,101,101,193.8,0.0,1023.6,2,84,99
+Shelterbelt,53,53,199.1,22.5,1069.8,0,44,52
+Wood Pasture/Parkland,11,11,99.2,21.5,273.8,0,11,11
+Miyawaki Forest,10,10,298.15,16.2,444.8,0,10,10
+Natural Colonisation,3,3,92.3,43.1,98.6,0,3,3
+In-field Standard,2,2,428.15000000000003,301.6,554.7,0,1,2
+Copse/Spinney,2,2,138.65,36.7,240.6,0,2,2
+Arboretum,2,2,316.45,134.7,498.2,0,2,2
+Pure Coppice,1,1,61.1,61.1,61.1,0,1,1

@@ -1,0 +1,9 @@
+{
+  "stage": 27,
+  "areas": 336,
+  "verified_labels": 336,
+  "unique_ward_names": 87,
+  "source_page": "https://www.data.gov.uk/dataset/8fd0e85c-3f46-4851-a041-e105b3b32315/lsoa-2021-to-electoral-ward-2025-to-lad-2025-best-fit-lookup-in-ew-v21",
+  "service": "https://services1.arcgis.com/ESMARspQHYMw9BZ9/arcgis/rest/services/LSOA21_WD25_LAD25_EW_LU_v2/FeatureServer/0/query",
+  "interpretation": "Electoral ward name gives geographic context; the original LSOA name and boundary are retained."
+}

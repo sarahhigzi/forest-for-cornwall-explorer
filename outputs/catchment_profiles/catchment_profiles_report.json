@@ -1,0 +1,27 @@
+{
+  "input_mapped_projects": 1320,
+  "levels": {
+    "management": {
+      "assigned_projects": 0,
+      "unassigned_projects": 1320,
+      "distinct_catchment_ids": 0,
+      "assigned_projects_with_name_missing": 0,
+      "assigned_without_usable_year": 0
+    },
+    "operational": {
+      "assigned_projects": 0,
+      "unassigned_projects": 1320,
+      "distinct_catchment_ids": 0,
+      "assigned_projects_with_name_missing": 0,
+      "assigned_without_usable_year": 0
+    },
+    "river_waterbody": {
+      "assigned_projects": 0,
+      "unassigned_projects": 1320,
+      "distinct_catchment_ids": 0,
+      "assigned_projects_with_name_missing": 0,
+      "assigned_without_usable_year": 0
+    }
+  },
+  "interpretation": "A project is counted once within each catchment level to which it was assigned. Catchments are identified by ID. An assigned catchment with no source name displays its ID. Missing numeric measurements are not imputed and recorded zeros are retained. No water outcome is inferred."
+}

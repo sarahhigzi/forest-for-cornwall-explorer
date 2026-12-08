@@ -1,0 +1,6 @@
+habitat_description,habitat_code,project_points,polygon_intersections
+No main habitat but additional habitats present,NMHAB,10,10
+Deciduous woodland,DWOOD,9,9
+Traditional orchard,TORCH,5,5
+Lowland heathland,LHEAT,2,2
+Coastal saltmarsh,SALTM,1,1

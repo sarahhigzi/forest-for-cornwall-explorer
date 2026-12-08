@@ -1,0 +1,12 @@
+{
+  "source_projects": 1371,
+  "school_yes": 11,
+  "school_no": 1316,
+  "school_not_recorded": 44,
+  "community_yes": 50,
+  "community_no": 1279,
+  "community_not_recorded": 42,
+  "school_yes_with_zero_or_missing_count": 3,
+  "community_yes_with_zero_or_missing_volunteers_or_hours": 20,
+  "interpretation": "Blank and Not recorded answers stay Not recorded. A Yes answer is retained even when a related quantity is zero or missing. The workbook does not contain consultation opinions."
+}

@@ -1,0 +1,34 @@
+{
+  "priority_habitats": {
+    "description": "Priority Habitats Inventory",
+    "conclusion": "Archive needs another extraction step",
+    "files": [
+      "data/raw/habitats/Priority_Habitat_Inventory_England.zip"
+    ]
+  },
+  "nature_recovery": {
+    "description": "Nature recovery priorities or opportunity areas",
+    "conclusion": "No candidate spatial file found",
+    "files": []
+  },
+  "hedgerows": {
+    "description": "Existing hedgerow geography",
+    "conclusion": "No candidate spatial file found",
+    "files": []
+  },
+  "public_rights_of_way": {
+    "description": "Public Rights of Way",
+    "conclusion": "No candidate spatial file found",
+    "files": []
+  },
+  "greenspace": {
+    "description": "Accessible greenspace geography",
+    "conclusion": "No candidate spatial file found",
+    "files": []
+  },
+  "trees_outside_woodland": {
+    "description": "Trees outside woodland",
+    "conclusion": "No candidate spatial file found",
+    "files": []
+  }
+}

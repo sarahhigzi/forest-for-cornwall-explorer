@@ -1,0 +1,13 @@
+{
+  "display_only": true,
+  "simplification_metres": 35,
+  "project_bbox_buffer_metres": 10000,
+  "layers": {
+    "existing_nfi_woodland.geojson": {
+      "status": "Existing geographic display file retained"
+    },
+    "priority_habitats.geojson": {
+      "status": "Existing geographic display file retained"
+    }
+  }
+}

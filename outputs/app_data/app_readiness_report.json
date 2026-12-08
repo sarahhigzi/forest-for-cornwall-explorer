@@ -1,0 +1,82 @@
+{
+  "stage": 23,
+  "core_map_ready": true,
+  "project_point_features": 1320,
+  "lsoa_features": 336,
+  "projects_assigned_to_lsoas": 1319,
+  "projects_without_lsoa_match": 1,
+  "lsoas_with_zero_projects": 99,
+  "map_layers": {
+    "project_points": {
+      "file": "data/processed/app/projects_for_map.geojson",
+      "features": 1320,
+      "size_mb": 1.45,
+      "geometry": "Point",
+      "status": "Ready for map display"
+    },
+    "management_catchments": {
+      "file": "data/processed/app/layers/management_catchments.geojson",
+      "features": 5,
+      "size_mb": 0.85,
+      "geometry": "Polygon/MultiPolygon",
+      "status": "Ready for map display"
+    },
+    "operational_catchments": {
+      "file": "data/processed/app/layers/operational_catchments.geojson",
+      "features": 33,
+      "size_mb": 0.78,
+      "geometry": "Polygon/MultiPolygon",
+      "status": "Ready for map display"
+    },
+    "river_waterbody_catchments": {
+      "file": "data/processed/app/layers/river_waterbody_catchments.geojson",
+      "features": 186,
+      "size_mb": 1.05,
+      "geometry": "Polygon/MultiPolygon",
+      "status": "Ready for map display"
+    },
+    "cornwall_lsoas": {
+      "file": "data/processed/app/layers/cornwall_lsoa_context.geojson",
+      "features": 336,
+      "size_mb": 1.35,
+      "geometry": "Polygon/MultiPolygon",
+      "status": "Ready for map display"
+    }
+  },
+  "checks": {
+    "project_geojson_matches_stage_20": true,
+    "lsoa_geojson_matches_stage_22": true,
+    "lsoa_project_total_matches_stage_22": true,
+    "zero_project_lsoas_match_stage_22": true,
+    "management_features_match_stage_21": true,
+    "operational_features_match_stage_21": true,
+    "river_features_match_stage_21": true
+  },
+  "subjects_without_prepared_spatial_map_layer": {
+    "nature_recovery_priority_areas": {
+      "source_check": "No candidate spatial file found",
+      "app_guidance": "Do not show a calculated spatial indicator until a suitable dataset has been checked and processed."
+    },
+    "existing_hedgerow_geography": {
+      "source_check": "No candidate spatial file found",
+      "app_guidance": "Do not show a calculated spatial indicator until a suitable dataset has been checked and processed."
+    },
+    "public_rights_of_way": {
+      "source_check": "No candidate spatial file found",
+      "app_guidance": "Do not show a calculated spatial indicator until a suitable dataset has been checked and processed."
+    },
+    "accessible_greenspace": {
+      "source_check": "No candidate spatial file found",
+      "app_guidance": "Do not show a calculated spatial indicator until a suitable dataset has been checked and processed."
+    },
+    "trees_outside_woodland": {
+      "source_check": "No candidate spatial file found",
+      "app_guidance": "Do not show a calculated spatial indicator until a suitable dataset has been checked and processed."
+    },
+    "priority_habitat_polygon_map": {
+      "source_check": "GeoPackage analysed in Stages 15–18; no app polygon display layer prepared",
+      "app_guidance": "Project point habitat status and distance can be shown. Do not promise a habitat polygon toggle yet."
+    }
+  },
+  "interpretation": "Prepared geographic display data passed structural and count checks. This does not validate ecological effects or individual access."
+}

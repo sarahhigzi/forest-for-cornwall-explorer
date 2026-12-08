@@ -1,0 +1,15 @@
+{
+  "cornwall_lsoas": 336,
+  "projects_assigned_to_lsoas": 1319,
+  "lsoas_with_at_least_one_project": 237,
+  "lsoas_with_no_recorded_project": 99,
+  "comparisons_created": [
+    "by_imd_decile",
+    "by_income_decile",
+    "by_employment_decile",
+    "by_health_decile",
+    "by_rural_urban",
+    "by_imd_and_rural_urban"
+  ],
+  "method": "Groups compare the number of project points per 100 LSOAs and the percentage of LSOAs with at least one project. Decile 1 is the most deprived nationally. These are location measures, not access or benefit measures. The one project without an LSOA is excluded."
+}

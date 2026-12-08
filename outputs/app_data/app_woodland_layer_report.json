@@ -1,0 +1,10 @@
+{
+  "stage": 24,
+  "source": "data/raw/woodland/nfi/National_Forest_Inventory_England_2024/National_Forest_Inventory_England_2024.shp",
+  "output": "data/processed/app/layers/existing_nfi_woodland.geojson",
+  "features": 14553,
+  "simplification_metres": 40,
+  "project_bbox_buffer_metres": 10000,
+  "display_only": true,
+  "interpretation": "Existing NFI woodland polygons near project locations. This layer does not measure habitat connectivity or planting impact."
+}

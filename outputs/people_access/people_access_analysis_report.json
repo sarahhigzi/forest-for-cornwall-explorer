@@ -1,0 +1,108 @@
+{
+  "stage": 28,
+  "mappable_projects": 1320,
+  "cornwall_lsoas": 336,
+  "population_field": "population_2024",
+  "resident_population_total": 583289.0,
+  "population_summary": [
+    {
+      "distance_m": 100,
+      "estimated_residents": 15465.129248104011,
+      "percent_of_cornwall_population": 2.651366517816042
+    },
+    {
+      "distance_m": 500,
+      "estimated_residents": 214609.69129170413,
+      "percent_of_cornwall_population": 36.79302906307236
+    },
+    {
+      "distance_m": 1000,
+      "estimated_residents": 394961.32745135453,
+      "percent_of_cornwall_population": 67.71280230749329
+    }
+  ],
+  "boundary_basis": "Simplified Stage 22 map boundaries; estimates are exploratory.",
+  "method": "Uniform population allocation within each LSOA, using the area intersecting the union of project-point buffers. No double counting of overlapping project buffers.",
+  "interpretation": "Estimated residential proximity, not public access, participation, measured benefit or site-footprint proximity.",
+  "checks": {
+    "all_area_populations_valid": true,
+    "overlapping_buffers_merged": true,
+    "estimates_increase_with_distance": true,
+    "estimates_do_not_exceed_population": true
+  },
+  "iod_fields": [
+    "LSOA code (2021)",
+    "LSOA name (2021)",
+    "Local Authority District code (2024)",
+    "Local Authority District name (2024)",
+    "Index of Multiple Deprivation (IMD) Score",
+    "Index of Multiple Deprivation (IMD) Rank (where 1 is most deprived)",
+    "Index of Multiple Deprivation (IMD) Decile (where 1 is most deprived 10% of LSOAs)",
+    "Income Score (rate)",
+    "Income Rank (where 1 is most deprived)",
+    "Income Decile (where 1 is most deprived 10% of LSOAs)",
+    "Employment Score (rate)",
+    "Employment Rank (where 1 is most deprived)",
+    "Employment Decile (where 1 is most deprived 10% of LSOAs)",
+    "Education, Skills and Training Score",
+    "Education, Skills and Training Rank (where 1 is most deprived)",
+    "Education, Skills and Training Decile (where 1 is most deprived 10% of LSOAs)",
+    "Health Deprivation and Disability Score",
+    "Health Deprivation and Disability Rank (where 1 is most deprived)",
+    "Health Deprivation and Disability Decile (where 1 is most deprived 10% of LSOAs)",
+    "Crime Score",
+    "Crime Rank (where 1 is most deprived)",
+    "Crime Decile (where 1 is most deprived 10% of LSOAs)",
+    "Barriers to Housing and Services Score",
+    "Barriers to Housing and Services Rank (where 1 is most deprived)",
+    "Barriers to Housing and Services Decile (where 1 is most deprived 10% of LSOAs)",
+    "Living Environment Score",
+    "Living Environment Rank (where 1 is most deprived)",
+    "Living Environment Decile (where 1 is most deprived 10% of LSOAs)",
+    "Income Deprivation Affecting Children Index (IDACI) Score (rate)",
+    "Income Deprivation Affecting Children Index (IDACI) Rank (where 1 is most deprived)",
+    "Income Deprivation Affecting Children Index (IDACI) Decile (where 1 is most deprived 10% of LSOAs)",
+    "Income Deprivation Affecting Older People (IDAOPI) Score (rate)",
+    "Income Deprivation Affecting Older People (IDAOPI) Rank (where 1 is most deprived)",
+    "Income Deprivation Affecting Older People (IDAOPI) Decile (where 1 is most deprived 10% of LSOAs)",
+    "Children and Young People Sub-domain Score",
+    "Children and Young People Sub-domain Rank (where 1 is most deprived)",
+    "Children and Young People Sub-domain Decile (where 1 is most deprived 10% of LSO",
+    "Adult Skills Sub-domain Score",
+    "Adult Skills Sub-domain Rank (where 1 is most deprived)",
+    "Adult Skills Sub-domain Decile (where 1 is most deprived 10% of LSOAs)",
+    "Geographical Barriers Sub-domain Score",
+    "Geographical Barriers Sub-domain Rank (where 1 is most deprived)",
+    "Geographical Barriers Sub-domain Decile (where 1 is most deprived 10% of LSOAs)",
+    "Wider Barriers Sub-domain Score",
+    "Wider Barriers Sub-domain Rank (where 1 is most deprived)",
+    "Wider Barriers Sub-domain Decile (where 1 is most deprived 10% of LSOAs)",
+    "Indoors Sub-domain Score",
+    "Indoors Sub-domain Rank (where 1 is most deprived)",
+    "Indoors Sub-domain Decile (where 1 is most deprived 10% of LSOAs)",
+    "Outdoors Sub-domain Score",
+    "Outdoors Sub-domain Rank (where 1 is most deprived)",
+    "Outdoors Sub-domain Decile (where 1 is most deprived 10% of LSOAs)",
+    "Total population: mid 2022",
+    "Dependent Children aged 0-15: mid 2022",
+    "Older population aged 60 and over: mid 2022",
+    "Working age population 18-66 (for use with Employment Deprivation Domain): mid 2022"
+  ],
+  "health_source": "data/raw/deprivation/File_7_IoD2025_All_Ranks_Scores_Deciles_Population_Denominators.csv",
+  "health_decile_field": "Health Deprivation and Disability Decile (where 1 is most deprived 10% of LSOAs)",
+  "health_status": "Complete verified code join",
+  "remaining_inputs": {
+    "public_rights_of_way": {
+      "files": [],
+      "status": "Spatial input not found in expected folder"
+    },
+    "greenspace": {
+      "files": [],
+      "status": "Spatial input not found in expected folder"
+    },
+    "trees_outside_woodland": {
+      "files": [],
+      "status": "Spatial input not found in expected folder"
+    }
+  }
+}

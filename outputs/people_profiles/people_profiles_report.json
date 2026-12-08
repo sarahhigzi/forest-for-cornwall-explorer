@@ -1,0 +1,10 @@
+{
+  "lsoas": 336,
+  "total_population_2024": 583289,
+  "projects_assigned_to_lsoas": 1319,
+  "projects_without_lsoa_assignment": 1,
+  "lsoas_with_project": 237,
+  "lsoas_without_project": 99,
+  "count_reconciliation_passed": true,
+  "interpretation": "These are area-level project-location comparisons. Projects per 10,000 residents does not measure access, tree cover or individual benefit. LSOAs with zero projects remain in the denominator."
+}

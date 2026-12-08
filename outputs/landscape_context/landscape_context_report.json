@@ -1,0 +1,13 @@
+{
+  "stage": 17,
+  "input_planting_points": 1320,
+  "within_500m_of_both": 1147,
+  "within_1km_of_both": 1304,
+  "management_catchments_with_projects": 4,
+  "checks": {
+    "overall_groups_sum_to_all_points": true,
+    "distance_matrix_sums_to_all_points": true,
+    "catchments_sum_to_all_points": true
+  },
+  "interpretation": "Descriptive straight-line proximity only. Nearness to woodland and priority habitat is not an ecological connectivity or planting impact measure."
+}

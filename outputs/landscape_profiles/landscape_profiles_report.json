@@ -1,0 +1,11 @@
+{
+  "mapped_projects": 1320,
+  "distance_values_recorded": 1320,
+  "distance_values_missing": 0,
+  "points_at_0m": 43,
+  "points_within_500m": 1185,
+  "points_within_1km": 1304,
+  "median_distance_m": 158.89999999999998,
+  "planting_type_incidence_rows_for_mapped_projects": 1382,
+  "interpretation": "Planting-type groups overlap when a project lists several types. Distances are measured from recorded points to NFI woodland polygons. They do not measure access, habitat connectivity or ecological outcomes."
+}

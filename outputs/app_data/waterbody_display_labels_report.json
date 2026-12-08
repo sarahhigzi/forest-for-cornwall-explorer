@@ -1,0 +1,20 @@
+{
+  "stage": 25,
+  "source": "data/raw/catchments/river_waterbody/Water_Framework_Directive_WFD_River_Water_Body_Catchments_Cycle_3_Classification_2022_Full_Resolution.gpkg",
+  "source_layer": "WFD_River_Water_Body_Catchments_Cycle_3_Classification_2022",
+  "map_projects": 1320,
+  "assigned_projects_checked": 1319,
+  "projects_without_source_assignment": 1,
+  "catchment_labels": 123,
+  "label_basis_counts": {
+    "Area description from operational catchments of recorded projects": 23,
+    "Official source name": 100
+  },
+  "coastal_projects": 453,
+  "checks": {
+    "all_assigned_ids_found_in_original_source": true,
+    "unique_lookup_ids": true,
+    "project_counts_preserved": true
+  },
+  "interpretation": "Coastal area descriptions use operational catchments of recorded project points, not the full coastal polygon extent. They are not official names. Source IDs, source missingness, geometries and classifications are unchanged."
+}

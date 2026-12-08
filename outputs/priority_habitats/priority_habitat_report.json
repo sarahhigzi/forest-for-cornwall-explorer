@@ -1,0 +1,19 @@
+{
+  "stage": 15,
+  "input_planting_points": 1320,
+  "habitat_polygons_loaded_near_projects": 30289,
+  "habitat_description_field": "mainhabs",
+  "habitat_code_field": "habcodes",
+  "habitat_source_id_field": "uid",
+  "points_inside_mapped_priority_habitat": 27,
+  "points_outside_mapped_priority_habitat": 1293,
+  "point_polygon_intersections": 27,
+  "points_matching_multiple_polygons": 0,
+  "matched_polygons_with_description_not_recorded": 0,
+  "checks": {
+    "all_planting_points_retained": true,
+    "inside_plus_outside_equals_input": true,
+    "unique_projects_in_matches_equals_inside": true
+  },
+  "interpretation": "Point-in-polygon context only. Project footprints, habitat change and ecological benefit have not been measured."
+}

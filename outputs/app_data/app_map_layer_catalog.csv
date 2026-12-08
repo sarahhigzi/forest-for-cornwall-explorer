@@ -1,0 +1,6 @@
+layer,file,features,size_mb,geometry,status
+project_points,data/processed/app/projects_for_map.geojson,1320,1.45,Point,Ready for map display
+management_catchments,data/processed/app/layers/management_catchments.geojson,5,0.85,Polygon/MultiPolygon,Ready for map display
+operational_catchments,data/processed/app/layers/operational_catchments.geojson,33,0.78,Polygon/MultiPolygon,Ready for map display
+river_waterbody_catchments,data/processed/app/layers/river_waterbody_catchments.geojson,186,1.05,Polygon/MultiPolygon,Ready for map display
+cornwall_lsoas,data/processed/app/layers/cornwall_lsoa_context.geojson,336,1.35,Polygon/MultiPolygon,Ready for map display

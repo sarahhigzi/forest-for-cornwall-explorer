@@ -1,0 +1,17 @@
+{
+  "stage": 20,
+  "input_mappable_projects": 1320,
+  "csv_rows": 1320,
+  "geojson_features": 1320,
+  "projects_with_multiple_planting_types": 46,
+  "projects_with_multiple_funding_sources": 5,
+  "projects_without_recorded_planting_year": 9,
+  "checks": {
+    "one_csv_row_per_project": true,
+    "one_map_feature_per_project": true,
+    "unique_feature_ids": true,
+    "valid_longitudes": true,
+    "valid_latitudes": true
+  },
+  "interpretation": "Map features are planting project points. The exported attributes are descriptive and include source missingness."
+}

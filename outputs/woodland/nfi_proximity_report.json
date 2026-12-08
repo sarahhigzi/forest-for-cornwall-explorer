@@ -1,0 +1,10 @@
+{
+  "planting_points": 1320,
+  "nfi_polygon_features_read": 29087,
+  "points_inside_or_touching_nfi_woodland": 43,
+  "points_within_500m": 1185,
+  "points_within_1km": 1304,
+  "median_distance_m": 158.89999999999998,
+  "points_excluded_from_lsoa_group_comparisons": 1,
+  "method": "Straight-line distance in EPSG:27700 to the nearest NFI 2024 polygon. A zero means the point intersects mapped woodland. This is not a public access or habitat connectivity measure."
+}

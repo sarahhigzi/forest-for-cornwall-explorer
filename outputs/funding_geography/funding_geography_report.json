@@ -1,0 +1,8 @@
+{
+  "mapped_distinct_projects": 1320,
+  "mapped_project_funding_links": 1326,
+  "distinct_projects_assigned_to_lsoa": 1319,
+  "assigned_project_funding_links": 1325,
+  "distinct_projects_without_lsoa_assignment": 1,
+  "interpretation": "Funding is recorded as source labels, not amounts of money. A project with several sources appears under each source. Population rates describe the location of projects and do not measure individual benefit or public access."
+}
