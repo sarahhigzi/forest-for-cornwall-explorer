@@ -1,0 +1,124 @@
+water_body_id,source_water_body_name,source_water_body_type,display_label,label_basis,associated_project_operational_areas,project_count
+135,,Coastal Catchment,Coastal drainage — Camel area,Area description from operational catchments of recorded projects,Camel,21
+136,,Coastal Catchment,Coastal drainage — Hayle Red River and Northern Streams area,Area description from operational catchments of recorded projects,Hayle Red River and Northern Streams,2
+197,,Coastal Catchment,Coastal drainage — Gannel Porth and Menalhyl area,Area description from operational catchments of recorded projects,Gannel Porth and Menalhyl,10
+229,,Coastal Catchment,Coastal drainage — Hayle Red River and Northern Streams area,Area description from operational catchments of recorded projects,Hayle Red River and Northern Streams,26
+230,,Coastal Catchment,Coastal drainage — Penwith Peninsula area,Area description from operational catchments of recorded projects,Penwith Peninsula,27
+234,,Coastal Catchment,Coastal drainage — Strat Neet and North Coast Streams area,Area description from operational catchments of recorded projects,Strat Neet and North Coast Streams,21
+256,,Coastal Catchment,Coastal drainage — Par St Austell and Caerhays area,Area description from operational catchments of recorded projects,Par St Austell and Caerhays,41
+257,,Coastal Catchment,Coastal drainage — Fowey area,Area description from operational catchments of recorded projects,Fowey,6
+258,,Coastal Catchment,Coastal drainage — Seaton Looe and Polperro area,Area description from operational catchments of recorded projects,Seaton Looe and Polperro,5
+26,,Coastal Catchment,Coastal drainage — Fowey area,Area description from operational catchments of recorded projects,Fowey,22
+265,,Coastal Catchment,Coastal drainage — Seaton Looe and Polperro area,Area description from operational catchments of recorded projects,Seaton Looe and Polperro,4
+269,,Coastal Catchment,Coastal drainage — Cober and Lizard area,Area description from operational catchments of recorded projects,Cober and Lizard,7
+270,,Coastal Catchment,Coastal drainage — Penwith Peninsula area,Area description from operational catchments of recorded projects,Penwith Peninsula,1
+402,,Coastal Catchment,Coastal drainage — Fal area,Area description from operational catchments of recorded projects,Fal,84
+403,,Coastal Catchment,Coastal drainage — Fal area,Area description from operational catchments of recorded projects,Fal,13
+404,,Coastal Catchment,Coastal drainage — Cober and Lizard area,Area description from operational catchments of recorded projects,Cober and Lizard,18
+405,,Coastal Catchment,Coastal drainage — Penwith Peninsula area,Area description from operational catchments of recorded projects,Penwith Peninsula,33
+71,,Coastal Catchment,Coastal drainage — Tamar Lower and Inny area,Area description from operational catchments of recorded projects,Tamar Lower and Inny,37
+72,,Coastal Catchment,Coastal drainage — Lynher area,Area description from operational catchments of recorded projects,Lynher,22
+74,,Coastal Catchment,Coastal drainage — Seaton Looe and Polperro area,Area description from operational catchments of recorded projects,Seaton Looe and Polperro,1
+75,,Coastal Catchment,Coastal drainage — Cober and Lizard area,Area description from operational catchments of recorded projects,Cober and Lizard,20
+76,,Coastal Catchment,Coastal drainage — Fal area,Area description from operational catchments of recorded projects,Fal,29
+798,,Coastal Catchment,Coastal drainage — Gannel Porth and Menalhyl area,Area description from operational catchments of recorded projects,Gannel Porth and Menalhyl,3
+GB108047003890,Tiddy,River,Tiddy,Official source name,Lynher,4
+GB108047004070,Cotehele Stream,River,Cotehele Stream,Official source name,Tamar Lower and Inny,8
+GB108047007670,Lower River Lynher,River,Lower River Lynher,Official source name,Lynher,48
+GB108047007680,Withey Brook,River,Withey Brook,Official source name,Lynher,1
+GB108047007690,Upper River Lynher,River,Upper River Lynher,Official source name,Lynher,6
+GB108047007700,Penpont Water,River,Penpont Water,Official source name,Tamar Lower and Inny,3
+GB108047007760,Upper River Inny,River,Upper River Inny,Official source name,Tamar Lower and Inny,2
+GB108047007800,Bolesbridge Water,River,Bolesbridge Water,Official source name,Tamar Upper,1
+GB108047007810,Upper River Ottery,River,Upper River Ottery,Official source name,Tamar Upper,4
+GB108047007820,Middle River Ottery,River,Middle River Ottery,Official source name,Tamar Upper,4
+GB108047007860,Lower River Tamar,River,Lower River Tamar,Official source name,Tamar Lower and Inny,12
+GB108047007890,Lower River Inny,River,Lower River Inny,Official source name,Tamar Lower and Inny,17
+GB108047007920,Lowley Brook,River,Lowley Brook,Official source name,Tamar Lower and Inny,9
+GB108047007960,Kensey,River,Kensey,Official source name,Tamar Upper,9
+GB108047007981,Lower River Ottery,River,Lower River Ottery,Official source name,Tamar Upper,2
+GB108047008030,Tamar (River Ottery to River Deer),River,Tamar (River Ottery to River Deer),Official source name,Tamar Upper,1
+GB108047013890,Tamar (Small Brook to Lamberal Water),River,Tamar (Small Brook to Lamberal Water),Official source name,Tamar Upper,1
+GB108047013910,Lamberal Water,River,Lamberal Water,Official source name,Tamar Upper,2
+GB108048001140,Kennal,River,Kennal,Official source name,Fal,69
+GB108048001150,Hicks Mill Stream,River,Hicks Mill Stream,Official source name,Fal,6
+GB108048001160,Upper Carnon River,River,Upper Carnon River,Official source name,Fal,6
+GB108048001171,Upper River Cober,River,Upper River Cober,Official source name,Cober and Lizard,40
+GB108048001172,Lower River Cober,River,Lower River Cober,Official source name,Cober and Lizard,17
+GB108048001173,Carminowe Creek,River,Carminowe Creek,Official source name,Cober and Lizard,2
+GB108048001231,Lower River Carnon,River,Lower River Carnon,Official source name,Fal,2
+GB108048001250,Calenick Stream,River,Calenick Stream,Official source name,Fal,8
+GB108048001270,Lower River Fal,River,Lower River Fal,Official source name,Fal,9
+GB108048001280,Trevella Stream,River,Trevella Stream,Official source name,Fal,2
+GB108048001330,Crinnis River,River,Crinnis River,Official source name,Par St Austell and Caerhays,7
+GB108048001340,Pont Pill,River,Pont Pill,Official source name,Fowey,3
+GB108048001350,Gwindra Stream,River,Gwindra Stream,Official source name,Fal,10
+GB108048001380,Trebant Water,River,Trebant Water,Official source name,Fowey,1
+GB108048001390,Upper River Fal,River,Upper River Fal,Official source name,Fal,5
+GB108048001400,Lerryn River,River,Lerryn River,Official source name,Fowey,3
+GB108048001420,Lower River Fowey,River,Lower River Fowey,Official source name,Fowey,20
+GB108048001440,East Looe River,River,East Looe River,Official source name,Seaton Looe and Polperro,30
+GB108048001450,Cardinham Water,River,Cardinham Water,Official source name,Fowey,3
+GB108048001640,Poltesco River,River,Poltesco River,Official source name,Cober and Lizard,6
+GB108048001650,Cury River,River,Cury River,Official source name,Cober and Lizard,2
+GB108048001710,Gunwalloe Stream,River,Gunwalloe Stream,Official source name,Cober and Lizard,6
+GB108048001750,Manaccan River,River,Manaccan River,Official source name,Cober and Lizard,6
+GB108048001820,Helford River,River,Helford River,Official source name,Cober and Lizard,2
+GB108048001860,Gweek River,River,Gweek River,Official source name,Cober and Lizard,7
+GB108048001870,Lestraines River,River,Lestraines River,Official source name,Cober and Lizard,20
+GB108048001980,Polperro River,River,Polperro River,Official source name,Seaton Looe and Polperro,3
+GB108048002000,West Looe River,River,West Looe River,Official source name,Seaton Looe and Polperro,17
+GB108048002050,Lamorna Stream,River,Lamorna Stream,Official source name,Penwith Peninsula,5
+GB108048002060,Porthleven Stream,River,Porthleven Stream,Official source name,Cober and Lizard,7
+GB108048002090,Newlyn River,River,Newlyn River,Official source name,Penwith Peninsula,15
+GB108048002100,Trevaylor Stream,River,Trevaylor Stream,Official source name,Penwith Peninsula,7
+GB108048002110,Marazion River,River,Marazion River,Official source name,Penwith Peninsula,5
+GB108048002250,Caerhays Stream,River,Caerhays Stream,Official source name,Par St Austell and Caerhays,3
+GB108048002280,St Austell River,River,St Austell River,Official source name,Par St Austell and Caerhays,15
+GB108048002291,Tywardreath Stream,River,Tywardreath Stream,Official source name,Par St Austell and Caerhays,6
+GB108048002300,Bokiddick Stream,River,Bokiddick Stream,Official source name,Par St Austell and Caerhays,2
+GB108048002310,Par River (Upper),River,Par River (Upper),Official source name,Par St Austell and Caerhays,6
+GB108048002320,Seaton,River,Seaton,Official source name,Seaton Looe and Polperro,15
+GB108048002330,Lower River Allen (Fal),River,Lower River Allen (Fal),Official source name,Fal,4
+GB108048002340,Kenwyn,River,Kenwyn,Official source name,Fal,6
+GB108048002350,Tresillian River (Lower),River,Tresillian River (Lower),Official source name,Fal,2
+GB108048002360,Zelah Brook,River,Zelah Brook,Official source name,Fal,9
+GB108048002400,Brighton Stream,River,Brighton Stream,Official source name,Fal,1
+GB108048007630,Warleggan River,River,Warleggan River,Official source name,Fowey,21
+GB108048007640,St Neot River,River,St Neot River,Official source name,Fowey,4
+GB108048007650,Fowey (Upper),River,Fowey (Upper),Official source name,Fowey,5
+GB108049000000,Porth Stream,River,Porth Stream,Official source name,Gannel Porth and Menalhyl,14
+GB108049000030,Lanivet Stream,River,Lanivet Stream,Official source name,Camel,3
+GB108049000040,St Lawrence Stream,River,St Lawrence Stream,Official source name,Camel,5
+GB108049000050,Lower River Ruthern,River,Lower River Ruthern,Official source name,Camel,5
+GB108049000060,Upper River Ruthern,River,Upper River Ruthern,Official source name,Camel,6
+GB108049000070,Menalhyl,River,Menalhyl,Official source name,Gannel Porth and Menalhyl,15
+GB108049000110,Issey Brook (Camel),River,Issey Brook (Camel),Official source name,Camel,1
+GB108049000120,Porthcothan Stream,River,Porthcothan Stream,Official source name,Gannel Porth and Menalhyl,1
+GB108049000190,Lower River Camel,River,Lower River Camel,Official source name,Camel,5
+GB108049000210,Benny Stream,River,Benny Stream,Official source name,Gannel Porth and Menalhyl,12
+GB108049000220,Gannel (Lower),River,Gannel (Lower),Official source name,Gannel Porth and Menalhyl,1
+GB108049000230,Gannel (Upper),River,Gannel (Upper),Official source name,Gannel Porth and Menalhyl,4
+GB108049000300,Penberth Stream,River,Penberth Stream,Official source name,Penwith Peninsula,12
+GB108049000380,Hayle,River,Hayle,Official source name,Hayle Red River and Northern Streams,23
+GB108049000520,Angarrack Stream,River,Angarrack Stream,Official source name,Hayle Red River and Northern Streams,6
+GB108049000560,Roseworthy Stream,River,Roseworthy Stream,Official source name,Hayle Red River and Northern Streams,10
+GB108049000570,Red River (Lower),River,Red River (Lower),Official source name,Hayle Red River and Northern Streams,2
+GB108049000600,Red River (Upper),River,Red River (Upper),Official source name,Hayle Red River and Northern Streams,22
+GB108049000620,Portreath Stream,River,Portreath Stream,Official source name,Hayle Red River and Northern Streams,28
+GB108049000700,Bolingey Stream,River,Bolingey Stream,Official source name,Hayle Red River and Northern Streams,6
+GB108049000710,Holywell Stream,River,Holywell Stream,Official source name,Hayle Red River and Northern Streams,6
+GB108049006890,Harlyn Water,River,Harlyn Water,Official source name,Gannel Porth and Menalhyl,3
+GB108049006980,Camel (De Lank to Stannon),River,Camel (De Lank to Stannon),Official source name,Camel,12
+GB108049007030,De Lank River,River,De Lank River,Official source name,Camel,1
+GB108049007040,Stannon Stream,River,Stannon Stream,Official source name,Camel,1
+GB108049007050,Allen,River,Allen,Official source name,Camel,18
+GB108049007060,Upper River Camel,River,Upper River Camel,Official source name,Camel,18
+GB108049007170,Valency,River,Valency,Official source name,Strat Neet and North Coast Streams,3
+GB108049007190,Crackington Stream,River,Crackington Stream,Official source name,Strat Neet and North Coast Streams,9
+GB108049007240,Jacob Stream,River,Jacob Stream,Official source name,Strat Neet and North Coast Streams,7
+GB108049007250,Upper River Neet,River,Upper River Neet,Official source name,Strat Neet and North Coast Streams,3
+GB108049007270,Lower River Neet,River,Lower River Neet,Official source name,Strat Neet and North Coast Streams,8
+GB108049007280,Lower River Strat,River,Lower River Strat,Official source name,Strat Neet and North Coast Streams,5
+GB108049013730,Upper River Strat,River,Upper River Strat,Official source name,Strat Neet and North Coast Streams,4
+GB108049013760,Coombe Valley Stream,River,Coombe Valley Stream,Official source name,Strat Neet and North Coast Streams,3

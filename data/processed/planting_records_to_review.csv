@@ -1,0 +1,77 @@
+Planting Number,Enquiry Number,Eastings,Northings,Latitude,Longitude,Woodland Type,Funding Support,Other Funding,Historic England?,Woodland Trust?,Forestry Commission?,Environment Agency?,Natural England?,School Involvement?,Number Of Schoolchildren,Community Involvement?,Number Of Volunteers,Volunteer Hours,Other Agencies,Date Planted,Number of Trees,Gross Area (Ha),Hedgerow Planted (m),Trees Provided By Woodland Trust?,Tree Establishment,River Catchment,Ongoing Maintenance,Planting Year,date_missing_in_source,date_unparseable,coordinate_issue,negative_quantity_issue,zero_trees_with_other_activity_review
+Planting-0019,FFC-0073,0,0,0.0,0.0,Not recorded,Privately Funded,,No,No,No,No,No,Not recorded,0,Not recorded,0,0,,2020-01-31,100,0.09,0.0,No,,,,2020,False,False,True,False,False
+Planting-0052,FFC-0354,167610,33966,50.1601,-5.25501,Woodland; Hedgerow; Copse/Field Corner,Woodland Trust - More Hedges,,No,No,No,No,No,Not recorded,0,Not recorded,0,0,,2021-12-01,0,0.0,631.0,Yes,,,,2021,False,False,False,False,True
+Planting-0099,FFC-0001,0,0,0.0,0.0,Not recorded,Privately Funded,,No,No,No,No,No,No,0,No,0,0,,2022-03-31,4,0.0,0.0,No,Planting,,,2022,False,False,True,False,False
+Planting-0119,FFC-0568,0,0,0.0,0.0,Not recorded,Woodland Trust ÔÇô Shop,,No,No,No,No,No,No,0,No,0,0,,2022-03-31,18000,16.36,0.0,No,,,,2022,False,False,True,False,False
+Planting-0120,FFC-0569,0,0,0.0,0.0,Not recorded,Woodland Trust - More Woods,,No,No,No,No,No,No,0,No,0,0,,2021-03-31,30525,27.75,0.0,No,,,,2021,False,False,True,False,False
+Planting-0121,FFC-0570,0,0,0.0,0.0,Not recorded,Woodland Trust - Community,,No,No,No,No,No,No,0,No,0,0,,2020-03-31,57000,51.82,0.0,No,,,,2020,False,False,True,False,False
+Planting-0122,FFC-0001,0,0,0.0,0.0,Not recorded,Privately Funded,,No,No,No,No,No,No,0,No,0,0,,2019-11-24,4,0.0,0.0,No,,,,2019,False,False,True,False,False
+Planting-0137,FFC-0164,0,0,0.0,0.0,Not recorded,Privately Funded,,No,No,No,No,No,No,0,No,0,0,,2020-01-01,21,0.0,0.0,No,,,,2020,False,False,True,False,False
+Planting-0182,FFC-0582,0,0,0.0,0.0,Not recorded,Privately Funded,,No,No,No,No,No,No,0,No,0,0,,2021-03-31,6090,5.5,0.0,No,,,,2021,False,False,True,False,False
+Planting-0244,FFC-0568,0,0,0.0,0.0,Woodland,Woodland Trust - More Woods,,No,No,No,No,No,No,0,No,0,0,,2022-03-31,22800,20.73,0.0,No,,,,2022,False,False,True,False,False
+Planting-0269,FFC-0746,0,0,0.0,0.0,Not recorded,Privately Funded,,No,No,No,No,No,No,0,No,0,0,,2020-03-17,600,0.65,0.0,No,,,,2020,False,False,True,False,False
+Planting-0287,FFC-0601,0,0,0.0,0.0,Not recorded,CC Funded,,No,No,No,No,No,No,0,No,0,0,,2022-01-01,1,0.0,0.0,No,,,,2022,False,False,True,False,False
+Planting-0288,FFC-0601,0,0,0.0,0.0,Not recorded,CC Funded,,No,No,No,No,No,No,0,No,0,0,,2022-01-01,1,0.0,0.0,No,,,,2022,False,False,True,False,False
+Planting-0319,FFC-0814,0,0,0.0,0.0,Not recorded,TCV Trees,,No,No,No,No,No,No,0,No,0,0,,2019-12-31,10250,9.3,0.0,No,,,,2019,False,False,True,False,False
+Planting-0320,FFC-0815,0,0,0.0,0.0,Not recorded,TCV Trees,,No,No,No,No,No,No,0,No,0,0,,2020-12-31,11700,10.64,0.0,No,,,,2020,False,False,True,False,False
+Planting-0321,FFC-0816,0,0,0.0,0.0,Not recorded,TCV Trees,,No,No,No,No,No,No,0,No,0,0,,2021-12-31,17300,15.7,0.0,No,,,,2021,False,False,True,False,False
+Planting-0324,FFC-0011,0,0,0.0,0.0,Not recorded,CC Funded,,No,No,No,No,No,No,0,No,0,0,,2022-03-31,5294,4.81,0.0,No,,,,2022,False,False,True,False,False
+Planting-0326,FFC-0011,0,0,0.0,0.0,Not recorded,CC Funded,,No,No,No,No,No,No,0,No,0,0,,2023-03-01,5293,4.81,0.0,No,,,,2023,False,False,True,False,False
+Planting-0344,FFC-0844,0,0,0.0,0.0,Not recorded,Privately Funded,,No,No,No,No,No,No,0,No,0,0,,2022-01-01,100,0.09,0.0,No,,,,2022,False,False,True,False,False
+Planting-0405,FFC-0910,0,0,0.0,0.0,Woodland,Woodland Trust - More Woods,,No,No,No,No,No,No,0,No,0,0,,2023-03-31,13500,12.27,0.0,No,,,,2023,False,False,True,False,False
+Planting-0407,FFC-0912,0,0,0.0,0.0,Woodland,Woodland Trust ÔÇô Shop,,No,No,No,No,No,No,0,No,0,0,,2025-03-01,25920,23.56,0.0,No,Planting,,,2025,False,False,True,False,False
+Planting-0445,FFC-0946,171064,24970,50.0806,-5.20134,Not recorded,Privately Funded,,No,No,No,No,No,No,0,No,0,0,,2023-02-01,0,0.59,0.0,No,Planting,,Plant One Private site,2023,False,False,False,False,True
+Planting-0446,FFC-0946,181545,34123,50.1668,-5.0603,Not recorded,Privately Funded,,No,No,No,No,No,No,0,No,0,0,,2023-02-01,0,0.5,0.0,No,Planting,,Plant One private site,2023,False,False,False,False,True
+Planting-0502,FFC-0063,224514,61976,50.4313,-4.47223,Hedgerow,Woodland Trust - More Hedges,,No,Yes,No,No,No,No,0,No,0,0,,2020-12-31,0,0.0,50.0,No,,East Looe,,2020,False,False,False,False,True
+Planting-0503,FFC-0569,0,0,0.0,0.0,Not recorded,Woodland Trust - Community,,No,No,No,No,No,No,0,No,0,0,,2021-03-31,26240,23.85,0.0,No,,,,2021,False,False,True,False,False
+Planting-0504,FFC-0569,0,0,0.0,0.0,Not recorded,Woodland Trust ÔÇô Shop,,No,No,No,No,No,No,0,No,0,0,,2021-03-31,15000,13.64,0.0,No,,,,2021,False,False,True,False,False
+Planting-0544,FFC-1073,0,0,0.0,0.0,Not recorded,Woodland Trust - ETF,,No,No,No,No,No,No,0,No,0,0,,2023-02-03,200,1.9,0.0,No,Planting,,Individuals,2023,False,False,True,False,False
+Planting-0556,FFC-0925,239793,69770,50.5058,-4.26063,Not recorded,Other,Farming in Protected Landscape (FiPL),No,No,No,No,No,No,0,No,0,0,,2023-01-01,0,0.1,0.0,No,Planting,,,2023,False,False,False,False,True
+Planting-0583,FFC-0484,213362,53844,50.3548499494,-4.62504304653,Hedgerow,Defra SOF,,No,No,No,No,No,No,0,No,0,0,,2023-02-17,0,0.0,740.0,No,Natural Regeneration,Lynher (Fowey River),Landowner,2023,False,False,False,False,True
+Planting-0585,FFC-0038,216944,51486,50.3347905785,-4.57359710741,Not recorded,FC Grants,,No,No,Yes,No,No,No,0,No,0,0,,2023-02-01,0,8.0,0.0,No,Planting,Fowey,National Trust,2023,False,False,False,False,True
+Planting-0606,FFC-0910,0,0,0.0,0.0,Not recorded,Woodland Trust - Community,,No,No,No,No,No,No,0,No,0,0,,2023-03-31,20970,19.64,0.0,No,,,,2023,False,False,True,False,False
+Planting-0607,FFC-1119,0,0,0.0,0.0,Not recorded,Woodland Trust - Community,,No,No,No,No,No,No,0,No,0,0,,2024-03-01,20865,18.97,0.0,No,,,,2024,False,False,True,False,False
+Planting-0608,FFC-1119,0,0,0.0,0.0,Not recorded,Woodland Trust ÔÇô Shop,,No,No,No,No,No,No,0,No,0,0,,2024-03-01,25920,23.56,0.0,No,,,,2024,False,False,True,False,False
+Planting-0609,FFC-1120,0,0,0.0,0.0,Not recorded,Privately Funded,,No,No,No,No,No,No,0,No,0,0,,2023-03-01,11863,10.78,0.0,No,Planting,,,2023,False,False,True,False,False
+Planting-0622,FFC-1129,0,0,0.0,0.0,Not recorded,Woodland Trust - ETF,,No,No,No,No,No,No,0,No,0,0,,2023-03-25,18,0.0,0.0,No,Planting,,site owners,2023,False,False,True,False,False
+Planting-0652,FFC-1164,0,0,0.0,0.0,Not recorded,Woodland Trust - Community,,No,No,No,No,No,No,0,No,0,0,,2020-01-30,700,0.0,0.0,Yes,,,,2020,False,False,True,False,False
+Planting-0661,FFC-1169,0,0,0.0,0.0,Not recorded,TCV Trees,,No,No,No,No,No,No,0,No,0,0,,2022-12-31,23600,21.45,0.0,No,,,,2022,False,False,True,False,False
+Planting-0666,FFC-0969,210727,61290,50.4209,-4.66579,Not recorded,Privately Funded,,No,No,No,No,No,No,0,No,0,0,,2023-03-31,0,2.2,0.0,No,,,,2023,False,False,False,False,True
+Planting-0667,FFC-1209,231273,64777,50.458483,-4.378448,Not recorded,Privately Funded,,No,No,No,No,No,No,0,No,0,0,,2023-01-15,0,0.18,0.0,No,Planting,,landowner,2023,False,False,False,False,True
+Planting-0671,FFC-1208,224608,54489,50.3641051405,-4.46741213633,Not recorded,Woodland Trust - Community,,No,No,No,No,No,No,0,No,0,0,,2023-02-08,0,4.41,0.0,Yes,Planting,Looe,Woodland Trust,2023,False,False,False,False,True
+Planting-0674,FFC-0925,174209,22585,50.0604358961,-5.15603995461,Not recorded,Other,Farming in Protected Landscape (FiPL),No,No,No,No,No,No,0,No,0,0,,2023-01-01,0,0.29,0.0,No,Planting,,,2023,False,False,False,False,True
+Planting-0678,FFC-1207,184713,34181,50.1685,-5.01604,Woodland,Privately Funded,,No,No,No,No,No,No,0,No,0,0,,2023-02-07,0,4.98,0.0,No,Planting,Fal River,SW Woodland Management,2023,False,False,False,False,True
+Planting-0692,FFC-1245,0,0,0.0,0.0,Not recorded,Privately Funded,,No,No,No,No,No,No,0,No,0,0,,2023-03-01,65684,59.71,0.0,No,,,,2023,False,False,True,False,False
+Planting-0717,FFC-1288,0,0,0.0,0.0,Not recorded,Not recorded,,No,No,No,No,No,No,0,No,0,0,,2022-02-01,1528,0.0,0.0,Yes,,,,2022,False,False,True,False,False
+Planting-0718,FFC-1289,167009,33985,50.16,-5.26342,Not recorded,Privately Funded,,No,No,No,No,No,No,0,No,0,0,,2023-02-01,0,0.27,0.0,No,Planting,,,2023,False,False,False,False,True
+Planting-0906,FFC-1610,0,0,0.0,0.0,Not recorded,CC Funded,,No,No,No,No,No,No,0,No,0,0,,2024-02-06,33,0.0,0.0,No,,River Hayle footpath,,2024,False,False,True,False,False
+Planting-0941,FFC-1282,0,0,0.0,0.0,Not recorded,Woodland Trust - ETF,,No,No,No,No,No,No,0,No,0,0,,2024-03-01,16,0.0,0.0,No,Planting,,WI community groups,2024,False,False,True,False,False
+Planting-0981,FFC-1712,0,0,0.0,0.0,Not recorded,Privately Funded,,No,No,No,No,No,No,0,No,0,0,,2023-12-01,16,0.0,0.0,No,,,,2023,False,False,True,False,False
+Planting-0988,FFC-1119,0,0,0.0,0.0,Not recorded,Woodland Trust - More Woods,,No,No,No,No,No,No,0,No,0,0,,2024-03-01,12980,11.8,0.0,No,,,,2024,False,False,True,False,False
+Planting-0993,FFC-0910,0,0,0.0,0.0,Not recorded,Woodland Trust ÔÇô Shop,,No,No,No,No,No,No,0,No,0,0,,2023-03-01,21600,19.64,0.0,No,,,,2023,False,False,True,False,False
+Planting-0998,FFC-0568,0,0,0.0,0.0,Not recorded,Woodland Trust - Community,,No,No,No,No,No,No,0,No,0,0,,2022-03-31,26100,23.73,0.0,No,,,,2022,False,False,True,False,False
+Planting-1002,FFC-1719,0,0,0.0,0.0,Not recorded,Other,National Highways Green Ribs,No,No,No,No,No,No,0,No,0,0,,2024-03-01,5000,4.55,0.0,No,,,,2024,False,False,True,False,False
+Planting-1003,FFC-1719,0,0,0.0,0.0,Not recorded,Other,Cornwall Wildlife Trust Upstream Thinking project,No,No,No,No,No,No,0,No,0,0,,2024-03-01,4065,3.7,0.0,No,,,,2024,False,False,True,False,False
+Planting-1009,FFC-1717,209138,77724,50.568,-4.69653,Woodland,Defra TWF,,No,No,Yes,No,No,No,0,No,0,0,,,0,0.0,0.0,No,Planting,,,,True,False,False,False,False
+Planting-1058,FFC-1738,180687,52090,50.3278,-5.0827,Woodland,Privately Funded,,No,No,No,No,No,No,0,No,0,0,,2023-01-18,0,1.1,0.0,No,Planting,,,2023,False,False,False,False,True
+Planting-1095,FFC-1119,0,0,0.0,0.0,Not recorded,Other,Woodland Trust NFU Giveaway,No,No,No,No,No,No,0,No,0,0,,2024-03-01,10530,9.57,0.0,No,,,,2024,False,False,True,False,False
+Planting-1097,FFC-1119,0,0,0.0,0.0,Not recorded,Other,Woodland Trust Trees for your Farm (TfyF) 2023/24,No,No,No,No,No,No,0,No,0,0,,2024-03-01,8100,7.36,0.0,No,,,,2024,False,False,True,False,False
+Planting-1100,FFC-0910,0,0,0.0,0.0,Not recorded,Other,"Woodland Trust NFU Giveaway
+",No,No,No,No,No,No,0,No,0,0,,2023-03-01,12600,11.45,0.0,No,,,,2023,False,False,True,False,False
+Planting-1101,FFC-0568,0,0,0.0,0.0,Not recorded,Other,"Woodland Trust NFU Giveaway
+",No,No,No,No,No,No,0,No,0,0,,2022-03-31,10935,9.94,0.0,No,,,,2022,False,False,True,False,False
+Planting-1102,FFC-1119,0,0,0.0,0.0,Not recorded,Woodland Trust - More Hedges,,No,No,No,No,No,No,0,No,0,0,,2024-03-01,0,0.0,1225.0,No,Planting,,,2024,False,False,True,False,True
+Planting-1163,FFC-1476,202853,50611,50.3224,-4.7709,Hedgerow,Defra TWF,,No,No,No,No,No,No,0,No,0,0,,,525,0.0,105.0,No,Planting,,F4C,,True,False,False,False,False
+Planting-1188,FFC-1537,212218,72020,50.5178,-4.65022,Woodland,Defra TWF,,No,No,No,No,No,No,0,No,0,0,,,325,0.42,0.0,No,Planting,,site owner,,True,False,False,False,False
+Planting-1239,FFC-1749,146729,27134,50.0902047805,-5.54226053009,Woodland,Defra TWF,,No,No,No,No,No,No,0,No,0,0,,,60,0.18,0.0,No,Planting,"Paul Stream, Mousehole",Owner,,True,False,False,False,False
+Planting-1431,FFC-1282,0,0,0.0,0.0,Not recorded,Woodland Trust - ETF,,No,No,No,No,No,No,0,No,0,0,,2024-12-15,39,0.0,0.0,No,Planting,,Community group,2024,False,False,True,False,False
+Planting-1442,FFC-0751,215293,69529,50.4964,-4.60565,Agroforestry,Defra TWF,,No,No,No,No,No,No,0,No,0,0,,,702,9.5,0.0,No,,"Warleggan River, Lower River Fowey",Tenant and landowner,,True,False,False,False,False
+Planting-1473,FFC-1865,174813,31802,50.1434337861,-5.15304862249,Shelterbelt,Defra TWF,,No,No,No,No,No,No,0,No,0,0,,,126,0.15,0.0,No,Planting,,F4C,,True,False,False,False,False
+Planting-1519,FFC-1012,173938,28822,50.1163,-5.16351,Hedgerow,Defra TWF,,No,No,No,No,No,No,0,No,0,0,,,800,0.0,105.0,No,Planting,Lestraines River. Helfors,Owner,,True,False,False,False,False
+Planting-1532,FFC-0912,0,0,0.0,0.0,Not recorded,Woodland Trust - Community,,No,No,No,No,No,No,0,No,0,0,,2025-03-01,20865,18.97,0.0,No,Planting,,,2025,False,False,True,False,False
+Planting-1533,FFC-0912,0,0,0.0,0.0,Not recorded,Woodland Trust - More Hedges,,No,No,No,No,No,No,0,No,0,0,,2025-03-01,0,0.0,1225.0,No,Planting,,,2025,False,False,True,False,True
+Planting-1534,FFC-0912,0,0,0.0,0.0,Not recorded,Woodland Trust - More Woods,,No,No,No,No,No,No,0,No,0,0,,2025-03-01,12980,11.8,0.0,No,Planting,,,2025,False,False,True,False,False
+Planting-1535,FFC-0912,0,0,0.0,0.0,Not recorded,Other,Woodland Trust Trees for your Farm (TfyF) 2024/25,No,No,No,No,No,No,0,No,0,0,,2025-03-01,8100,7.36,0.0,No,Planting,,,2025,False,False,True,False,False
+Planting-1536,FFC-0912,0,0,0.0,0.0,Not recorded,Other,Woodland Trust NFU Giveaway 2024/25,No,No,No,No,No,No,0,No,0,0,,2025-03-01,10530,9.57,0.0,No,Planting,,,2025,False,False,True,False,False
+Planting-1633,FFC-2154,208910,57711,50.3882,-4.68952,Agroforestry,Defra TWF,,No,No,No,No,No,No,0,No,0,0,,,159,0.09,0.0,No,Planting,,,,True,False,False,False,False
+Planting-1665,FFC-2146,171049,48549,50.2923690895,-5.2157463339,Woodland,Defra TWF,,No,No,No,No,No,No,0,No,0,0,,,191,0.49,0.0,No,Planting,Chapel Porth Stream,Landowner,,True,False,False,False,False

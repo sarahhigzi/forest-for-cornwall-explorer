@@ -1,0 +1,265 @@
+FOREST FOR CORNWALL — DATASET SCHEMA REPORT
+================================================
+
+Main research question:
+How can spatial analysis and interactive visualisation
+evaluate the environmental and social distribution of
+Forest for Cornwall projects and support decisions
+about nature recovery and community benefit?
+
+This report inspects inputs. It does not perform
+spatial joins or calculate community benefits.
+
+
+Planting projects
+-----------------
+Research use: Delivery, investment and project locations
+Folder: data/raw/planting
+
+File: data/raw/planting/Forest for Cornwall Total Planting Data May 2026.xlsx
+  Sheet: Planting_2026_05_28
+  Approximate rows: 1373
+  Approximate columns: 28
+    Row 1:  |  |  |  |  |  |  | Acronyms:  |  | Planting Proposed for other agency support |  |  |  |  |  |  |  | 
+    Row 2: Planting Number | Enquiry Number | Eastings | Northings | Latitude | Longitude | Woodland Type | Funding Support | Other Funding | Historic England? | Woodland Trust? | Forestry Commission? | Environment Agency? | Natural England? | School Involvement? | Number Of Schoolchildren | Community Involvement? | Number Of Volunteers
+    Row 3: Planting-0001 | FFC-0015 | 162964 | 39864 | 50.211188 | -5.323672 |  | Privately Funded |  | No | No | No | No | No |  | 0 |  | 0
+    Row 4: Planting-0002 | FFC-0017 | 175293 | 43298 | 50.2468 | -5.15314 |  | Privately Funded |  | No | No | No | No | No |  | 0 |  | 0
+    Row 5: Planting-0006 | FFC-0029 | 165370 | 27674 | 50.102695 | -5.282499 |  | Privately Funded |  | No | No | No | No | No |  | 0 |  | 0
+  Sheet: Acronyms
+  Approximate rows: 7
+  Approximate columns: 2
+    Row 1: CC | Cornwall Council
+    Row 2: FFC | Forest for Cornwall
+    Row 3: SOF | Shared Outcomes Fund
+    Row 4: TWF | Trees and Woodland Fund
+    Row 5: FC | Forestry Commission
+
+Management catchments
+---------------------
+Research use: Planting distribution across management catchments
+Folder: data/raw/catchments/management
+
+File: data/raw/catchments/management/Water_Framework_Directive_WFD_Surface_Water_Management_Catchments_Cycle_3.gpkg
+  Layer: WFD_Surface_Water_Management_Catchments_Cycle_3
+  Data type: features
+  Identifier: WFD_Surface_Water_Management_Catchments_Cycle_3
+  CRS code: 27700
+  Fields: fid, shape, management_catchment, mancat_id, management_catchment_alt, catchment_type, river_basin_district, rbd_id, area_m2, length_m, mid_point_ngr, export_date, shape_length, shape_area
+
+Operational catchments
+----------------------
+Research use: Planting distribution across operational catchments
+Folder: data/raw/catchments/operational
+
+File: data/raw/catchments/operational/Water_Framework_Directive_WFD_Surface_Water_Operational_Catchments_Cycle_3.gpkg
+  Layer: WFD_Surface_Water_Operational_Catchments_Cycle_3
+  Data type: features
+  Identifier: WFD_Surface_Water_Operational_Catchments_Cycle_3
+  CRS code: 27700
+  Fields: fid, shape, operational_catchment, opcat_id, operational_catchment_alt, management_catchment, mancat_id, management_catchment_alt, catchment_type, river_basin_district, rbd_id, country, area_m2, length_m, mid_point_ngr, export_date, shape_length, shape_area
+
+File: data/raw/catchments/operational/Water_Framework_Directive_WFD_Surface_Water_Operational_Catchments_Cycle_3.gpkg.zip
+  Files inside ZIP: 1
+    Water_Framework_Directive_WFD_Surface_Water_Operational_Catchments_Cycle_3.gpkg
+
+River waterbody catchments
+--------------------------
+Research use: Planting in relation to river waterbody catchments
+Folder: data/raw/catchments/river_waterbody
+
+File: data/raw/catchments/river_waterbody/Water_Framework_Directive_WFD_River_Water_Body_Catchments_Cycle_3_Classification_2022_Full_Resolution.gpkg
+  Layer: WFD_River_Water_Body_Catchments_Cycle_3_Classification_2022
+  Data type: features
+  Identifier: WFD_River_Water_Body_Catchments_Cycle_3_Classification_2022
+  CRS code: 27700
+  Fields: fid, shape, water_body_id, water_body_name, water_body_type, water_body_hmd, water_body_typology, operational_catchment, opcat_id, operational_catchment_alt, management_catchment, mancat_id, management_catchment_alt, ea_area_name, river_basin_district, rbd_id, country, classification_year, overall_water_body_class, ecological_class, eco_certainty_less_than_good, chemical_class, chem_certainty_less_than_good, fish_class, invertebrates_class, macrophytes_phytobenthos_combined_class, acid_neutralising_capacity_class, ammonia_phys_chem_class, biological_oxygen_demand_class, dissolved_oxygen_class, ph_class, phosphate_class, temperature_class, priority_hazardous_substances, priority_substances_class, other_pollutants_class, specific_pollutants_class, expert_judgement, hydrological_regime_class, mitigation_measures_assessment, morphology_class, non_native_species_overide_class, bathing_water_directive, drinking_water_protected_area, nitrates_directive, shellfish_water_directive, urban_waste_water_treatment_di, conservation_of_wild_birds_dir, habitats_and_species_directive, overall_water_body_objective, overall_wb_alt_objective, ecological_objective, ecological_alt_objective, chemical_objective, chemical_alt_objective, surveillance_water_body, class_change_chem, class_change_eco, chemical_class_expbt, class_change_chem_expbt, water_body_area_m2, water_body_length_m, caba_catchment_id, caba_catchment_name, water_body_ngr, export_date, shape_length, shape_area
+
+File: data/raw/catchments/river_waterbody/Water_Framework_Directive_WFD_River_Water_Body_Catchments_Cycle_3_Classification_2022_Full_Resolution.gpkg.zip
+  Files inside ZIP: 1
+    Water_Framework_Directive_WFD_River_Water_Body_Catchments_Cycle_3_Classification_2022_Full_Resolution.gpkg
+
+River basin districts
+---------------------
+Research use: Broader river basin context
+Folder: data/raw/catchments/river_basin_district
+
+File: data/raw/catchments/river_basin_district/SurfaceWaterTransfer.shp
+  Core shapefile components present.
+
+File: data/raw/catchments/river_basin_district/WFD_Artificial_Water_Management_Catchments_Cycle_3.shp
+  Core shapefile components present.
+
+File: data/raw/catchments/river_basin_district/WFD_Artificial_Water_Operational_Catchments_Cycle_3.shp
+  Core shapefile components present.
+
+File: data/raw/catchments/river_basin_district/WFD_Canal_Water_Bodies_Cycle_3.shp
+  Core shapefile components present.
+
+File: data/raw/catchments/river_basin_district/WFD_Coastal_Water_Bodies_Cycle_3.shp
+  Core shapefile components present.
+
+File: data/raw/catchments/river_basin_district/WFD_Groundwater_Bodies_Cycle_3.shp
+  Core shapefile components present.
+
+File: data/raw/catchments/river_basin_district/WFD_Groundwater_Management_Catchments_Cycle_3.shp
+  Core shapefile components present.
+
+File: data/raw/catchments/river_basin_district/WFD_Groundwater_Operational_Catchments_Cycle_3.shp
+  Core shapefile components present.
+
+File: data/raw/catchments/river_basin_district/WFD_Lake_Water_Bodies_Cycle_3.shp
+  Core shapefile components present.
+
+File: data/raw/catchments/river_basin_district/WFD_River_Basin_Districts_Cycle_3.shp
+  Core shapefile components present.
+
+File: data/raw/catchments/river_basin_district/WFD_River_Water_Bodies_Cycle_3.shp
+  Core shapefile components present.
+
+File: data/raw/catchments/river_basin_district/WFD_River_Water_Body_Catchments_Cycle_3.shp
+  Core shapefile components present.
+
+File: data/raw/catchments/river_basin_district/WFD_Surface_Water_Management_Catchments_Cycle_3.shp
+  Core shapefile components present.
+
+File: data/raw/catchments/river_basin_district/WFD_Surface_Water_Operational_Catchments_Cycle_3.shp
+  Core shapefile components present.
+
+File: data/raw/catchments/river_basin_district/WFD_Transitional_Water_Bodies_Cycle_3.shp
+  Core shapefile components present.
+
+National Forest Inventory
+-------------------------
+Research use: Existing woodland and potential connectivity
+Folder: data/raw/woodland/nfi
+
+File: data/raw/woodland/nfi/National_Forest_Inventory_England_2024/National_Forest_Inventory_England_2024.shp
+  Core shapefile components present.
+
+File: data/raw/woodland/nfi/National_Forest_Inventory_England_2024.zip
+  Files inside ZIP: 6
+    National_Forest_Inventory_England_2024.cpg
+    National_Forest_Inventory_England_2024.shp
+    National_Forest_Inventory_England_2024.xml
+    National_Forest_Inventory_England_2024.shx
+    National_Forest_Inventory_England_2024.dbf
+    National_Forest_Inventory_England_2024.prj
+
+Trees outside woodland
+----------------------
+Research use: Trees in the wider landscape beyond woodland
+Folder: data/raw/woodland/trees_outside_woodland
+Status: NO RELEVANT FILE FOUND
+
+Priority habitats
+-----------------
+Research use: Existing habitats and potential nature recovery
+Folder: data/raw/habitats
+
+File: data/raw/habitats/Priority_Habitat_Inventory_England.zip
+  Files inside ZIP: 1
+    Priority_Habitat_Inventory_England.zip
+
+Deprivation
+-----------
+Research use: Socioeconomic context and environmental equity
+Folder: data/raw/deprivation
+
+File: data/raw/deprivation/File_7_IoD2025_All_Ranks_Scores_Deciles_Population_Denominators.csv
+  Fields: LSOA code (2021), LSOA name (2021), Local Authority District code (2024), Local Authority District name (2024), Index of Multiple Deprivation (IMD) Score, Index of Multiple Deprivation (IMD) Rank (where 1 is most deprived), Index of Multiple Deprivation (IMD) Decile (where 1 is most deprived 10% of LSOAs), Income Score (rate), Income Rank (where 1 is most deprived), Income Decile (where 1 is most deprived 10% of LSOAs), Employment Score (rate), Employment Rank (where 1 is most deprived), Employment Decile (where 1 is most deprived 10% of LSOAs), Education, Skills and Training Score, Education, Skills and Training Rank (where 1 is most deprived), Education, Skills and Training Decile (where 1 is most deprived 10% of LSOAs), Health Deprivation and Disability Score, Health Deprivation and Disability Rank (where 1 is most deprived), Health Deprivation and Disability Decile (where 1 is most deprived 10% of LSOAs), Crime Score, Crime Rank (where 1 is most deprived), Crime Decile (where 1 is most deprived 10% of LSOAs), Barriers to Housing and Services Score, Barriers to Housing and Services Rank (where 1 is most deprived), Barriers to Housing and Services Decile (where 1 is most deprived 10% of LSOAs), Living Environment Score, Living Environment Rank (where 1 is most deprived), Living Environment Decile (where 1 is most deprived 10% of LSOAs), Income Deprivation Affecting Children Index (IDACI) Score (rate), Income Deprivation Affecting Children Index (IDACI) Rank (where 1 is most deprived), Income Deprivation Affecting Children Index (IDACI) Decile (where 1 is most deprived 10% of LSOAs), Income Deprivation Affecting Older People (IDAOPI) Score (rate), Income Deprivation Affecting Older People (IDAOPI) Rank (where 1 is most deprived), Income Deprivation Affecting Older People (IDAOPI) Decile (where 1 is most deprived 10% of LSOAs), Children and Young People Sub-domain Score, Children and Young People Sub-domain Rank (where 1 is most deprived), Children and Young People Sub-domain Decile (where 1 is most deprived 10% of LSO, Adult Skills Sub-domain Score, Adult Skills Sub-domain Rank (where 1 is most deprived), Adult Skills Sub-domain Decile (where 1 is most deprived 10% of LSOAs), Geographical Barriers Sub-domain Score, Geographical Barriers Sub-domain Rank (where 1 is most deprived), Geographical Barriers Sub-domain Decile (where 1 is most deprived 10% of LSOAs), Wider Barriers Sub-domain Score, Wider Barriers Sub-domain Rank (where 1 is most deprived), Wider Barriers Sub-domain Decile (where 1 is most deprived 10% of LSOAs), Indoors Sub-domain Score, Indoors Sub-domain Rank (where 1 is most deprived), Indoors Sub-domain Decile (where 1 is most deprived 10% of LSOAs), Outdoors Sub-domain Score, Outdoors Sub-domain Rank (where 1 is most deprived), Outdoors Sub-domain Decile (where 1 is most deprived 10% of LSOAs), Total population: mid 2022, Dependent Children aged 0-15: mid 2022, Older population aged 60 and over: mid 2022, Working age population 18-66 (for use with Employment Deprivation Domain): mid 2022
+
+LSOA boundaries
+---------------
+Research use: Small-area geography for community analysis
+Folder: data/raw/boundaries/lsoa_2021
+
+File: data/raw/boundaries/lsoa_2021/Lower_layer_Super_Output_Areas_December_2021_Boundaries_EW_BFC_V10_-672099234420024429.gpkg
+  Layer: LSOA_2021_EW_BFC_V10
+  Data type: features
+  Identifier: LSOA_2021_EW_BFC_V10
+  CRS code: 27700
+  Fields: FID, SHAPE, LSOA21CD, LSOA21NM, LSOA21NMW, BNG_E, BNG_N, LAT, LONG, GlobalID
+
+Population
+----------
+Research use: Population near planting projects
+Folder: data/raw/population
+
+File: data/raw/population/sapelsoasyoa20222024.xlsx
+  Sheet: Cover sheet
+  Approximate rows: 31
+  Approximate columns: 1
+    Row 1: Population Estimates for Lower layer Super Output Areas in Englan
+    Row 2: This spreadsheet contains a selection of the data tables publishe
+    Row 3: Population Estimates for Lower layer Super Output Areas in Englan
+    Row 4: 
+Publication dates
+    Row 5: The data tables in this spreadsheet were originally published at 
+  Sheet: Contents
+  Approximate rows: 8
+  Approximate columns: 2
+    Row 1: Table of contents | 
+    Row 2: Worksheet number/name | Worksheet title
+    Row 3: Cover sheet | Cover sheet
+    Row 4: Notes | Notes
+    Row 5: Related publications | Related publications
+  Sheet: Notes
+  Approximate rows: 11
+  Approximate columns: 5
+    Row 1: Notes related to the data in this spreadsheet |  |  |  | 
+    Row 2: Issues affecting all tables | Note text |  |  | 
+    Row 3: 1 | Rounding: the estimates are presented unrounded. Unrounded estima |  |  | 
+    Row 4: 2 | Small counts: the estimates are produced using a variety of data  |  |  | 
+    Row 5: 3 | Usual residence definitions: the estimated resident population of |  |  | 
+  Sheet: Related publications
+  Approximate rows: 12
+  Approximate columns: 2
+    Row 1: Related publications | 
+    Row 2: Further information about population estimates can be found on th | 
+    Row 3: Population estimates by output areas, electoral, health and other | 
+    Row 4: Population estimates for the UK, England, Wales, Scotland and Nor | 
+    Row 5: ONS GeoPortal | 
+  Sheet: Mid-2022 LSOA 2021
+  Approximate rows: 35676
+  Approximate columns: 187
+    Row 1: Estimates by single year of age and sex for 2021 Lower layer Supe |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+    Row 2: This worksheet contains one table. |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+    Row 3: To turn off freeze panes select the 'View' ribbon then 'Freeze Pa |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+    Row 4: LAD 2023 Code | LAD 2023 Name | LSOA 2021 Code | LSOA 2021 Name | Total | F0 | F1 | F2 | F3 | F4 | F5 | F6 | F7 | F8 | F9 | F10 | F11 | F12
+    Row 5: E06000001 | Hartlepool | E01011949 | Hartlepool 009A | 1876 | 16 | 2 | 12 | 13 | 5 | 8 | 11 | 15 | 12 | 13 | 6 | 16 | 11
+  Sheet: Mid-2023 LSOA 2021
+  Approximate rows: 35676
+  Approximate columns: 187
+    Row 1: Estimates by single year of age and sex for 2021 Lower layer Supe |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+    Row 2: This worksheet contains one table. |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+    Row 3: To turn off freeze panes select the 'View' ribbon then 'Freeze Pa |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+    Row 4: LAD 2023 Code | LAD 2023 Name | LSOA 2021 Code | LSOA 2021 Name | Total | F0 | F1 | F2 | F3 | F4 | F5 | F6 | F7 | F8 | F9 | F10 | F11 | F12
+    Row 5: E06000001 | Hartlepool | E01011949 | Hartlepool 009A | 1925 | 7 | 15 | 4 | 12 | 17 | 8 | 7 | 11 | 15 | 14 | 10 | 7 | 14
+  Sheet: Mid-2024 LSOA 2021
+  Approximate rows: 35676
+  Approximate columns: 187
+    Row 1: Estimates by single year of age and sex for 2021 Lower layer Supe |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+    Row 2: This worksheet contains one table. |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+    Row 3: To turn off freeze panes select the 'View' ribbon then 'Freeze Pa |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+    Row 4: LAD 2023 Code | LAD 2023 Name | LSOA 2021 Code | LSOA 2021 Name | Total | F0 | F1 | F2 | F3 | F4 | F5 | F6 | F7 | F8 | F9 | F10 | F11 | F12
+    Row 5: E06000001 | Hartlepool | E01011949 | Hartlepool 009A | 1898 | 6 | 7 | 16 | 3 | 11 | 21 | 8 | 9 | 11 | 14 | 9 | 9 | 8
+
+Rural and urban classification
+------------------------------
+Research use: Differences between rural and urban communities
+Folder: data/raw/rural_urban
+
+File: data/raw/rural_urban/Rural_Urban_Classification_(2021)_of_LSOAs_in_EW.csv
+  Fields: LSOA21CD, LSOA21NM, LSOA21NMW, RUC21CD, RUC21NM, Urban_rural_flag, ObjectId
+
+Public rights of way
+--------------------
+Research use: Potential proximity to walking routes
+Folder: data/raw/access/public_rights_of_way
+Status: NO RELEVANT FILE FOUND
+
+Accessible greenspace
+---------------------
+Research use: Existing access to green space
+Folder: data/raw/access/greenspace
+Status: NO RELEVANT FILE FOUND

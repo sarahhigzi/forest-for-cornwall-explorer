@@ -1,0 +1,337 @@
+LSOA21CD,LSOA21NM,imd_decile,income_decile,employment_decile,health_decile,population_2024,ruc21_code,ruc21_name,urban_rural_flag,projects_in_lsoa
+E01019005,Cornwall 069C,3,4,4,6,2226,RSF1,Smaller rural: Further from a major town or city,Rural,16
+E01018992,Cornwall 069A,4,6,6,7,1771,RSF1,Smaller rural: Further from a major town or city,Rural,6
+E01018993,Cornwall 069B,3,4,3,5,1520,RLF1,Larger rural: Further from a major town or city,Rural,3
+E01018991,Cornwall 065C,3,4,3,5,1546,RSF1,Smaller rural: Further from a major town or city,Rural,2
+E01018989,Cornwall 065B,3,5,4,6,1905,RSF1,Smaller rural: Further from a major town or city,Rural,10
+E01019003,Cornwall 070C,7,7,6,8,1680,UF1,Urban: Further from a major town or city,Urban,1
+E01018976,Cornwall 067A,5,6,5,7,2014,UF1,Urban: Further from a major town or city,Urban,1
+E01019002,Cornwall 070B,4,6,5,6,1183,RLF1,Larger rural: Further from a major town or city,Rural,9
+E01018977,Cornwall 067B,2,2,2,3,1293,UF1,Urban: Further from a major town or city,Urban,1
+E01018994,Cornwall 067C,4,4,3,4,2039,UF1,Urban: Further from a major town or city,Urban,5
+E01019000,Cornwall 070A,5,4,3,5,1399,UF1,Urban: Further from a major town or city,Urban,1
+E01019004,Cornwall 070D,2,2,1,3,1496,UF1,Urban: Further from a major town or city,Urban,4
+E01018987,Cornwall 058C,4,7,6,7,2015,RSF1,Smaller rural: Further from a major town or city,Rural,6
+E01019001,Cornwall 068D,3,3,2,3,1513,UF1,Urban: Further from a major town or city,Urban,0
+E01018997,Cornwall 067E,1,1,1,1,1495,UF1,Urban: Further from a major town or city,Urban,1
+E01018995,Cornwall 068A,1,2,1,2,2042,UF1,Urban: Further from a major town or city,Urban,2
+E01018996,Cornwall 067D,3,3,2,4,1469,UF1,Urban: Further from a major town or city,Urban,2
+E01018998,Cornwall 068B,3,4,3,5,1348,UF1,Urban: Further from a major town or city,Urban,0
+E01018999,Cornwall 068C,2,2,2,2,1635,UF1,Urban: Further from a major town or city,Urban,0
+E01018988,Cornwall 065A,4,5,5,5,1813,RSF1,Smaller rural: Further from a major town or city,Rural,0
+E01018985,Cornwall 058A,7,7,6,8,2409,RLF1,Larger rural: Further from a major town or city,Rural,1
+E01018990,Cornwall 061D,3,4,4,6,1811,RSF1,Smaller rural: Further from a major town or city,Rural,9
+E01018986,Cornwall 058B,6,6,5,6,1463,RLF1,Larger rural: Further from a major town or city,Rural,0
+E01018975,Cornwall 061A,5,5,6,7,2155,RLF1,Larger rural: Further from a major town or city,Rural,0
+E01018983,Cornwall 057D,8,8,7,7,1532,RLF1,Larger rural: Further from a major town or city,Rural,0
+E01018982,Cornwall 057C,5,4,4,7,2083,RLF1,Larger rural: Further from a major town or city,Rural,2
+E01018862,Cornwall 072B,5,7,7,8,1503,RSF1,Smaller rural: Further from a major town or city,Rural,2
+E01018978,Cornwall 057A,4,3,4,5,1575,RSF1,Smaller rural: Further from a major town or city,Rural,0
+E01018981,Cornwall 057B,7,5,5,7,2020,RLF1,Larger rural: Further from a major town or city,Rural,0
+E01018864,Cornwall 059B,5,8,7,8,1813,RSF1,Smaller rural: Further from a major town or city,Rural,14
+E01018979,Cornwall 061B,5,5,5,7,1561,RSF1,Smaller rural: Further from a major town or city,Rural,4
+E01018861,Cornwall 072A,4,5,5,5,1623,RSF1,Smaller rural: Further from a major town or city,Rural,9
+E01018906,Cornwall 072D,4,6,7,7,1076,RLF1,Larger rural: Further from a major town or city,Rural,1
+E01019006,Cornwall 065D,4,6,6,7,1576,RSF1,Smaller rural: Further from a major town or city,Rural,18
+E01019007,Cornwall 061E,4,5,5,8,2391,RSF1,Smaller rural: Further from a major town or city,Rural,6
+E01019008,Cornwall 054A,2,2,2,3,1354,RLF1,Larger rural: Further from a major town or city,Rural,1
+E01019009,Cornwall 054B,3,3,2,4,1527,RLF1,Larger rural: Further from a major town or city,Rural,3
+E01019010,Cornwall 054C,7,6,7,8,1175,RLF1,Larger rural: Further from a major town or city,Rural,0
+E01019011,Cornwall 054D,7,7,6,8,1681,RLF1,Larger rural: Further from a major town or city,Rural,3
+E01019012,Cornwall 054E,4,5,5,6,1155,RLF1,Larger rural: Further from a major town or city,Rural,1
+E01034868,Cornwall 057F,4,3,4,3,1841,RLF1,Larger rural: Further from a major town or city,Rural,0
+E01034869,Cornwall 057G,2,2,2,2,1663,RLF1,Larger rural: Further from a major town or city,Rural,0
+E01018894,Cornwall 051A,3,4,5,5,2046,RLF1,Larger rural: Further from a major town or city,Rural,5
+E01018980,Cornwall 061C,5,5,5,5,1788,RSF1,Smaller rural: Further from a major town or city,Rural,2
+E01018877,Cornwall 053D,5,5,4,4,1671,UF1,Urban: Further from a major town or city,Urban,0
+E01018873,Cornwall 055E,4,4,3,5,1183,UF1,Urban: Further from a major town or city,Urban,1
+E01018869,Cornwall 055A,3,3,3,3,1712,UF1,Urban: Further from a major town or city,Urban,0
+E01018871,Cornwall 055C,6,5,4,4,1704,UF1,Urban: Further from a major town or city,Urban,0
+E01018897,Cornwall 051D,3,2,2,4,2484,UF1,Urban: Further from a major town or city,Urban,1
+E01018876,Cornwall 053C,5,6,5,6,1543,UF1,Urban: Further from a major town or city,Urban,7
+E01018870,Cornwall 055B,1,1,1,2,1409,UF1,Urban: Further from a major town or city,Urban,0
+E01018878,Cornwall 053E,1,2,1,2,1750,UF1,Urban: Further from a major town or city,Urban,5
+E01018875,Cornwall 053B,1,1,1,1,1378,UF1,Urban: Further from a major town or city,Urban,1
+E01018868,Cornwall 052D,3,3,2,3,1996,UF1,Urban: Further from a major town or city,Urban,1
+E01018874,Cornwall 053A,5,4,4,4,1341,UF1,Urban: Further from a major town or city,Urban,0
+E01018866,Cornwall 052B,5,4,4,5,2309,UF1,Urban: Further from a major town or city,Urban,1
+E01018895,Cornwall 051B,4,4,4,4,2017,UF1,Urban: Further from a major town or city,Urban,2
+E01018865,Cornwall 052A,3,3,3,4,2359,UF1,Urban: Further from a major town or city,Urban,5
+E01018898,Cornwall 051E,2,2,1,2,1263,UF1,Urban: Further from a major town or city,Urban,0
+E01018891,Cornwall 045C,4,5,4,4,1326,UF1,Urban: Further from a major town or city,Urban,2
+E01018896,Cornwall 051C,5,5,4,4,1432,UF1,Urban: Further from a major town or city,Urban,0
+E01018908,Cornwall 046A,4,4,4,5,2034,UF1,Urban: Further from a major town or city,Urban,8
+E01018890,Cornwall 045B,5,5,4,5,1778,UF1,Urban: Further from a major town or city,Urban,1
+E01018889,Cornwall 045A,7,7,8,7,1311,UF1,Urban: Further from a major town or city,Urban,0
+E01018893,Cornwall 045E,3,3,2,3,1434,UF1,Urban: Further from a major town or city,Urban,0
+E01018892,Cornwall 045D,5,6,6,7,1690,RSF1,Smaller rural: Further from a major town or city,Rural,3
+E01034866,Cornwall 052E,3,3,2,2,1670,UF1,Urban: Further from a major town or city,Urban,0
+E01034867,Cornwall 052F,4,2,4,4,1527,UF1,Urban: Further from a major town or city,Urban,0
+E01018863,Cornwall 059A,5,5,5,6,1778,RSF1,Smaller rural: Further from a major town or city,Rural,6
+E01018905,Cornwall 072C,4,5,5,7,1504,RSF1,Smaller rural: Further from a major town or city,Rural,8
+E01018907,Cornwall 072E,3,3,3,4,1286,RLF1,Larger rural: Further from a major town or city,Rural,0
+E01018872,Cornwall 055D,4,4,3,4,1165,UF1,Urban: Further from a major town or city,Urban,6
+E01018903,Cornwall 073C,4,7,8,8,1303,RSF1,Smaller rural: Further from a major town or city,Rural,8
+E01018887,Cornwall 071F,4,3,4,6,1947,UF1,Urban: Further from a major town or city,Urban,7
+E01018886,Cornwall 071E,8,6,8,7,1633,UF1,Urban: Further from a major town or city,Urban,0
+E01018882,Cornwall 071A,9,9,9,9,1495,UF1,Urban: Further from a major town or city,Urban,0
+E01018883,Cornwall 071B,8,7,8,8,1815,UF1,Urban: Further from a major town or city,Urban,3
+E01018885,Cornwall 071D,5,5,4,4,1397,UF1,Urban: Further from a major town or city,Urban,3
+E01018904,Cornwall 073D,4,5,6,7,2186,RLF1,Larger rural: Further from a major town or city,Rural,2
+E01018888,Cornwall 071G,4,3,2,3,2422,UF1,Urban: Further from a major town or city,Urban,0
+E01018884,Cornwall 071C,9,7,8,7,1578,UF1,Urban: Further from a major town or city,Urban,1
+E01018922,Cornwall 059D,4,6,6,9,2694,RSF1,Smaller rural: Further from a major town or city,Rural,52
+E01018880,Cornwall 066B,4,5,6,8,2419,RSF1,Smaller rural: Further from a major town or city,Rural,19
+E01018881,Cornwall 073A,3,5,4,7,2075,RSF1,Smaller rural: Further from a major town or city,Rural,16
+E01018921,Cornwall 059C,5,6,6,8,2228,RLF1,Larger rural: Further from a major town or city,Rural,45
+E01018902,Cornwall 073B,3,6,5,7,1215,RSF1,Smaller rural: Further from a major town or city,Rural,14
+E01018920,Cornwall 073E,3,5,5,8,2056,RSF1,Smaller rural: Further from a major town or city,Rural,15
+E01018825,Cornwall 040A,5,5,6,7,1710,RSF1,Smaller rural: Further from a major town or city,Rural,3
+E01018914,Cornwall 049C,5,5,4,6,2201,UF1,Urban: Further from a major town or city,Urban,2
+E01018911,Cornwall 046D,2,2,2,2,1889,UF1,Urban: Further from a major town or city,Urban,1
+E01018910,Cornwall 046C,1,1,1,2,2136,UF1,Urban: Further from a major town or city,Urban,0
+E01018913,Cornwall 049B,4,4,3,3,1893,UF1,Urban: Further from a major town or city,Urban,5
+E01018909,Cornwall 046B,6,5,5,4,1723,UF1,Urban: Further from a major town or city,Urban,0
+E01018916,Cornwall 050A,3,4,4,5,1392,UF1,Urban: Further from a major town or city,Urban,9
+E01018915,Cornwall 049D,7,5,6,6,2246,UF1,Urban: Further from a major town or city,Urban,3
+E01018912,Cornwall 049A,6,6,5,6,2151,UF1,Urban: Further from a major town or city,Urban,1
+E01018917,Cornwall 050B,6,7,7,8,1447,UF1,Urban: Further from a major town or city,Urban,1
+E01018918,Cornwall 050C,3,4,4,5,1842,RLF1,Larger rural: Further from a major town or city,Rural,4
+E01018826,Cornwall 040B,5,5,6,6,2516,RLF1,Larger rural: Further from a major town or city,Rural,1
+E01018851,Cornwall 040C,5,6,5,6,1384,RLF1,Larger rural: Further from a major town or city,Rural,2
+E01018829,Cornwall 056C,4,6,5,5,1378,RSF1,Smaller rural: Further from a major town or city,Rural,6
+E01018919,Cornwall 050D,4,6,6,5,1523,RLF1,Larger rural: Further from a major town or city,Rural,2
+E01018820,Cornwall 047D,4,5,5,6,1885,RSF1,Smaller rural: Further from a major town or city,Rural,1
+E01018843,Cornwall 033C,6,7,7,9,1480,RSF1,Smaller rural: Further from a major town or city,Rural,5
+E01034859,Cornwall 040E,7,7,7,9,1595,RLF1,Larger rural: Further from a major town or city,Rural,9
+E01034860,Cornwall 040F,5,8,7,4,1619,RSF1,Smaller rural: Further from a major town or city,Rural,6
+E01018879,Cornwall 066A,7,9,8,9,1899,RSF1,Smaller rural: Further from a major town or city,Rural,9
+E01018834,Cornwall 060A,7,5,6,7,1983,UF1,Urban: Further from a major town or city,Urban,0
+E01018827,Cornwall 056A,7,8,8,9,1557,RSF1,Smaller rural: Further from a major town or city,Rural,9
+E01018835,Cornwall 060B,7,7,7,6,2386,UF1,Urban: Further from a major town or city,Urban,0
+E01018837,Cornwall 060D,7,5,6,8,2598,UF1,Urban: Further from a major town or city,Urban,4
+E01018836,Cornwall 060C,3,4,4,2,1745,UF1,Urban: Further from a major town or city,Urban,2
+E01018859,Cornwall 064E,9,8,8,9,1818,UF1,Urban: Further from a major town or city,Urban,2
+E01018814,Cornwall 064D,8,7,7,8,1499,UF1,Urban: Further from a major town or city,Urban,1
+E01018813,Cornwall 064C,8,6,8,8,1751,UF1,Urban: Further from a major town or city,Urban,0
+E01018828,Cornwall 056B,5,7,5,8,1492,RLF1,Larger rural: Further from a major town or city,Rural,16
+E01018811,Cornwall 064A,9,9,8,9,1612,UF1,Urban: Further from a major town or city,Urban,0
+E01018860,Cornwall 062E,2,2,2,3,1894,UF1,Urban: Further from a major town or city,Urban,2
+E01018812,Cornwall 064B,6,5,5,6,1820,UF1,Urban: Further from a major town or city,Urban,2
+E01018841,Cornwall 062D,2,2,2,3,1614,UF1,Urban: Further from a major town or city,Urban,0
+E01018838,Cornwall 062A,3,3,3,3,1619,UF1,Urban: Further from a major town or city,Urban,4
+E01018806,Cornwall 063D,8,8,9,8,1598,UF1,Urban: Further from a major town or city,Urban,0
+E01018840,Cornwall 062C,6,7,8,5,1982,UF1,Urban: Further from a major town or city,Urban,3
+E01018805,Cornwall 063C,9,10,8,9,1585,UF1,Urban: Further from a major town or city,Urban,3
+E01018839,Cornwall 062B,7,7,8,6,1220,UF1,Urban: Further from a major town or city,Urban,0
+E01018804,Cornwall 063B,7,9,9,7,1867,UF1,Urban: Further from a major town or city,Urban,0
+E01018803,Cornwall 063A,9,9,9,8,1952,UF1,Urban: Further from a major town or city,Urban,1
+E01018849,Cornwall 048D,5,7,7,8,1831,RLF1,Larger rural: Further from a major town or city,Rural,4
+E01018899,Cornwall 066C,8,8,10,8,3392,UF1,Urban: Further from a major town or city,Urban,40
+E01018900,Cornwall 066D,7,5,7,7,2508,UF1,Urban: Further from a major town or city,Urban,8
+E01018901,Cornwall 066E,6,7,8,8,1568,RSF1,Smaller rural: Further from a major town or city,Rural,1
+E01018850,Cornwall 048E,4,7,6,7,1290,RSF1,Smaller rural: Further from a major town or city,Rural,14
+E01018816,Cornwall 047A,8,10,10,10,1603,RSF1,Smaller rural: Further from a major town or city,Rural,5
+E01018830,Cornwall 056D,7,8,6,8,1702,RSF1,Smaller rural: Further from a major town or city,Rural,4
+E01018817,Cornwall 047B,7,8,8,9,2161,RSF1,Smaller rural: Further from a major town or city,Rural,5
+E01018818,Cornwall 047C,7,7,5,7,1890,RSF1,Smaller rural: Further from a major town or city,Rural,1
+E01018846,Cornwall 048B,5,6,5,7,1534,RSF1,Smaller rural: Further from a major town or city,Rural,4
+E01018845,Cornwall 048A,6,5,6,7,1957,RSF1,Smaller rural: Further from a major town or city,Rural,8
+E01018807,Cornwall 044A,7,6,6,7,2287,UF1,Urban: Further from a major town or city,Urban,1
+E01018854,Cornwall 042D,3,3,2,5,1479,UF1,Urban: Further from a major town or city,Urban,0
+E01018819,Cornwall 043A,6,6,5,6,1491,UF1,Urban: Further from a major town or city,Urban,2
+E01018808,Cornwall 044B,7,5,5,6,1623,UF1,Urban: Further from a major town or city,Urban,0
+E01018856,Cornwall 043D,4,4,3,4,1411,UF1,Urban: Further from a major town or city,Urban,1
+E01018810,Cornwall 044D,7,8,4,4,1440,UF1,Urban: Further from a major town or city,Urban,0
+E01018822,Cornwall 043B,8,8,7,6,1408,UF1,Urban: Further from a major town or city,Urban,1
+E01018853,Cornwall 042C,6,4,5,6,2946,UF1,Urban: Further from a major town or city,Urban,0
+E01018857,Cornwall 043E,3,4,2,3,1517,UF1,Urban: Further from a major town or city,Urban,0
+E01018823,Cornwall 042A,8,8,7,7,1485,UF1,Urban: Further from a major town or city,Urban,1
+E01018858,Cornwall 043F,7,7,5,5,1441,UF1,Urban: Further from a major town or city,Urban,0
+E01018824,Cornwall 042B,7,5,5,7,2719,UF1,Urban: Further from a major town or city,Urban,2
+E01018821,Cornwall 047E,6,7,7,9,1884,RLF1,Larger rural: Further from a major town or city,Rural,5
+E01018848,Cornwall 048C,8,7,8,8,1656,RLF1,Larger rural: Further from a major town or city,Rural,0
+E01034862,Cornwall 043G,8,7,7,5,1504,UF1,Urban: Further from a major town or city,Urban,1
+E01034863,Cornwall 043H,7,5,6,4,2342,UF1,Urban: Further from a major town or city,Urban,1
+E01034864,Cornwall 044E,3,4,2,2,1130,UF1,Urban: Further from a major town or city,Urban,0
+E01034865,Cornwall 044F,3,3,2,3,1181,UF1,Urban: Further from a major town or city,Urban,2
+E01018815,Cornwall 032A,4,5,5,6,2688,RLF1,Larger rural: Further from a major town or city,Rural,15
+E01018847,Cornwall 032D,5,6,6,7,1875,RSF1,Smaller rural: Further from a major town or city,Rural,2
+E01018833,Cornwall 033A,5,5,6,7,2059,RSF1,Smaller rural: Further from a major town or city,Rural,6
+E01019063,Cornwall 019D,4,5,4,6,2315,RSF1,Smaller rural: Further from a major town or city,Rural,2
+E01018842,Cornwall 033B,5,6,6,7,1734,RLF1,Larger rural: Further from a major town or city,Rural,0
+E01018831,Cornwall 032B,5,6,6,7,1516,RSF1,Smaller rural: Further from a major town or city,Rural,10
+E01018844,Cornwall 033D,4,5,4,5,1217,RLF1,Larger rural: Further from a major town or city,Rural,0
+E01019064,Cornwall 019E,4,4,5,7,2318,RSF1,Smaller rural: Further from a major town or city,Rural,12
+E01018832,Cornwall 032C,6,8,7,7,1362,RSF1,Smaller rural: Further from a major town or city,Rural,1
+E01019055,Cornwall 024D,1,2,2,2,1571,RLF1,Larger rural: Further from a major town or city,Rural,1
+E01019050,Cornwall 018C,5,5,6,7,2111,RLF1,Larger rural: Further from a major town or city,Rural,4
+E01019031,Cornwall 020D,7,6,6,8,1709,UF1,Urban: Further from a major town or city,Urban,0
+E01019021,Cornwall 021D,8,6,6,7,1626,UF1,Urban: Further from a major town or city,Urban,1
+E01019023,Cornwall 021F,6,5,6,7,1656,UF1,Urban: Further from a major town or city,Urban,0
+E01019030,Cornwall 020C,8,7,6,8,2000,UF1,Urban: Further from a major town or city,Urban,1
+E01019018,Cornwall 021A,9,8,7,9,1587,UF1,Urban: Further from a major town or city,Urban,2
+E01019022,Cornwall 021E,3,3,2,4,1794,UF1,Urban: Further from a major town or city,Urban,0
+E01019019,Cornwall 021B,7,6,5,6,1893,UF1,Urban: Further from a major town or city,Urban,6
+E01019028,Cornwall 020A,4,4,3,4,2098,UF1,Urban: Further from a major town or city,Urban,1
+E01019020,Cornwall 021C,2,2,2,2,1604,UF1,Urban: Further from a major town or city,Urban,0
+E01019029,Cornwall 020B,2,3,2,2,1606,UF1,Urban: Further from a major town or city,Urban,2
+E01019051,Cornwall 018D,4,3,3,3,1610,UF1,Urban: Further from a major town or city,Urban,1
+E01019048,Cornwall 018A,7,6,6,7,1830,UF1,Urban: Further from a major town or city,Urban,0
+E01019062,Cornwall 019C,3,2,2,4,1843,RLF1,Larger rural: Further from a major town or city,Rural,0
+E01019061,Cornwall 019B,5,4,6,7,1864,RLF1,Larger rural: Further from a major town or city,Rural,1
+E01019060,Cornwall 019A,5,7,8,7,1363,RSF1,Smaller rural: Further from a major town or city,Rural,15
+E01018954,Cornwall 008A,6,6,7,8,1737,RSF1,Smaller rural: Further from a major town or city,Rural,1
+E01018956,Cornwall 008C,5,6,6,7,1087,RSF1,Smaller rural: Further from a major town or city,Rural,1
+E01018955,Cornwall 008B,5,6,7,7,1556,RSF1,Smaller rural: Further from a major town or city,Rural,0
+E01018957,Cornwall 008D,5,5,6,7,1526,RLF1,Larger rural: Further from a major town or city,Rural,3
+E01018958,Cornwall 008E,3,3,4,4,988,RLF1,Larger rural: Further from a major town or city,Rural,3
+E01019065,Cornwall 019F,4,5,5,5,1346,RLF1,Larger rural: Further from a major town or city,Rural,0
+E01019069,Cornwall 030A,3,4,4,4,1284,RSF1,Smaller rural: Further from a major town or city,Rural,0
+E01019072,Cornwall 030D,3,4,3,5,1439,RLF1,Larger rural: Further from a major town or city,Rural,0
+E01034853,Cornwall 018E,5,5,5,2,1292,UF1,Urban: Further from a major town or city,Urban,0
+E01034854,Cornwall 018F,7,4,7,7,1846,UF1,Urban: Further from a major town or city,Urban,0
+E01034855,Cornwall 018G,4,3,4,2,2114,UF1,Urban: Further from a major town or city,Urban,0
+E01019071,Cornwall 030C,4,5,5,6,1863,RSF1,Smaller rural: Further from a major town or city,Rural,8
+E01019054,Cornwall 024C,3,5,4,5,1975,RSF1,Smaller rural: Further from a major town or city,Rural,3
+E01019066,Cornwall 041D,6,7,8,8,1348,RSF1,Smaller rural: Further from a major town or city,Rural,2
+E01019052,Cornwall 024A,3,5,5,5,2093,RLF1,Larger rural: Further from a major town or city,Rural,7
+E01019039,Cornwall 041B,5,7,8,9,1323,RLF1,Larger rural: Further from a major town or city,Rural,23
+E01019070,Cornwall 030B,3,4,4,5,2153,RSF1,Smaller rural: Further from a major town or city,Rural,0
+E01019068,Cornwall 041F,6,8,6,7,1543,RSF1,Smaller rural: Further from a major town or city,Rural,2
+E01019073,Cornwall 030E,5,5,5,6,1617,UF1,Urban: Further from a major town or city,Urban,0
+E01019067,Cornwall 041E,6,6,7,8,1643,RSF1,Smaller rural: Further from a major town or city,Rural,12
+E01019053,Cornwall 024B,2,3,3,5,2295,RLF1,Larger rural: Further from a major town or city,Rural,0
+E01018945,Cornwall 011D,4,6,7,6,1398,RSF1,Smaller rural: Further from a major town or city,Rural,7
+E01019075,Cornwall 027E,4,5,5,6,2102,RSF1,Smaller rural: Further from a major town or city,Rural,4
+E01019034,Cornwall 038B,3,3,2,3,1665,UF1,Urban: Further from a major town or city,Urban,1
+E01019040,Cornwall 041C,5,5,6,8,1229,RLF1,Larger rural: Further from a major town or city,Rural,2
+E01019032,Cornwall 038A,5,6,4,4,1450,UF1,Urban: Further from a major town or city,Urban,0
+E01019076,Cornwall 027F,2,3,4,4,2189,RLF1,Larger rural: Further from a major town or city,Rural,0
+E01019038,Cornwall 041A,4,6,5,6,1028,RLF1,Larger rural: Further from a major town or city,Rural,1
+E01019033,Cornwall 039A,2,2,1,1,1574,UF1,Urban: Further from a major town or city,Urban,2
+E01019036,Cornwall 027B,3,6,5,6,1853,RSF1,Smaller rural: Further from a major town or city,Rural,7
+E01019047,Cornwall 038D,3,3,2,3,1547,UF1,Urban: Further from a major town or city,Urban,4
+E01019041,Cornwall 039B,1,1,1,2,1864,UF1,Urban: Further from a major town or city,Urban,1
+E01019043,Cornwall 039D,5,5,3,5,1975,UF1,Urban: Further from a major town or city,Urban,1
+E01019074,Cornwall 027D,2,3,3,4,1884,RLF1,Larger rural: Further from a major town or city,Rural,3
+E01019045,Cornwall 038C,6,5,5,6,2891,UF1,Urban: Further from a major town or city,Urban,1
+E01019046,Cornwall 039F,2,2,1,3,1373,UF1,Urban: Further from a major town or city,Urban,0
+E01019042,Cornwall 039C,4,4,3,4,1789,UF1,Urban: Further from a major town or city,Urban,0
+E01019015,Cornwall 036C,8,7,6,7,1358,UF1,Urban: Further from a major town or city,Urban,0
+E01019016,Cornwall 036D,7,6,6,7,1862,UF1,Urban: Further from a major town or city,Urban,1
+E01019044,Cornwall 039E,7,6,6,7,1479,UF1,Urban: Further from a major town or city,Urban,1
+E01019014,Cornwall 036B,7,5,6,6,1471,UF1,Urban: Further from a major town or city,Urban,0
+E01018944,Cornwall 011C,4,5,4,5,1092,RSF1,Smaller rural: Further from a major town or city,Rural,5
+E01019013,Cornwall 036A,4,4,3,4,2038,UF1,Urban: Further from a major town or city,Urban,2
+E01019059,Cornwall 031D,4,4,3,4,1486,RLF1,Larger rural: Further from a major town or city,Rural,0
+E01019057,Cornwall 031B,5,5,5,6,1860,RLF1,Larger rural: Further from a major town or city,Rural,0
+E01019056,Cornwall 031A,1,1,1,2,1379,RLF1,Larger rural: Further from a major town or city,Rural,0
+E01034856,Cornwall 036F,7,8,7,4,1856,UF1,Urban: Further from a major town or city,Urban,2
+E01034857,Cornwall 036G,9,8,8,8,1263,UF1,Urban: Further from a major town or city,Urban,2
+E01018926,Cornwall 011B,4,7,7,8,2474,RSF1,Smaller rural: Further from a major town or city,Rural,20
+E01018770,Cornwall 017B,2,3,2,3,1307,UN1,Urban: Nearer to a major town or city,Urban,0
+E01018935,Cornwall 014D,6,4,5,7,2696,UF1,Urban: Further from a major town or city,Urban,2
+E01018784,Cornwall 012D,4,7,7,7,1596,RSF1,Smaller rural: Further from a major town or city,Rural,29
+E01018931,Cornwall 015E,6,6,5,5,1079,UF1,Urban: Further from a major town or city,Urban,1
+E01018934,Cornwall 014C,8,6,7,8,3117,UF1,Urban: Further from a major town or city,Urban,2
+E01018782,Cornwall 012B,4,5,4,5,1574,RSF1,Smaller rural: Further from a major town or city,Rural,3
+E01018929,Cornwall 015C,4,4,4,4,2119,UF1,Urban: Further from a major town or city,Urban,0
+E01018930,Cornwall 015D,1,1,1,2,1628,UF1,Urban: Further from a major town or city,Urban,0
+E01018932,Cornwall 014A,3,3,3,4,1610,UF1,Urban: Further from a major town or city,Urban,0
+E01018933,Cornwall 014B,2,2,1,2,1955,UF1,Urban: Further from a major town or city,Urban,0
+E01018927,Cornwall 015A,3,3,3,4,1676,UF1,Urban: Further from a major town or city,Urban,1
+E01018928,Cornwall 015B,2,2,1,3,1695,UF1,Urban: Further from a major town or city,Urban,0
+E01018924,Cornwall 007A,5,5,7,9,1536,RSF1,Smaller rural: Further from a major town or city,Rural,11
+E01018923,Cornwall 011A,5,6,6,7,1390,RSF1,Smaller rural: Further from a major town or city,Rural,11
+E01018971,Cornwall 009B,7,6,5,7,1882,RLF1,Larger rural: Further from a major town or city,Rural,0
+E01018973,Cornwall 009D,6,5,6,5,1554,RLF1,Larger rural: Further from a major town or city,Rural,0
+E01018972,Cornwall 009C,3,3,3,4,1685,RLF1,Larger rural: Further from a major town or city,Rural,1
+E01018970,Cornwall 009A,7,6,6,8,1624,RLF1,Larger rural: Further from a major town or city,Rural,0
+E01018962,Cornwall 007B,4,6,6,7,1848,RSF1,Smaller rural: Further from a major town or city,Rural,2
+E01018925,Cornwall 006A,3,6,6,6,2285,RSF1,Smaller rural: Further from a major town or city,Rural,10
+E01018940,Cornwall 003A,5,6,6,7,1682,RSF1,Smaller rural: Further from a major town or city,Rural,4
+E01018968,Cornwall 004C,4,6,6,9,2539,RSF1,Smaller rural: Further from a major town or city,Rural,7
+E01018941,Cornwall 003B,3,4,4,5,1613,RLF1,Larger rural: Further from a major town or city,Rural,3
+E01018969,Cornwall 003D,4,6,6,7,2254,RSF1,Smaller rural: Further from a major town or city,Rural,27
+E01018942,Cornwall 003C,4,5,5,7,1436,RSF1,Smaller rural: Further from a major town or city,Rural,10
+E01018974,Cornwall 002C,4,5,5,7,2756,RSF1,Smaller rural: Further from a major town or city,Rural,15
+E01018951,Cornwall 002B,4,6,6,8,2443,RSF1,Smaller rural: Further from a major town or city,Rural,12
+E01018960,Cornwall 001E,5,4,5,6,2685,RLF1,Larger rural: Further from a major town or city,Rural,1
+E01018938,Cornwall 001C,4,5,4,5,1620,RLF1,Larger rural: Further from a major town or city,Rural,0
+E01018937,Cornwall 001B,3,2,2,5,2114,RLF1,Larger rural: Further from a major town or city,Rural,2
+E01018959,Cornwall 001D,7,8,7,7,1495,RLF1,Larger rural: Further from a major town or city,Rural,0
+E01018936,Cornwall 001A,5,5,4,7,1555,RLF1,Larger rural: Further from a major town or city,Rural,4
+E01018961,Cornwall 001F,5,5,4,4,1345,RLF1,Larger rural: Further from a major town or city,Rural,1
+E01018943,Cornwall 002A,3,5,5,8,2531,RSF1,Smaller rural: Further from a major town or city,Rural,7
+E01033289,Cornwall 007E,5,6,6,8,1961,RSF1,Smaller rural: Further from a major town or city,Rural,6
+E01033291,Cornwall 004D,4,6,4,6,1776,RSF1,Smaller rural: Further from a major town or city,Rural,10
+E01033292,Cornwall 004E,2,2,1,3,1498,RLF1,Larger rural: Further from a major town or city,Rural,0
+E01018781,Cornwall 034B,4,7,6,7,1736,RSF1,Smaller rural: Further from a major town or city,Rural,1
+E01018780,Cornwall 034A,3,4,4,6,2405,RLF1,Larger rural: Further from a major town or city,Rural,2
+E01018757,Cornwall 023A,5,8,7,8,2105,RSN1,Smaller rural: Nearer to a major town or city,Rural,5
+E01018774,Cornwall 028E,3,3,3,4,1900,RLF1,Larger rural: Further from a major town or city,Rural,0
+E01033294,Cornwall 034E,8,7,6,7,2294,RLN1,Larger rural: Nearer to a major town or city,Rural,4
+E01018795,Cornwall 022C,9,9,9,8,1182,UN1,Urban: Nearer to a major town or city,Urban,4
+E01018785,Cornwall 023D,4,7,6,8,1917,RSN1,Smaller rural: Nearer to a major town or city,Rural,7
+E01018763,Cornwall 023B,5,6,7,6,1103,RSN1,Smaller rural: Nearer to a major town or city,Rural,5
+E01018796,Cornwall 022D,9,7,7,6,1152,UN1,Urban: Nearer to a major town or city,Urban,0
+E01018787,Cornwall 022B,8,7,7,7,1716,UN1,Urban: Nearer to a major town or city,Urban,0
+E01018778,Cornwall 016D,4,5,5,5,1774,RSN1,Smaller rural: Nearer to a major town or city,Rural,6
+E01018764,Cornwall 022A,7,9,9,7,1460,RSN1,Smaller rural: Nearer to a major town or city,Rural,13
+E01018765,Cornwall 023C,4,6,5,6,1496,RSN1,Smaller rural: Nearer to a major town or city,Rural,7
+E01018771,Cornwall 017C,2,3,1,2,1436,UN1,Urban: Nearer to a major town or city,Urban,1
+E01018768,Cornwall 016B,5,4,4,5,2214,UN1,Urban: Nearer to a major town or city,Urban,2
+E01018767,Cornwall 017A,1,1,1,1,1482,UN1,Urban: Nearer to a major town or city,Urban,2
+E01018779,Cornwall 013D,4,6,5,6,2302,RLF1,Larger rural: Further from a major town or city,Rural,10
+E01018783,Cornwall 012C,4,7,6,5,1503,RSF1,Smaller rural: Further from a major town or city,Rural,7
+E01018751,Cornwall 013B,2,2,2,4,1694,RLN1,Larger rural: Nearer to a major town or city,Rural,1
+E01018756,Cornwall 010D,3,6,5,7,1571,RSN1,Smaller rural: Nearer to a major town or city,Rural,2
+E01034850,Cornwall 016F,4,3,4,3,1856,UN1,Urban: Nearer to a major town or city,Urban,0
+E01018788,Cornwall 025B,3,3,2,2,1471,UN1,Urban: Nearer to a major town or city,Urban,1
+E01018794,Cornwall 025D,6,5,5,5,1409,UN1,Urban: Nearer to a major town or city,Urban,2
+E01018754,Cornwall 010B,3,4,3,4,1994,RSF1,Smaller rural: Further from a major town or city,Rural,1
+E01018786,Cornwall 025A,7,6,6,5,1282,UN1,Urban: Nearer to a major town or city,Urban,0
+E01018792,Cornwall 026C,7,7,6,7,2730,UN1,Urban: Nearer to a major town or city,Urban,1
+E01018789,Cornwall 026A,7,7,6,5,1345,UN1,Urban: Nearer to a major town or city,Urban,0
+E01018755,Cornwall 010C,6,9,6,7,1456,RSF1,Smaller rural: Further from a major town or city,Rural,3
+E01018790,Cornwall 025C,4,3,2,4,1148,UN1,Urban: Nearer to a major town or city,Urban,0
+E01018791,Cornwall 026B,5,4,3,5,1342,UN1,Urban: Nearer to a major town or city,Urban,5
+E01018793,Cornwall 026D,5,5,4,5,1664,UN1,Urban: Nearer to a major town or city,Urban,2
+E01018800,Cornwall 029D,7,7,5,6,1489,RLN1,Larger rural: Nearer to a major town or city,Rural,1
+E01018799,Cornwall 029C,3,3,2,2,1161,RLN1,Larger rural: Nearer to a major town or city,Rural,1
+E01018798,Cornwall 029B,6,6,5,5,1487,RLN1,Larger rural: Nearer to a major town or city,Rural,1
+E01018797,Cornwall 029A,2,2,2,2,1063,RLN1,Larger rural: Nearer to a major town or city,Rural,2
+E01018777,Cornwall 012A,4,7,6,8,2029,RSF1,Smaller rural: Further from a major town or city,Rural,32
+E01018750,Cornwall 013A,7,6,6,8,2257,RLN1,Larger rural: Nearer to a major town or city,Rural,2
+E01018753,Cornwall 010A,5,7,6,7,1907,RSN1,Smaller rural: Nearer to a major town or city,Rural,12
+E01018752,Cornwall 013C,5,5,4,6,2472,RSN1,Smaller rural: Nearer to a major town or city,Rural,3
+E01018967,Cornwall 006E,5,8,7,8,1317,RSN1,Smaller rural: Nearer to a major town or city,Rural,6
+E01018966,Cornwall 006D,5,8,7,7,1138,RSF1,Smaller rural: Further from a major town or city,Rural,8
+E01018965,Cornwall 006C,4,6,5,5,2429,RSF1,Smaller rural: Further from a major town or city,Rural,15
+E01018946,Cornwall 005A,5,5,4,5,1458,UF1,Urban: Further from a major town or city,Urban,0
+E01018952,Cornwall 006B,4,5,5,6,1443,RSF1,Smaller rural: Further from a major town or city,Rural,3
+E01018950,Cornwall 005E,3,4,3,4,1656,UF1,Urban: Further from a major town or city,Urban,1
+E01018948,Cornwall 005C,4,5,4,5,1649,UF1,Urban: Further from a major town or city,Urban,5
+E01018949,Cornwall 005D,2,2,2,2,1393,UF1,Urban: Further from a major town or city,Urban,2
+E01018953,Cornwall 004B,4,6,5,7,1367,RSF1,Smaller rural: Further from a major town or city,Rural,0
+E01034847,Cornwall 005F,7,5,6,6,2046,UF1,Urban: Further from a major town or city,Urban,0
+E01034848,Cornwall 005G,4,3,3,3,2078,UF1,Urban: Further from a major town or city,Urban,0
+E01019058,Cornwall 031C,7,6,6,7,2280,RLF1,Larger rural: Further from a major town or city,Rural,0
+E01019024,Cornwall 035A,5,5,5,6,1493,RLF1,Larger rural: Further from a major town or city,Rural,6
+E01019026,Cornwall 035C,5,6,4,6,1360,RLF1,Larger rural: Further from a major town or city,Rural,2
+E01019037,Cornwall 027C,4,5,3,6,1683,RLF1,Larger rural: Further from a major town or city,Rural,15
+E01019025,Cornwall 035B,6,7,7,7,1700,RSF1,Smaller rural: Further from a major town or city,Rural,7
+E01019035,Cornwall 027A,7,7,6,8,1714,RLF1,Larger rural: Further from a major town or city,Rural,3
+E01018766,Cornwall 028D,3,5,4,6,1676,RSF1,Smaller rural: Further from a major town or city,Rural,18
+E01019027,Cornwall 035D,6,6,6,6,1202,RLF1,Larger rural: Further from a major town or city,Rural,0
+E01018760,Cornwall 028B,4,6,7,6,1390,RSF1,Smaller rural: Further from a major town or city,Rural,17
+E01018761,Cornwall 028C,2,4,3,4,1807,RSF1,Smaller rural: Further from a major town or city,Rural,4
+E01034852,Cornwall 016H,4,5,5,5,1688,RSF1,Smaller rural: Further from a major town or city,Rural,11
+E01018762,Cornwall 037A,4,7,6,5,1161,RSF1,Smaller rural: Further from a major town or city,Rural,5
+E01034851,Cornwall 016G,4,4,3,5,1287,RLN1,Larger rural: Nearer to a major town or city,Rural,1
+E01018759,Cornwall 028A,4,6,5,7,1582,RSN1,Smaller rural: Nearer to a major town or city,Rural,18
+E01034849,Cornwall 016E,4,3,3,3,1567,UN1,Urban: Nearer to a major town or city,Urban,2
+E01018773,Cornwall 037B,4,5,5,5,1513,RLF1,Larger rural: Further from a major town or city,Rural,1
+E01018772,Cornwall 017D,6,5,5,6,1841,UN1,Urban: Nearer to a major town or city,Urban,0
+E01034858,Cornwall 037E,6,7,6,8,2241,RLF1,Larger rural: Further from a major town or city,Rural,0

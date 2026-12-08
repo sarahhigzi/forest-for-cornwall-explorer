@@ -1,0 +1,20 @@
+{
+  "source_records": 1371,
+  "unique_projects": 1371,
+  "spatial_eligible": 1320,
+  "spatial_excluded": 51,
+  "year_eligible": 1362,
+  "year_excluded": 9,
+  "dates_blank_in_workbook": 9,
+  "dates_present_but_unparseable": 0,
+  "negative_quantity_rows": 0,
+  "zero_trees_with_other_activity_for_review": 16,
+  "not_recorded_by_field": {
+    "Woodland Type": 490,
+    "Funding Support": 20,
+    "School Involvement?": 44,
+    "Community Involvement?": 42,
+    "Trees Provided By Woodland Trust?": 2
+  },
+  "notes": "Unknown category answers are labelled Not recorded. Missing dates and numeric measurements are not imputed. Recorded zeros are retained. Spatial analysis excludes points with invalid coordinates; year analysis excludes records without a parseable date. Planting-type totals overlap when a project lists several types."
+}

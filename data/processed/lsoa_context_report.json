@@ -1,0 +1,11 @@
+{
+  "cornwall_lsoas": 336,
+  "planting_points": 1320,
+  "assigned": 1319,
+  "unassigned": 1,
+  "ambiguous": 0,
+  "lsoas_missing_population_2024": 0,
+  "lsoas_missing_rural_urban": 0,
+  "lsoas_missing_imd_decile": 0,
+  "interpretation": "These are project-point locations within LSOAs, not estimates of access, exposure, causation, or individual wellbeing benefits. IMD deciles are national 2025 deciles; population is mid-2024."
+}

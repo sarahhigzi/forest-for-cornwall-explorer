@@ -1,0 +1,27 @@
+{
+  "input_planting_points": 1320,
+  "source_cycle": 3,
+  "classification_year_for_river_waterbody": 2022,
+  "method": "Point-polygon intersects in EPSG:27700. Distinct catchment IDs at one point are ambiguous. Summaries group assigned points by catchment ID.",
+  "management": {
+    "polygon_features": 99,
+    "assigned": 1320,
+    "unassigned": 0,
+    "ambiguous": 0,
+    "assigned_with_name_missing_in_source": 0
+  },
+  "operational": {
+    "polygon_features": 425,
+    "assigned": 1320,
+    "unassigned": 0,
+    "ambiguous": 0,
+    "assigned_with_name_missing_in_source": 0
+  },
+  "river_waterbody": {
+    "polygon_features": 4080,
+    "assigned": 1319,
+    "unassigned": 1,
+    "ambiguous": 0,
+    "assigned_with_name_missing_in_source": 453
+  }
+}
