@@ -1,0 +1,20 @@
+/* Shared Home-reference summary card design. */
+.stApp .nr-stats,.stApp .w-kpis,.stApp .w-stats,.stApp .water-kpis,.stApp .water-stats,.stApp .wt-stats{display:grid!important;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:18px!important;margin:18px 0 24px!important}
+:is(.stApp .nr-stat,.stApp .stat-card,.stApp .w-kpi,.stApp .w-stat,.stApp .water-kpi,.stApp .water-stat,.stApp .wt-stat){position:relative!important;box-sizing:border-box;min-height:148px!important;background:#fffdf8!important;border:1px solid #d3ddd0!important;border-radius:12px!important;padding:34px 18px 30px 96px!important;box-shadow:0 4px 13px #16382c0b!important;display:flex!important;flex-direction:column!important;justify-content:center!important;overflow:hidden}
+:is(.stApp .nr-stat,.stApp .stat-card,.stApp .w-kpi,.stApp .w-stat,.stApp .water-kpi,.stApp .water-stat,.stApp .wt-stat)::before{content:"";position:absolute;left:20px;top:34px;width:60px;height:60px;border-radius:50%;background:#c4d6cc url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2032%2032%22%20fill%3D%22none%22%20stroke%3D%22%2316382c%22%20stroke-width%3D%221.8%22%3E%3Cpath%20d%3D%22M16%2028V15M16%2021C8%2021%206%2015%206%209c8%200%2010%205%2010%2012ZM16%2017C16%209%2021%206%2027%206c0%208-4%2011-11%2011Z%22/%3E%3C/svg%3E") center/32px no-repeat}
+:is(.stApp .nr-stat,.stApp .stat-card,.stApp .w-kpi,.stApp .w-stat,.stApp .water-kpi,.stApp .water-stat,.stApp .wt-stat)::after{content:"";position:absolute;left:20px;right:20px;bottom:13px;height:1px;background:#a7c0af}
+:is(.stApp .nr-stat,.stApp .stat-card,.stApp .w-kpi,.stApp .w-stat,.stApp .water-kpi,.stApp .water-stat,.stApp .wt-stat) :is(strong,.stat-value,.kpi-value,.metric-value){font-family:Georgia,"Times New Roman",serif!important;font-size:clamp(25px,2vw,34px)!important;line-height:1.15!important;font-weight:700!important;color:#10382d!important;margin:0 0 5px!important;order:0}
+:is(.stApp .nr-stat,.stApp .stat-card,.stApp .w-kpi,.stApp .w-stat,.stApp .water-kpi,.stApp .water-stat,.stApp .wt-stat) :is(span,.stat-label,.kpi-label,.metric-label){font-family:var(--font,Arial,sans-serif)!important;font-size:15px!important;font-weight:600!important;line-height:1.3!important;color:#435b4e!important;margin:0!important;order:1}
+:is(.stApp .nr-stat,.stApp .stat-card,.stApp .w-kpi,.stApp .w-stat,.stApp .water-kpi,.stApp .water-stat,.stApp .wt-stat) .stat-note{font:12px/1.4 var(--font,Arial,sans-serif)!important;color:#6a7c6f!important;order:2;margin-top:5px}
+:is(.stApp .nr-stat,.stApp .stat-card,.stApp .w-kpi,.stApp .w-stat,.stApp .water-kpi,.stApp .water-stat,.stApp .wt-stat):nth-child(2)::before{background-color:#cadfd1}
+:is(.stApp .nr-stat,.stApp .stat-card,.stApp .w-kpi,.stApp .w-stat,.stApp .water-kpi,.stApp .water-stat,.stApp .wt-stat):nth-child(3)::before{background-color:#e5d4ae}
+:is(.stApp .nr-stat,.stApp .stat-card,.stApp .w-kpi,.stApp .w-stat,.stApp .water-kpi,.stApp .water-stat,.stApp .wt-stat):nth-child(3)::after{background:#c5a764}
+:is(.stApp .nr-stat,.stApp .stat-card,.stApp .w-kpi,.stApp .w-stat,.stApp .water-kpi,.stApp .water-stat,.stApp .wt-stat):nth-child(4)::before{background-color:#b8d5df}
+:is(.stApp .nr-stat,.stApp .stat-card,.stApp .w-kpi,.stApp .w-stat,.stApp .water-kpi,.stApp .water-stat,.stApp .wt-stat):nth-child(4)::after{background:#8ebbc9}
+.stApp .stat-card.gold::before{background-color:#e5d4ae}
+.stApp .stat-card.gold::after{background:#c5a764}
+.stApp .stat-card.blue::before{background-color:#b8d5df}
+.stApp .stat-card.blue::after{background:#8ebbc9}
+.stApp .stat-card.sage::before{background-color:#cadfd1}
+@media(max-width:1100px){:is(.stApp .nr-stat,.stApp .stat-card,.stApp .w-kpi,.stApp .w-stat,.stApp .water-kpi,.stApp .water-stat,.stApp .wt-stat){padding-left:76px!important}:is(.stApp .nr-stat,.stApp .stat-card,.stApp .w-kpi,.stApp .w-stat,.stApp .water-kpi,.stApp .water-stat,.stApp .wt-stat)::before{left:14px;width:48px;height:48px}}
+@media(max-width:700px){.stApp .nr-stats,.stApp .w-kpis,.stApp .w-stats,.stApp .water-kpis,.stApp .water-stats,.stApp .wt-stats{grid-template-columns:1fr!important}}

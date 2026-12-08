@@ -1,0 +1,405 @@
+/*
+ * This file contains the main styling shared by the dashboard.
+ * It keeps things like colours, spacing and page elements looking
+ * consistent as people move around the app.
+ */
+ 
+:root {
+  --forest: #103f32;
+  --deep: #0a3028;
+  --leaf: #17694e;
+  --mint: #e9f0e8;
+  --cream: #f5f3eb;
+  --paper: #fffdf8;
+  --ink: #183a30;
+  --muted: #63776b;
+  --line: #dce5d9;
+  --gold: #ca9b51;
+  --font: -apple-system, BlinkMacSystemFont, "Segoe UI",
+    Arial, sans-serif;
+}
+
+html,
+body,
+.stApp,
+button,
+input,
+select,
+textarea {
+  font-family: var(--font) !important;
+}
+
+.stApp {
+  color: var(--ink);
+  background: var(--cream);
+}
+
+header[data-testid="stHeader"] {
+  background: transparent;
+}
+
+#MainMenu,
+footer {
+  visibility: hidden;
+}
+
+.block-container {
+  max-width: 1520px;
+  padding: .45rem 1.5rem 3.2rem;
+}
+
+/* Top navigation. */
+.site-nav {
+  background: var(--deep);
+  border-radius: 10px;
+  min-height: 68px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  padding: 13px 22px;
+  margin: 0 0 26px;
+  box-shadow: 0 8px 24px rgba(10, 48, 40, .11);
+}
+
+.site-brand {
+  display: inline-flex;
+  align-items: center;
+  color: #fff !important;
+  text-decoration: none !important;
+  white-space: nowrap;
+  line-height: 1.08;
+  font-size: 13px;
+  font-weight: 800;
+  letter-spacing: .35px;
+}
+
+.site-brand small {
+  display: block;
+  margin-top: 4px;
+  letter-spacing: 2.3px;
+  font-size: 8px;
+  font-weight: 700;
+}
+
+.site-links {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  align-items: center;
+  gap: 3px 14px;
+}
+
+.site-links a {
+  color: #e6eee8 !important;
+  text-decoration: none !important;
+  font-size: 11px;
+  font-weight: 650;
+  white-space: nowrap;
+  padding: 8px 0 7px;
+  border-bottom: 2px solid transparent;
+}
+
+.site-links a:hover,
+.site-links a.active {
+  color: #fff !important;
+  border-bottom-color: var(--gold);
+}
+
+/* Home hero. */
+.hero {
+  background-image:
+    linear-gradient(
+      90deg,
+      rgba(255, 253, 248, .98) 0%,
+      rgba(255, 253, 248, .87) 32%,
+      rgba(255, 253, 248, .18) 68%
+    ),
+    __HERO_IMAGE__;
+  background-color: #dce9df;
+  background-size: cover;
+  background-position: center;
+  min-height: 340px;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  padding: 36px 5%;
+  margin-bottom: 20px;
+  overflow: hidden;
+  border: 1px solid var(--line);
+}
+
+.hero-copy {
+  max-width: 490px;
+}
+
+.hero-rule {
+  display: block;
+  width: 42px;
+  height: 3px;
+  background: var(--gold);
+  margin-bottom: 18px;
+}
+
+.hero h1 {
+  font-family: Georgia, "Times New Roman", serif !important;
+  font-size: clamp(36px, 3.4vw, 53px);
+  line-height: 1.06;
+  color: var(--deep);
+  letter-spacing: -1.3px;
+  margin: 0 0 16px;
+}
+
+.hero p {
+  color: #354e42;
+  font-size: 15px;
+  line-height: 1.55;
+  max-width: 430px;
+}
+
+.hero-button {
+  display: inline-block;
+  margin-top: 12px;
+  padding: 12px 20px;
+  background: var(--forest);
+  color: #fff !important;
+  border-radius: 7px;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: .4px;
+  text-decoration: none !important;
+}
+
+.hero-button:hover {
+  background: var(--leaf);
+}
+
+/* Page headings. */
+.section-kicker {
+  color: #aa7938;
+  text-transform: uppercase;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 1.6px;
+  margin: 4px 0 5px;
+}
+
+.section-title {
+  color: var(--deep);
+  font-family: Georgia, "Times New Roman", serif !important;
+  font-size: clamp(28px, 2.8vw, 38px);
+  line-height: 1.15;
+  letter-spacing: -.6px;
+  margin: 0 0 7px;
+}
+
+.section-description {
+  color: var(--muted);
+  font-size: 13px;
+  line-height: 1.5;
+  max-width: 900px;
+  margin: 0 0 23px;
+}
+
+/* Standard metric cards used on other pages. */
+.stat-card {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  border-radius: 9px;
+  padding: 18px 19px;
+  min-height: 109px;
+  margin-bottom: 12px;
+  box-shadow: 0 3px 12px rgba(25, 59, 46, .035);
+}
+
+.stat-card.green {
+  border-top: 3px solid var(--leaf);
+}
+
+.stat-card.sage {
+  border-top: 3px solid #82a77b;
+}
+
+.stat-card.gold {
+  border-top: 3px solid var(--gold);
+}
+
+.stat-card.blue {
+  border-top: 3px solid #468fa4;
+}
+
+.stat-label {
+  color: var(--muted);
+  font-size: 11px;
+  font-weight: 750;
+  letter-spacing: .1px;
+}
+
+.stat-value {
+  color: var(--deep);
+  font-size: clamp(23px, 2vw, 30px);
+  font-weight: 750;
+  line-height: 1.18;
+  letter-spacing: -.6px;
+  margin: 8px 0 3px;
+}
+
+.stat-note {
+  color: #718479;
+  font-size: 10px;
+}
+
+/* Links on pages still using the standard link card. */
+.link-card {
+  min-height: 158px;
+  background: var(--paper);
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  padding: 21px;
+}
+
+.link-card h3 {
+  color: var(--forest);
+  font: 700 18px Georgia, serif;
+  margin: 0 0 11px;
+}
+
+.link-card p {
+  color: var(--muted);
+  font-size: 12px;
+  line-height: 1.55;
+  min-height: 43px;
+}
+
+.link-card a {
+  color: var(--leaf) !important;
+  font-size: 11px;
+  font-weight: 800;
+  text-decoration: none !important;
+}
+
+/* Explanatory notes. */
+.note {
+  background: var(--mint);
+  color: #3c5a47;
+  border-left: 3px solid var(--leaf);
+  border-radius: 7px;
+  padding: 12px 15px;
+  margin: 18px 0;
+  font-size: 12px;
+  line-height: 1.55;
+}
+
+.note.pending {
+  background: #faf3e5;
+  border-left-color: var(--gold);
+}
+
+/* Map and project details. */
+.column-heading,
+.map-heading {
+  color: var(--forest);
+  font-size: 14px;
+  font-weight: 800;
+  border-bottom: 1px solid var(--line);
+  padding: 4px 0 9px;
+  margin-bottom: 12px;
+}
+
+.map-heading span {
+  float: right;
+  color: var(--muted);
+  font-size: 11px;
+  font-weight: 500;
+}
+
+.detail-line {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 9px 0;
+  border-bottom: 1px solid var(--line);
+  font-size: 12px;
+}
+
+.detail-line b {
+  color: var(--forest);
+  flex: 0 0 45%;
+}
+
+.detail-line span {
+  color: #486154;
+  text-align: right;
+  overflow-wrap: anywhere;
+}
+
+/* Streamlit components. */
+div[data-testid="stVerticalBlockBorderWrapper"] {
+  border-color: var(--line);
+  border-radius: 10px;
+  background: var(--paper);
+}
+
+/* Plotly chart wrappers now blend into the page background. */
+div[data-testid="stPlotlyChart"] {
+  background: transparent;
+  border: 0;
+  border-radius: 0;
+  box-shadow: none;
+  padding: 0;
+}
+
+div[data-testid="stDataFrame"] {
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+div[data-testid="stSelectbox"] label,
+div[data-testid="stMultiSelect"] label,
+div[data-testid="stSlider"] label {
+  color: var(--forest);
+  font-size: 11px;
+  font-weight: 750;
+}
+
+div[data-testid="stSelectbox"] [data-baseweb="select"],
+div[data-testid="stTextInput"] input {
+  border-radius: 7px;
+}
+
+div[data-testid="stAlert"] {
+  border-radius: 8px;
+}
+
+@media (max-width: 1100px) {
+  .site-nav {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .site-links {
+    justify-content: flex-start;
+  }
+}
+
+@media (max-width: 750px) {
+  .block-container {
+    padding: .25rem .75rem 2rem;
+  }
+
+  .hero {
+    min-height: 310px;
+    padding: 25px;
+    background-position: 58% center;
+  }
+
+  .hero h1 {
+    font-size: 34px;
+  }
+
+  .map-heading span {
+    display: none;
+  }
+}

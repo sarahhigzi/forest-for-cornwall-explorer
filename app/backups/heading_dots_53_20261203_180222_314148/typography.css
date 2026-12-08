@@ -1,0 +1,125 @@
+
+:root {
+    --ffc-heading-font: Arial, Helvetica, sans-serif;
+    --ffc-heading-ink: #153d32;
+    --ffc-heading-accent: #387f78;
+    --ffc-heading-dot: #aabd64;
+
+    --ffc-title-size: clamp(44px, 5.1vw, 78px);
+    --ffc-section-size: clamp(26px, 2.7vw, 34px);
+    --ffc-card-size: clamp(20px, 1.8vw, 23px);
+}
+
+/* Main page titles. */
+html body #ffc-home .ffc-title,
+html body #ffc-home .ffc-title span,
+html body [data-testid="stAppViewContainer"] [data-testid="stMain"] [data-testid="stMainBlockContainer"] h1,
+html body [data-testid="stAppViewContainer"] [data-testid="stMain"] [data-testid="stMainBlockContainer"] h1 span,
+html body [data-testid="stMain"] [data-testid="stMainBlockContainer"] .ex7-title,
+html body [data-testid="stMain"] [data-testid="stMainBlockContainer"] .ex7-title span,
+html body [data-testid="stMain"] [data-testid="stMainBlockContainer"] .pg-copy .pg-title,
+html body [data-testid="stMain"] [data-testid="stMainBlockContainer"] .pg-copy .pg-title span,
+html body [data-testid="stMain"] [data-testid="stMainBlockContainer"] [role="heading"][aria-level="1"] {
+    font-family: var(--ffc-heading-font) !important;
+    font-size: var(--ffc-title-size) !important;
+    font-weight: 700 !important;
+    line-height: 1.02 !important;
+    letter-spacing: -.065em !important;
+
+    color: var(--ffc-heading-ink) !important;
+    -webkit-text-fill-color: var(--ffc-heading-ink) !important;
+
+    background: transparent !important;
+    text-shadow: none !important;
+
+    margin: 0 0 24px !important;
+    padding: 0 !important;
+
+    overflow-wrap: normal !important;
+    white-space: normal !important;
+}
+
+/* Keep deliberately highlighted punctuation lime. */
+html body #ffc-home .ffc-title .ffc-dot,
+html body [data-testid="stMain"] [data-testid="stMainBlockContainer"] .pg-copy .pg-title .pg-dot,
+html body [data-testid="stMain"] [data-testid="stMainBlockContainer"] h1 .ffc-dot,
+html body [data-testid="stMain"] [data-testid="stMainBlockContainer"] h1 .ex7-dot {
+    color: var(--ffc-heading-dot) !important;
+    -webkit-text-fill-color: var(--ffc-heading-dot) !important;
+}
+
+/* Section headings. */
+html body #ffc-home h2,
+html body #ffc-home .ffc-section h2,
+html body [data-testid="stAppViewContainer"] [data-testid="stMain"] [data-testid="stMainBlockContainer"] h2,
+html body [data-testid="stMain"] [data-testid="stMainBlockContainer"] .ex45-guide .ex45-heading,
+html body [data-testid="stMain"] [data-testid="stMainBlockContainer"] .pg-heading:not(.pg-small-heading),
+html body [data-testid="stMain"] [data-testid="stMainBlockContainer"] [role="heading"][aria-level="2"] {
+    font-family: var(--ffc-heading-font) !important;
+    font-size: var(--ffc-section-size) !important;
+    font-weight: 700 !important;
+    line-height: 1.16 !important;
+    letter-spacing: -.04em !important;
+
+    color: var(--ffc-heading-ink) !important;
+    -webkit-text-fill-color: var(--ffc-heading-ink) !important;
+
+    margin: 0 0 14px !important;
+    padding: 0 !important;
+}
+
+/* Card and chart headings. */
+html body #ffc-home h3,
+html body #ffc-home .ffc-question h3,
+html body #ffc-home .ffc-evidence h3,
+html body #ffc-home .ffc-photo-copy h2,
+html body [data-testid="stAppViewContainer"] [data-testid="stMain"] [data-testid="stMainBlockContainer"] h3,
+html body [data-testid="stMain"] [data-testid="stMainBlockContainer"] .ex45-guide .ex45-card h3,
+html body [data-testid="stMain"] [data-testid="stMainBlockContainer"] .pg-heading.pg-small-heading,
+html body [data-testid="stMain"] [data-testid="stMainBlockContainer"] [role="heading"][aria-level="3"] {
+    font-family: var(--ffc-heading-font) !important;
+    font-size: var(--ffc-card-size) !important;
+    font-weight: 700 !important;
+    line-height: 1.23 !important;
+    letter-spacing: -.03em !important;
+
+    color: var(--ffc-heading-ink) !important;
+    -webkit-text-fill-color: var(--ffc-heading-ink) !important;
+
+    margin: 0 0 12px !important;
+    padding: 0 !important;
+}
+
+/* Small uppercase labels above headings. */
+html body #ffc-home .ffc-kicker,
+html body [data-testid="stMain"] [data-testid="stMainBlockContainer"] .ex45-guide .ex45-kicker,
+html body [data-testid="stMain"] [data-testid="stMainBlockContainer"] .ex7-kicker,
+html body [data-testid="stMain"] [data-testid="stMainBlockContainer"] .ex7-eyebrow,
+html body [data-testid="stMain"] [data-testid="stMainBlockContainer"] .pg-kicker {
+    font-family: var(--ffc-heading-font) !important;
+    font-size: 11px !important;
+    font-weight: 700 !important;
+    line-height: 1.5 !important;
+    letter-spacing: .18em !important;
+    text-transform: uppercase !important;
+
+    color: var(--ffc-heading-accent) !important;
+
+    margin: 0 0 16px !important;
+    padding: 0 !important;
+}
+
+/* White headings remain readable over photographs. */
+html body #ffc-home .ffc-photo-copy h2 {
+    color: #ffffff !important;
+    -webkit-text-fill-color: #ffffff !important;
+}
+
+/* Use the same mobile sizes on every page. */
+@media (max-width: 600px) {
+    :root {
+        --ffc-title-size: 44px;
+        --ffc-section-size: 26px;
+        --ffc-card-size: 20px;
+    }
+}

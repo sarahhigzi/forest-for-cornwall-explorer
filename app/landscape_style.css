@@ -1,0 +1,420 @@
+/*
+ * This file styles the Landscape page. It sets the spacing and
+ * appearance of the page sections, cards and other visual elements.
+ */
+
+body:has(.st-key-landscape_design)
+[data-testid="stMainBlockContainer"] {
+    max-width: 1600px !important;
+    padding:
+        28px
+        32px
+        44px
+        calc(var(--ffc-rail, 210px) + 32px) !important;
+}
+
+.st-key-landscape_design {
+    color: #153d32;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.st-key-landscape_design .ls-copy,
+.st-key-landscape_design
+[data-testid="stMarkdownContainer"] p {
+    width: 100%;
+    max-width: none !important;
+    font-size: 14px;
+    line-height: 1.7;
+    color: #687363;
+    overflow-wrap: anywhere;
+}
+
+.st-key-landscape_design .ls-copy {
+    margin: 10px 0 18px;
+}
+
+.ls-crumb {
+    padding-bottom: 16px;
+    border-bottom: 1px solid #dce0d3;
+    color: #687363;
+    font-size: 13px;
+}
+
+
+/* Wide heading photograph with the same fade as Progress. */
+
+.st-key-landscape_design .ls-hero {
+    position: relative;
+    isolation: isolate;
+    display: flex;
+    align-items: center;
+    min-height: 360px;
+    margin: 12px 0 22px;
+    overflow: hidden;
+}
+
+.st-key-landscape_design .ls-hero > div {
+    position: relative;
+    z-index: 1;
+    width: 62%;
+    min-width: 0;
+    padding: 24px 0;
+}
+
+html body
+[data-testid="stAppViewContainer"]
+[data-testid="stMain"]
+[data-testid="stMainBlockContainer"]
+.st-key-landscape_design .ls-hero h1 {
+    font-size:
+        var(--ffc-title-size, clamp(44px, 5.1vw, 78px)) !important;
+    line-height: 1.02 !important;
+    letter-spacing: -.065em !important;
+    margin: 0 0 24px !important;
+}
+
+.st-key-landscape_design .ls-hero .ls-copy {
+    max-width: 390px !important;
+    margin: 0 !important;
+    font: 400 17px/1.65 Arial, Helvetica, sans-serif;
+    color: #60695c;
+}
+
+.st-key-landscape_design .ls-hero-art {
+    position: absolute;
+    inset: 0 0 0 auto;
+    width: 77%;
+    height: 100%;
+    object-fit: cover;
+    object-position: 65% center;
+    z-index: -2;
+}
+
+.st-key-landscape_design .ls-hero::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    pointer-events: none;
+    background:
+        linear-gradient(
+            90deg,
+            #f7f6f0 0%,
+            #f7f6f0 28%,
+            rgba(247, 246, 240, .93) 38%,
+            rgba(247, 246, 240, 0) 72%
+        ),
+        linear-gradient(
+            0deg,
+            #f7f6f0,
+            transparent 24%
+        );
+}
+
+
+/* Headline figures. */
+
+.ls-totals {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    padding: 22px 0 12px;
+}
+
+.ls-totals > div {
+    padding: 4px 22px;
+    border-left: 1px solid #dce0d3;
+}
+
+.ls-totals > div:first-child {
+    border: 0;
+    padding-left: 0;
+}
+
+.ls-totals strong {
+    display: block;
+    margin-bottom: 10px;
+    font-size: clamp(23px, 2.5vw, 36px);
+    letter-spacing: -.04em;
+    color: #153d32;
+}
+
+.ls-totals span {
+    display: block;
+    font-size: 13px;
+    line-height: 1.5;
+    color: #687363;
+}
+
+
+/* Evidence sections and semicircle indicator. */
+
+.st-key-landscape_design
+[class*="st-key-ls_section_"] {
+    padding: 28px;
+    margin-top: 20px;
+    background: #f0efe7;
+    border: 1px solid #e1e4d7;
+    border-radius: 24px;
+}
+
+.st-key-landscape_design h2 {
+    margin: 10px 0 12px !important;
+}
+
+.st-key-landscape_design h3 {
+    margin: 14px 0 16px !important;
+}
+
+.ls-gauge {
+    width: 100%;
+    max-width: 310px;
+    margin: 12px auto 20px;
+}
+
+.ls-gauge img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+.ls-scale {
+    display: flex;
+    justify-content: space-between;
+    color: #687363;
+    font-size: 12px;
+}
+
+
+/* Show each complete illustration without cropping. */
+
+.st-key-landscape_design
+.st-key-ls_section_05
+[data-testid="stColumn"] {
+    min-width: 0;
+    box-sizing: border-box;
+}
+
+.st-key-landscape_design .ls-diagram {
+    position: static;
+    display: block;
+    width: 100%;
+    max-width: 100%;
+    height: clamp(210px, 25vw, 340px);
+
+    object-fit: contain;
+    object-position: center;
+
+    padding: 8px;
+    margin: 8px auto 18px;
+    box-sizing: border-box;
+
+    background: transparent;
+    border: 0;
+    border-radius: 0;
+    box-shadow: none;
+}
+
+
+/* Full-width descriptions and centred equations. */
+
+.st-key-landscape_design
+[data-testid="stExpander"] {
+    border: 1px solid #cdd4c9;
+    border-radius: 14px;
+    background: #f7f6f0;
+}
+
+.st-key-landscape_design
+[data-testid="stExpanderDetails"] .ls-copy {
+    max-width: none !important;
+    width: 100%;
+}
+
+.st-key-landscape_design
+[data-testid="stLatex"] {
+    overflow-x: auto;
+    padding: 18px 0;
+    text-align: center;
+}
+
+
+/* Interactive map and legend. */
+
+.st-key-landscape_design iframe {
+    border-radius: 16px;
+}
+
+.ls-map-legend {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px 18px;
+    margin: 14px 0;
+    color: #687363;
+    font-size: 12px;
+}
+
+.ls-map-legend span {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.ls-map-legend i {
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    display: inline-block;
+}
+
+
+/* Related-theme photograph and links. */
+
+.ls-footer {
+    position: relative;
+    isolation: isolate;
+    min-height: 300px;
+    overflow: hidden;
+    border-radius: 24px;
+    margin-top: 30px;
+    display: flex;
+    align-items: center;
+}
+
+.ls-footer > img {
+    position: absolute;
+    z-index: -2;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.ls-footer::before {
+    content: "";
+    position: absolute;
+    z-index: -1;
+    inset: 0;
+    background: linear-gradient(
+        90deg,
+        rgba(14, 45, 35, .91),
+        rgba(14, 45, 35, .57) 54%,
+        rgba(14, 45, 35, .12)
+    );
+}
+
+.ls-footer-copy {
+    position: relative;
+    padding: 32px;
+    max-width: 700px;
+}
+
+html body
+[data-testid="stAppViewContainer"]
+[data-testid="stMain"]
+[data-testid="stMainBlockContainer"]
+.st-key-landscape_design .ls-footer h2 {
+    color: #fff !important;
+    -webkit-text-fill-color: #fff !important;
+}
+
+.st-key-landscape_design
+.ls-footer .ls-copy {
+    color: #f7f6f0 !important;
+}
+
+.ls-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+.ls-links a {
+    background: #cddd79;
+    color: #153d32 !important;
+    padding: 10px 16px;
+    border-radius: 40px;
+    font-size: 13px;
+    text-decoration: none;
+    font-weight: 700;
+}
+
+.ls-links a:hover {
+    background: #e0ed9c;
+}
+
+
+/* Responsive layouts. */
+
+@media (max-width: 900px) {
+    .st-key-landscape_design .ls-hero > div {
+        width: 85%;
+    }
+
+    .st-key-landscape_design .ls-hero-art {
+        width: 100%;
+        opacity: .65;
+    }
+
+    .ls-totals {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        row-gap: 24px;
+    }
+
+    .ls-totals > div:nth-child(3) {
+        border-left: 0;
+        padding-left: 0;
+    }
+}
+
+@media (max-width: 850px) {
+    .st-key-landscape_design
+    [data-testid="stHorizontalBlock"] {
+        flex-direction: column;
+    }
+
+    .st-key-landscape_design
+    [data-testid="stColumn"] {
+        width: 100% !important;
+        flex: 1 1 100% !important;
+    }
+
+    .st-key-landscape_design .ls-diagram {
+        height: 320px;
+    }
+}
+
+@media (max-width: 600px) {
+    body:has(.st-key-landscape_design)
+    [data-testid="stMainBlockContainer"] {
+        padding: 20px 18px 32px !important;
+    }
+
+    .st-key-landscape_design .ls-hero {
+        min-height: 340px;
+    }
+
+    .st-key-landscape_design .ls-hero > div {
+        width: 100%;
+    }
+
+    .st-key-landscape_design .ls-hero .ls-copy {
+        max-width: 90% !important;
+        font-size: 16px;
+    }
+
+    .st-key-landscape_design
+    [class*="st-key-ls_section_"] {
+        padding: 18px;
+        border-radius: 18px;
+    }
+
+    .st-key-landscape_design .ls-diagram {
+        height: 240px;
+        padding: 4px;
+    }
+
+    .ls-footer-copy {
+        padding: 22px;
+    }
+}
